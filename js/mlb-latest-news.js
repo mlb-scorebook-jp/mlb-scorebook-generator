@@ -2,6 +2,50 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Rangers adding Imanaga to rotation (source)",
+        "summaryJa": "今永 昇太（TEX）の移籍・契約に関する最新情報",
+        "slug": "shota-imanaga-rangers-contract",
+        "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
+        "contentDate": "2026-11-29T14:52:41.615Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            684007
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rumors",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Active Cubs agree on deal with lefty reliever Yarbrough (source)",
+        "summaryJa": "R.ヤ―ブロウ（CHC）の移籍・契約に関する最新情報",
+        "slug": "ryan-yarbrough-cubs-contract",
+        "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract",
+        "contentDate": "2026-11-29T13:40:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            642232
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Twins, versatile veteran Sosa agree to 2-year contract (source)",
         "summaryJa": "E.ソーサ（MIN）の移籍・契約に関する最新情報",
         "slug": "edmundo-sosa-twins-contract",
@@ -533,27 +577,6 @@
         "taxonomy": [
             "apple-news",
             "rumors"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Active Cubs agree on deal with lefty reliever Yarbrough (source)",
-        "summaryJa": "R.ヤ―ブロウ（CHC）の移籍・契約に関する最新情報",
-        "slug": "ryan-yarbrough-cubs-contract",
-        "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract",
-        "contentDate": "2026-11-28T04:35:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [
-            642232
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
         ],
         "sourceScopes": [
             "球団公式"
@@ -1121,7 +1144,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -7098,24 +7120,6 @@
         "contentDate": "2026-11-06T02:14:43.472Z",
         "teamIds": [
             133
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Young: Payroll won't be impediment to improving Rangers",
-        "summaryJa": "レンジャーズ、勝利を呼び込む活躍",
-        "slug": "chris-young-discusses-rangers-plan-for-2026-27-offseason",
-        "url": "https://www.mlb.com/news/chris-young-discusses-rangers-plan-for-2026-27-offseason",
-        "contentDate": "2026-11-05T12:40:52.433Z",
-        "teamIds": [
-            140
         ],
         "playerIds": [],
         "gamePks": [],
