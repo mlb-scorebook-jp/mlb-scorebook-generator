@@ -19,6 +19,15 @@
                     "source": "MLB/球団公式記事"
                 }
             }),
+        624641: Object.freeze({
+                "agreement": {
+                    "teamId": 142,
+                    "date": "2026-11-29",
+                    "url": "https://www.mlb.com/news/edmundo-sosa-twins-contract",
+                    "reported": true,
+                    "source": "MLB/球団公式記事"
+                }
+            }),
         641343: Object.freeze({
                 "agreement": {
                     "teamId": 111,
