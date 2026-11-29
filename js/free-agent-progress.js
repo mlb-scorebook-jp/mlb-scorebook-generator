@@ -78,7 +78,7 @@
         665862: Object.freeze({
                 "agreement": {
                     "teamId": 141,
-                    "date": "2026-11-27",
+                    "date": "2026-11-29",
                     "url": "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract",
                     "reported": true,
                     "source": "MLB/球団公式記事"
