@@ -2,28 +2,118 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
-        "headline": "Hot Stove Rumors: Blue Jays, Yankees, Dylan Crews, Cardinals, Woodruff",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-rumors-and-2026-27-free-agent-news-november-29",
-        "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
-        "contentDate": "2026-11-30T03:52:00Z",
-        "teamIds": [],
-        "playerIds": [],
+        "headline": "Sanoja agrees to 7-year extension with Marlins (source)",
+        "summaryJa": "J.サノーハ（MIA）の最新動向をMLB公式が詳報",
+        "slug": "javier-sanoja-marlins-extension",
+        "url": "https://www.mlb.com/news/javier-sanoja-marlins-extension",
+        "contentDate": "2026-11-30T14:10:37.73Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [
+            691594
+        ],
         "gamePks": [],
         "taxonomy": [
-            "apple-news",
-            "rumors"
+            "apple-news"
         ],
         "sourceScopes": [
-            "MLB"
+            "MLB",
+            "球団公式"
         ]
     },
     {
-        "headline": "Padres go from quiet spectators to free agency bombshells in less than half an hour",
+        "headline": "Giants adding closer Jansen on free-agent deal (source)",
+        "summaryJa": "K.ジャンセン（SF）の移籍・契約に関する最新情報",
+        "slug": "kenley-jansen-giants-contract",
+        "url": "https://www.mlb.com/news/kenley-jansen-giants-contract",
+        "contentDate": "2026-11-30T06:53:00Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            445276
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "King returning to Padres on four-year, $108M deal (sources)",
+        "summaryJa": "M.キング（SD）、復帰へ向けた最新状況",
+        "slug": "michael-king-padres-free-agent-contract",
+        "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+        "contentDate": "2026-11-30T05:51:00Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [
+            650633
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Padres land Seiya Suzuki in free-agent signing flurry (sources)",
+        "summaryJa": "鈴木 誠也（SD）の移籍・契約に関する最新情報",
+        "slug": "seiya-suzuki-padres-free-agent-contract",
+        "url": "https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract",
+        "contentDate": "2026-11-30T05:32:00Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [
+            673548
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mets add veteran righty Payamps on Minor League deal (report)",
+        "summaryJa": "J.パヤンプス（NYM）の移籍・契約に関する最新情報",
+        "slug": "joel-payamps-mets-minor-league-contract",
+        "url": "https://www.mlb.com/news/joel-payamps-mets-minor-league-contract",
+        "contentDate": "2026-11-30T04:29:06.953Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            606303
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Padres go from quiet spectators to free agency bombshells in just an hour",
         "summaryJa": "M.キング（SD）の移籍・契約に関する最新情報",
         "slug": "padres-multiple-free-agency-contracts",
         "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
-        "contentDate": "2026-11-30T03:37:00Z",
+        "contentDate": "2026-11-30T04:27:00Z",
         "teamIds": [
             135
         ],
@@ -42,6 +132,39 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Keeping track of all the moves you might have missed over the holiday",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-moves-thanksgiving-holiday-2026",
+        "url": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
+        "contentDate": "2026-11-30T04:19:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Hot Stove Rumors: Blue Jays, Yankees, Dylan Crews, Cardinals, Woodruff",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-rumors-and-2026-27-free-agent-news-november-29",
+        "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
+        "contentDate": "2026-11-30T03:52:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rumors"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -71,66 +194,6 @@
         ],
         "playerIds": [
             676475
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Keeping track of all the moves you might have missed over the holiday",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-moves-thanksgiving-holiday-2026",
-        "url": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
-        "contentDate": "2026-11-30T03:05:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "King returning to Padres on four-year, $108M deal (source)",
-        "summaryJa": "M.キング（SD）、復帰へ向けた最新状況",
-        "slug": "michael-king-padres-free-agent-contract",
-        "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
-        "contentDate": "2026-11-30T02:47:00Z",
-        "teamIds": [
-            135
-        ],
-        "playerIds": [
-            650633
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Padres land Seiya Suzuki in back-to-back splashes (source)",
-        "summaryJa": "鈴木 誠也（SD）の移籍・契約に関する最新情報",
-        "slug": "seiya-suzuki-padres-free-agent-contract",
-        "url": "https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract",
-        "contentDate": "2026-11-30T02:27:33.967Z",
-        "teamIds": [
-            135
-        ],
-        "playerIds": [
-            673548
         ],
         "gamePks": [],
         "taxonomy": [
@@ -704,7 +767,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -726,7 +788,6 @@
             "rumors"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1879,27 +1940,6 @@
         "taxonomy": [
             "apple-news",
             "mlb-charities"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "1B Goldschmidt officially inks one-year deal with Mets",
-        "summaryJa": "P.ゴールドシュミット（NYM）の移籍・契約に関する最新情報",
-        "slug": "paul-goldschmidt-mets-contract",
-        "url": "https://www.mlb.com/news/paul-goldschmidt-mets-contract",
-        "contentDate": "2026-11-25T13:10:00Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            502671
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6204,26 +6244,6 @@
         ]
     },
     {
-        "headline": "Sandoval enjoys 'last dance' stateside, complete with one final dramatic moment",
-        "summaryJa": "P.サンドバルの最新動向をMLB公式が詳報",
-        "slug": "pablo-sandoval-gets-emotional-send-off-at-loandepot-park",
-        "url": "https://www.mlb.com/news/pablo-sandoval-gets-emotional-send-off-at-loandepot-park",
-        "contentDate": "2026-11-16T00:32:32.236Z",
-        "teamIds": [],
-        "playerIds": [
-            467055
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "retirement",
-            "venezuelan-league"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Rojas gets worthy send-off during final pro game in Miami",
         "summaryJa": "M.ロハスの最新動向をMLB公式が詳報",
         "slug": "miguel-rojas-plays-in-last-professional-baseball-game",
@@ -6373,26 +6393,6 @@
         "gamePks": [],
         "taxonomy": [
             "transactions",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Trayce Thompson joins Marlins FO, reunites with NBA star brother Klay in Miami",
-        "summaryJa": "T.トンプソン（MIA）の最新動向をMLB公式が詳報",
-        "slug": "trayce-thompson-joins-marlins-baseball-operations",
-        "url": "https://www.mlb.com/news/trayce-thompson-joins-marlins-baseball-operations",
-        "contentDate": "2026-11-13T22:03:57.203Z",
-        "teamIds": [
-            146
-        ],
-        "playerIds": [
-            572204
-        ],
-        "gamePks": [],
-        "taxonomy": [
             "apple-news"
         ],
         "sourceScopes": [
