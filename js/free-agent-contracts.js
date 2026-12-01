@@ -1650,6 +1650,11 @@
                     "tenThousands": 3450
                 },
                 {
+                    "name": "Jeffrey Springs",
+                    "years": 1,
+                    "tenThousands": 400
+                },
+                {
                     "name": "Jimmy Herget",
                     "years": 1,
                     "tenThousands": 150
@@ -1683,6 +1688,11 @@
                     "name": "Kevin Ginkel",
                     "years": 2,
                     "tenThousands": 1800
+                },
+                {
+                    "name": "Kona Takahashi",
+                    "years": 1,
+                    "tenThousands": 300
                 },
                 {
                     "name": "Kris Bubic",
@@ -1723,6 +1733,11 @@
                     "name": "Michael King",
                     "years": 4,
                     "tenThousands": 10800
+                },
+                {
+                    "name": "Myles Straw",
+                    "years": 1,
+                    "tenThousands": 450
                 },
                 {
                     "name": "Nick Martinez",
