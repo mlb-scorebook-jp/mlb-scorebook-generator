@@ -22,7 +22,7 @@
         624641: Object.freeze({
                 "agreement": {
                     "teamId": 142,
-                    "date": "2026-11-29",
+                    "date": "2026-11-30",
                     "url": "https://www.mlb.com/news/edmundo-sosa-twins-contract",
                     "reported": true,
                     "source": "MLB/球団公式記事"
@@ -51,6 +51,15 @@
                     "years": 1,
                     "tenThousands": 1100,
                     "url": "https://www.mlb.com/news/emilio-pagan-contract-with-tigers",
+                    "reported": true,
+                    "source": "MLB/球団公式記事"
+                }
+            }),
+        643396: Object.freeze({
+                "agreement": {
+                    "teamId": 133,
+                    "date": "2026-11-30",
+                    "url": "https://www.mlb.com/news/isiah-kiner-falefa-athletics-contract",
                     "reported": true,
                     "source": "MLB/球団公式記事"
                 }

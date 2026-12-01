@@ -2,11 +2,1217 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
-        "headline": "Sanoja agrees to 7-year extension with Marlins (source)",
+        "headline": "Free agent re-rank! The top names still available after flurry of deals",
+        "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
+        "slug": "ranking-2026-2027-mlb-free-agents-remaining-on-market",
+        "url": "https://www.mlb.com/news/ranking-2026-2027-mlb-free-agents-remaining-on-market",
+        "contentDate": "2026-12-01T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rumors",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Mariners add Caballero in 3-player trade with Yankees",
+        "summaryJa": "J.カバイェロ（SEA）の移籍・契約に関する最新情報",
+        "slug": "mariners-yankees-jose-caballero-trade",
+        "url": "https://www.mlb.com/news/mariners-yankees-jose-caballero-trade",
+        "contentDate": "2026-12-01T04:44:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            676609
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions",
+            "trades"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Royals have agreement on deal with outfielder Straw (source)",
+        "summaryJa": "M.ストロー（KC）の移籍・契約に関する最新情報",
+        "slug": "myles-straw-royals-contract",
+        "url": "https://www.mlb.com/news/myles-straw-royals-contract",
+        "contentDate": "2026-12-01T04:18:00Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [
+            664702
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rays add Boyd to rotation on 1-year contract, reunite with Springs, Littell (source)",
+        "summaryJa": "M.ボイド（TB）の移籍・契約に関する最新情報",
+        "slug": "matthew-boyd-rays-contract",
+        "url": "https://www.mlb.com/news/matthew-boyd-rays-contract",
+        "contentDate": "2026-12-01T04:18:00Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [
+            571510,
+            641793,
+            605488
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Yankees add reliever Rucker, pitching prospect Taylor in Caballero trade",
+        "summaryJa": "M.ラッカー（NYY）の移籍・契約に関する最新情報",
+        "slug": "yankees-acquire-michael-rucker-nathan-taylor",
+        "url": "https://www.mlb.com/news/yankees-acquire-michael-rucker-nathan-taylor",
+        "contentDate": "2026-12-01T03:49:07.232Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            621074,
+            824720
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Chourio picks up EVEN MORE hardware with Venezuelan HR derby win",
+        "summaryJa": "J.チョリオ（MIL）、本塁打で存在感",
+        "slug": "jackson-chourio-wins-venezuela-home-run-derby",
+        "url": "https://www.mlb.com/news/jackson-chourio-wins-venezuela-home-run-derby",
+        "contentDate": "2026-12-01T03:33:48.833Z",
+        "teamIds": [
+            158
+        ],
+        "playerIds": [
+            694192
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Boone muses on Arraez's lineup spot, strengthened Yanks bullpen",
+        "summaryJa": "L.アラエズ（NYY）の最新動向をMLB公式が詳報",
+        "slug": "aaron-boone-discusses-luis-arraez-s-lineup-spot-yankees-bullpen",
+        "url": "https://www.mlb.com/news/aaron-boone-discusses-luis-arraez-s-lineup-spot-yankees-bullpen",
+        "contentDate": "2026-12-01T03:29:24.451Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            650333
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Latest Rangers injuries & transactions",
+        "summaryJa": "レンジャーズの負傷状況をMLB公式が詳報",
+        "slug": "rangers-injuries-and-roster-moves",
+        "url": "https://www.mlb.com/news/rangers-injuries-and-roster-moves",
+        "contentDate": "2026-12-01T03:14:00Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "injury",
+            "transactions",
+            "exclude-from-personalization"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Busy Rangers bolster outfield with deals for Raley, Mullins",
+        "summaryJa": "L.レイリー（TEX）の移籍・契約に関する最新情報",
+        "slug": "luke-raley-rangers-contract",
+        "url": "https://www.mlb.com/news/luke-raley-rangers-contract",
+        "contentDate": "2026-12-01T03:10:00Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            670042,
+            656775
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rangers add Imanaga to rotation on 3-year deal",
+        "summaryJa": "今永 昇太（TEX）の移籍・契約に関する最新情報",
+        "slug": "shota-imanaga-rangers-contract",
+        "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
+        "contentDate": "2026-12-01T03:05:00Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            684007
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rumors",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Bradley signs 5-year extension with Twins after breakout season",
+        "summaryJa": "T.ブラッドリー（MIN）の移籍・契約に関する最新情報",
+        "slug": "taj-bradley-extension-with-twins",
+        "url": "https://www.mlb.com/news/taj-bradley-extension-with-twins",
+        "contentDate": "2026-12-01T02:20:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [
+            671737
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "White Sox announce 2-year deal with veteran RHP Martinez",
+        "summaryJa": "N.マルティネス（CWS）の移籍・契約に関する最新情報",
+        "slug": "nick-martinez-white-sox-contract",
+        "url": "https://www.mlb.com/news/nick-martinez-white-sox-contract",
+        "contentDate": "2026-12-01T01:51:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            607259
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Hedges, first-base plans, extensions and more Guardians takeaways",
+        "summaryJa": "ガーディアンズの最新動向をMLB公式が詳報",
+        "slug": "guardians-offseason-updates-from-chris-antonetti",
+        "url": "https://www.mlb.com/news/guardians-offseason-updates-from-chris-antonetti",
+        "contentDate": "2026-12-01T01:41:12.175Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Hot Stove Rumors: Giants shopping Devers - and Padres interested",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-rumors-and-2026-27-free-agent-news-november-30",
+        "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30",
+        "contentDate": "2026-12-01T01:33:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rumors"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Phils add outfielder Daulton Varsho, infielder Gleyber Torres to mix (sources)",
+        "summaryJa": "D.バーショ（PHI）の移籍・契約に関する最新情報",
+        "slug": "daulton-varsho-phillies-contract",
+        "url": "https://www.mlb.com/news/daulton-varsho-phillies-contract",
+        "contentDate": "2026-12-01T01:28:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            662139,
+            650402
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mets add KBO strikeout artist Thompson on 2-year deal (source)",
+        "summaryJa": "R.トンプソン（NYM）の移籍・契約に関する最新情報",
+        "slug": "riley-thompson-mets-free-agent-deal",
+        "url": "https://www.mlb.com/news/riley-thompson-mets-free-agent-deal",
+        "contentDate": "2026-12-01T01:25:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            663929
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Latest Guardians injuries and transactions",
+        "summaryJa": "ガーディアンズの負傷状況をMLB公式が詳報",
+        "slug": "guardians-injuries-and-roster-moves",
+        "url": "https://www.mlb.com/news/guardians-injuries-and-roster-moves",
+        "contentDate": "2026-12-01T01:14:00Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "injury",
+            "transactions",
+            "exclude-from-personalization"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Latest Twins injuries & transactions",
+        "summaryJa": "ツインズの負傷状況をMLB公式が詳報",
+        "slug": "twins-injuries-and-roster-moves",
+        "url": "https://www.mlb.com/news/twins-injuries-and-roster-moves",
+        "contentDate": "2026-12-01T00:40:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "injury",
+            "transactions",
+            "exclude-from-personalization"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Right-hander Canning joins Cardinals on one-year deal",
+        "summaryJa": "G.キャニング（STL）の移籍・契約に関する最新情報",
+        "slug": "griffin-canning-cardinals-contract",
+        "url": "https://www.mlb.com/news/griffin-canning-cardinals-contract",
+        "contentDate": "2026-12-01T00:38:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            656288
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Dubón inks 3-year, $30 million deal to stay in Atlanta",
+        "summaryJa": "M.デュボーン（ATL）の移籍・契約に関する最新情報",
+        "slug": "mauricio-dubon-contract-braves",
+        "url": "https://www.mlb.com/news/mauricio-dubon-contract-braves",
+        "contentDate": "2026-12-01T00:38:00Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [
+            643289
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Latest Angels injuries & transactions",
+        "summaryJa": "エンゼルスの負傷状況をMLB公式が詳報",
+        "slug": "angels-injuries-and-roster-moves",
+        "url": "https://www.mlb.com/news/angels-injuries-and-roster-moves",
+        "contentDate": "2026-12-01T00:32:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "injury",
+            "transactions",
+            "exclude-from-personalization"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Antonetti 'elated' with deals for Bubic, Griffin as rotation looks to be strength",
+        "summaryJa": "K.ブビッチ（CLE）の移籍・契約に関する最新情報",
+        "slug": "guardians-rotation-picture-after-signing-kris-bubic-foster-griffin",
+        "url": "https://www.mlb.com/news/guardians-rotation-picture-after-signing-kris-bubic-foster-griffin",
+        "contentDate": "2026-11-30T23:50:55.964Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [
+            663460,
+            656492
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Latest Yankees injuries and transactions",
+        "summaryJa": "ヤンキースの負傷状況をMLB公式が詳報",
+        "slug": "yankees-injuries-and-roster-moves",
+        "url": "https://www.mlb.com/news/yankees-injuries-and-roster-moves",
+        "contentDate": "2026-11-30T23:39:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "injury",
+            "transactions",
+            "exclude-from-personalization"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rays ink ace Rasmussen to 3-year extension",
+        "summaryJa": "D.ラスムッセン（TB）の最新動向をMLB公式が詳報",
+        "slug": "drew-rasmussen-rays-extension",
+        "url": "https://www.mlb.com/news/drew-rasmussen-rays-extension",
+        "contentDate": "2026-11-30T23:37:00Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [
+            656876
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Lefty reliever Hearn joining Nats after 3 seasons in Japan (source)",
+        "summaryJa": "T.ハーン（WSH）の移籍・契約に関する最新情報",
+        "slug": "taylor-hearn-nationals-deal",
+        "url": "https://www.mlb.com/news/taylor-hearn-nationals-deal",
+        "contentDate": "2026-11-30T23:30:33.649Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [
+            621368
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "'A good week for the Stephenson family': Catcher re-signs with Reds, welcomes daughter",
+        "summaryJa": "T.スティーブンソン（CIN）の移籍・契約に関する最新情報",
+        "slug": "tyler-stephenson-re-signs-with-reds",
+        "url": "https://www.mlb.com/news/tyler-stephenson-re-signs-with-reds",
+        "contentDate": "2026-11-30T23:23:29.719Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            663886
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Yankees land RHP Hiroike on landmark Minors deal",
+        "summaryJa": "ヤンキースの移籍・契約に関する最新情報",
+        "slug": "kosei-hiroike-minor-league-contract-with-yankees",
+        "url": "https://www.mlb.com/news/kosei-hiroike-minor-league-contract-with-yankees",
+        "contentDate": "2026-11-30T23:21:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mets finalize 3-year deal with lefty reliever Vesia",
+        "summaryJa": "A.ベシア（NYM）の移籍・契約に関する最新情報",
+        "slug": "alex-vesia-mets-contract",
+        "url": "https://www.mlb.com/news/alex-vesia-mets-contract",
+        "contentDate": "2026-11-30T23:06:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            681911
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Blackburn staying with Yanks, agrees to 2-year deal (source)",
+        "summaryJa": "P.ブラックバーン（NYY）の移籍・契約に関する最新情報",
+        "slug": "paul-blackburn-yankees-free-agent-contract",
+        "url": "https://www.mlb.com/news/paul-blackburn-yankees-free-agent-contract",
+        "contentDate": "2026-11-30T22:59:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            621112
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rumors"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Reds add Smith on Minor League deal with camp invite (source)",
+        "summaryJa": "P.スミス（CIN）の移籍・契約に関する最新情報",
+        "slug": "pavin-smith-minor-league-contract-with-reds",
+        "url": "https://www.mlb.com/news/pavin-smith-minor-league-contract-with-reds",
+        "contentDate": "2026-11-30T22:47:42.272Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            656976
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Twins, versatile veteran Sosa agree to 2-year contract",
+        "summaryJa": "E.ソーサ（MIN）の移籍・契約に関する最新情報",
+        "slug": "edmundo-sosa-twins-contract",
+        "url": "https://www.mlb.com/news/edmundo-sosa-twins-contract",
+        "contentDate": "2026-11-30T22:46:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [
+            624641
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Dodgers adding Holmes on 2-year, $34M deal (source)",
+        "summaryJa": "C.ホームズ（LAD）の移籍・契約に関する最新情報",
+        "slug": "clay-holmes-dodgers-contract",
+        "url": "https://www.mlb.com/news/clay-holmes-dodgers-contract",
+        "contentDate": "2026-11-30T22:45:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            605280
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here's where CBA negotiations stand ahead of Dec. 1 deadline",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
+        "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
+        "contentDate": "2026-11-30T22:40:03.63Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "More than a homecoming: Peterson buys into Rockies' vision",
+        "summaryJa": "D.ピーターソン（COL）の最新動向をMLB公式が詳報",
+        "slug": "david-peterson-rockies-free-agent-decision",
+        "url": "https://www.mlb.com/news/david-peterson-rockies-free-agent-decision",
+        "contentDate": "2026-11-30T21:46:50.221Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [
+            656849
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "LHP Okert returning to Twins on 1-year deal with club option (sources)",
+        "summaryJa": "S.オーカート（MIN）、復帰へ向けた最新状況",
+        "slug": "steven-okert-contract-with-twins",
+        "url": "https://www.mlb.com/news/steven-okert-contract-with-twins",
+        "contentDate": "2026-11-30T21:31:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [
+            595345
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Morejon, Jazz arrive as proof Blue Jays' free agency approach is paying off",
+        "summaryJa": "J.チゾム Jr.（TOR）の最新動向をMLB公式が詳報",
+        "slug": "adrian-morejon-jazz-chisholm-jr-introduced-by-blue-jays",
+        "url": "https://www.mlb.com/news/adrian-morejon-jazz-chisholm-jr-introduced-by-blue-jays",
+        "contentDate": "2026-11-30T21:19:00Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [
+            665862,
+            670970
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Taira’s intro reflects Blue Jays’ status as major players in Japanese market",
+        "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
+        "slug": "kaima-taira-introduced-by-blue-jays",
+        "url": "https://www.mlb.com/news/kaima-taira-introduced-by-blue-jays",
+        "contentDate": "2026-11-30T21:04:00Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Tyrone Taylor finalizes deal with White Sox, sticking in Chicago",
+        "summaryJa": "T.テイラー（CWS）の移籍・契約に関する最新情報",
+        "slug": "tyrone-taylor-white-sox-free-agent-contract",
+        "url": "https://www.mlb.com/news/tyrone-taylor-white-sox-free-agent-contract",
+        "contentDate": "2026-11-30T20:24:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            621438
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Pirates bolster rotation with Sears, catching depth with Wong (sources)",
+        "summaryJa": "J.シアーズ（PIT）の移籍・契約に関する最新情報",
+        "slug": "jp-sears-connor-wong-pirates-contracts",
+        "url": "https://www.mlb.com/news/jp-sears-connor-wong-pirates-contracts",
+        "contentDate": "2026-11-30T20:08:00Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            676664,
+            657136
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "White Sox name Connor Onion new TV play-by-play voice",
+        "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
+        "slug": "connor-onion-named-white-sox-new-tv-play-by-play-voice",
+        "url": "https://www.mlb.com/news/connor-onion-named-white-sox-new-tv-play-by-play-voice",
+        "contentDate": "2026-11-30T20:08:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Newly extended Ewing has 'fallen in love with being a Met'",
+        "summaryJa": "A.ユーイング（NYM）の移籍・契約に関する最新情報",
+        "slug": "a-j-ewing-talks-contract-extension-with-mets",
+        "url": "https://www.mlb.com/news/a-j-ewing-talks-contract-extension-with-mets",
+        "contentDate": "2026-11-30T20:00:41.891Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            805999
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Latest Tigers injuries and transactions",
+        "summaryJa": "タイガースの負傷状況をMLB公式が詳報",
+        "slug": "tigers-injuries-and-roster-moves",
+        "url": "https://www.mlb.com/news/tigers-injuries-and-roster-moves",
+        "contentDate": "2026-11-30T19:54:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "injury",
+            "transactions",
+            "exclude-from-personalization"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The latest MLB rumors and free-agent news",
+        "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
+        "slug": "mlb-rumors-trades-and-signings",
+        "url": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
+        "contentDate": "2026-11-30T19:52:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rumors"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Peralta radiates trademark warmth, enthusiasm in O’s introduction",
+        "summaryJa": "F.ペラルタ（BAL）の移籍・契約に関する最新情報",
+        "slug": "freddy-peralta-discusses-joining-orioles-belief-in-new-team",
+        "url": "https://www.mlb.com/news/freddy-peralta-discusses-joining-orioles-belief-in-new-team",
+        "contentDate": "2026-11-30T19:34:00.862Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [
+            642547
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A's agree to 1-year deal with veteran infielder Kiner-Falefa (source)",
+        "summaryJa": "I.カイナーファレファ（ATH）の移籍・契約に関する最新情報",
+        "slug": "isiah-kiner-falefa-athletics-contract",
+        "url": "https://www.mlb.com/news/isiah-kiner-falefa-athletics-contract",
+        "contentDate": "2026-11-30T19:22:00Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [
+            643396
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "New Cubs star Sato on coming to Chicago: 'Just a wonderful place'",
+        "summaryJa": "Teruaki Sato（CHC）の最新動向をMLB公式が詳報",
+        "slug": "teruaki-sato-introduced-by-cubs",
+        "url": "https://www.mlb.com/news/teruaki-sato-introduced-by-cubs",
+        "contentDate": "2026-11-30T19:09:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            831664
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Reds add righty Sulser, who pitched for AL champs in '26, on 1-year deal (sources)",
+        "summaryJa": "C.サルサ―（CIN）の移籍・契約に関する最新情報",
+        "slug": "cole-sulser-reds-contract",
+        "url": "https://www.mlb.com/news/cole-sulser-reds-contract",
+        "contentDate": "2026-11-30T19:07:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            642121
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Tatis back to infield? Here's how Padres could work Seiya into mix",
+        "summaryJa": "鈴木 誠也（SD）を巡る注目点をMLB公式が分析",
+        "slug": "seiya-suzuki-fernando-tatis-jr-fit-for-padres-2027",
+        "url": "https://www.mlb.com/news/seiya-suzuki-fernando-tatis-jr-fit-for-padres-2027",
+        "contentDate": "2026-11-30T19:00:22.676Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [
+            673548,
+            665487
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "D-backs nab Japanese righty Takahashi on 1-year deal",
+        "summaryJa": "ダイヤモンドバックスの移籍・契約に関する最新情報",
+        "slug": "kona-takahashi-diamondbacks-deal",
+        "url": "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal",
+        "contentDate": "2026-11-30T18:05:00Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Burleson's extension proves Cards believe they've found a club cornerstone",
+        "summaryJa": "A.バールソン（STL）の移籍・契約に関する最新情報",
+        "slug": "alec-burleson-cardinals-future-contract-extension",
+        "url": "https://www.mlb.com/news/alec-burleson-cardinals-future-contract-extension",
+        "contentDate": "2026-11-30T17:51:43.214Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            676475
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Keeping track of all the moves you might have missed over the holiday",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-moves-thanksgiving-holiday-2026",
+        "url": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
+        "contentDate": "2026-11-30T17:50:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Mets agree to 8-year, $95M extension with Ewing",
+        "summaryJa": "A.ユーイング（NYM）の移籍・契約に関する最新情報",
+        "slug": "a-j-ewing-contract-extension-mets",
+        "url": "https://www.mlb.com/news/a-j-ewing-contract-extension-mets",
+        "contentDate": "2026-11-30T17:49:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            805999
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "D-backs trade for 2021's No. 1 overall Draft pick, send utility man to Pirates",
+        "summaryJa": "H.デービス（AZ）の移籍・契約に関する最新情報",
+        "slug": "henry-davis-traded-to-d-backs-for-tim-tawa",
+        "url": "https://www.mlb.com/news/henry-davis-traded-to-d-backs-for-tim-tawa",
+        "contentDate": "2026-11-30T17:38:00Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            680779,
+            694374
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "trades",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Loáisiga officially signs 2-year deal to return to Yankees",
+        "summaryJa": "J.ロアイシガ（NYY）、復帰へ向けた最新状況",
+        "slug": "jonathan-loaisiga-yankees-contract-2026",
+        "url": "https://www.mlb.com/news/jonathan-loaisiga-yankees-contract-2026",
+        "contentDate": "2026-11-30T17:03:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            642528
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Latest Cubs injuries and transactions",
+        "summaryJa": "カブスの負傷状況をMLB公式が詳報",
+        "slug": "cubs-injuries-and-roster-moves",
+        "url": "https://www.mlb.com/news/cubs-injuries-and-roster-moves",
+        "contentDate": "2026-11-30T16:45:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "injury",
+            "transactions",
+            "exclude-from-personalization"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A 50/50 revenue split could be mutually beneficial; here’s how",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "benefits-of-a-50-50-revenue-split",
+        "url": "https://www.mlb.com/news/benefits-of-a-50-50-revenue-split",
+        "contentDate": "2026-11-30T16:34:37.205Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Baseball has a distribution-of-hope problem",
+        "summaryJa": "MLBの最新情報、勝利を呼び込む活躍",
+        "slug": "mlb-fans-large-market-teams-chance-to-see-world-series-win",
+        "url": "https://www.mlb.com/news/mlb-fans-large-market-teams-chance-to-see-world-series-win",
+        "contentDate": "2026-11-30T16:20:35.358Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "O's add 'Fastball Freddy' to rotation on largest deal for pitcher in franchise history",
+        "summaryJa": "F.ペラルタ（BAL）の移籍・契約に関する最新情報",
+        "slug": "freddy-peralta-orioles-contract",
+        "url": "https://www.mlb.com/news/freddy-peralta-orioles-contract",
+        "contentDate": "2026-11-30T16:17:00Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [
+            642547
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Marlins agree to 1-year deal with Ildemaro Vargas (sources)",
+        "summaryJa": "I.バルガス（MIA）の移籍・契約に関する最新情報",
+        "slug": "ildemaro-vargas-deal-with-marlins",
+        "url": "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
+        "contentDate": "2026-11-30T16:01:00Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [
+            545121
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "rumors",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Sanoja agrees to 7-year extension with Marlins (sources)",
         "summaryJa": "J.サノーハ（MIA）の最新動向をMLB公式が詳報",
         "slug": "javier-sanoja-marlins-extension",
         "url": "https://www.mlb.com/news/javier-sanoja-marlins-extension",
-        "contentDate": "2026-11-30T14:10:37.73Z",
+        "contentDate": "2026-11-30T15:46:00Z",
         "teamIds": [
             146
         ],
@@ -18,7 +1224,27 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Inspired by sister's journey, Báez hosts charity 5K in Puerto Rico hometown",
+        "summaryJa": "J.バイエズ（DET）の最新動向をMLB公式が詳報",
+        "slug": "javier-baez-hosts-charity-5k-in-puerto-rico",
+        "url": "https://www.mlb.com/news/javier-baez-hosts-charity-5k-in-puerto-rico",
+        "contentDate": "2026-11-30T15:30:32.036Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            595879
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "community"
+        ],
+        "sourceScopes": [
             "球団公式"
         ]
     },
@@ -39,7 +1265,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -61,7 +1286,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -83,7 +1307,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -135,55 +1358,6 @@
         ]
     },
     {
-        "headline": "Keeping track of all the moves you might have missed over the holiday",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-moves-thanksgiving-holiday-2026",
-        "url": "https://www.mlb.com/news/mlb-moves-thanksgiving-holiday-2026",
-        "contentDate": "2026-11-30T04:19:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Hot Stove Rumors: Blue Jays, Yankees, Dylan Crews, Cardinals, Woodruff",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-rumors-and-2026-27-free-agent-news-november-29",
-        "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-29",
-        "contentDate": "2026-11-30T03:52:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "rumors"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The latest MLB rumors and free-agent news",
-        "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
-        "slug": "mlb-rumors-trades-and-signings",
-        "url": "https://www.mlb.com/news/mlb-rumors-trades-and-signings",
-        "contentDate": "2026-11-30T03:24:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rumors"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Burleson agrees to extension with Cardinals (source)",
         "summaryJa": "A.バールソン（STL）の最新動向をMLB公式が詳報",
         "slug": "alec-burleson-st-louis-cardinals-extension",
@@ -201,7 +1375,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -223,7 +1396,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -242,7 +1414,6 @@
             "home-run"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -264,7 +1435,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -286,30 +1456,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
-        "summaryJa": "今永 昇太（TEX）の移籍・契約に関する最新情報",
-        "slug": "shota-imanaga-rangers-contract",
-        "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
-        "contentDate": "2026-11-29T20:45:00Z",
-        "teamIds": [
-            140
-        ],
-        "playerIds": [
-            684007
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "rumors",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -330,30 +1476,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Busy Rangers bolster OF with deals for Raley, Mullins (source)",
-        "summaryJa": "L.レイリー（TEX）の移籍・契約に関する最新情報",
-        "slug": "luke-raley-rangers-contract",
-        "url": "https://www.mlb.com/news/luke-raley-rangers-contract",
-        "contentDate": "2026-11-29T20:20:00Z",
-        "teamIds": [
-            140
-        ],
-        "playerIds": [
-            670042,
-            656775
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -375,24 +1497,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "How to watch Monday's MLB introductory press conferences",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "watch-mlb-press-conferences-on-monday-nov-30",
-        "url": "https://www.mlb.com/news/watch-mlb-press-conferences-on-monday-nov-30",
-        "contentDate": "2026-11-29T19:57:31.535Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -456,7 +1560,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -497,25 +1600,7 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "5 questions about free-agent market after flurry of moves",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-free-agency-questions-entering-december-2026",
-        "url": "https://www.mlb.com/news/mlb-free-agency-questions-entering-december-2026",
-        "contentDate": "2026-11-29T17:29:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -540,28 +1625,6 @@
         ]
     },
     {
-        "headline": "Twins, versatile veteran Sosa agree to 2-year contract (source)",
-        "summaryJa": "E.ソーサ（MIN）の移籍・契約に関する最新情報",
-        "slug": "edmundo-sosa-twins-contract",
-        "url": "https://www.mlb.com/news/edmundo-sosa-twins-contract",
-        "contentDate": "2026-11-29T05:08:00Z",
-        "teamIds": [
-            142
-        ],
-        "playerIds": [
-            624641
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
         "headline": "A 2026 performance from each team to be thankful for",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "best-2026-performance-from-each-mlb-team",
@@ -574,7 +1637,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -618,29 +1680,6 @@
         ]
     },
     {
-        "headline": "How will AL champs' rotation stack up for 2027?",
-        "summaryJa": "D.ラスムッセン（TB）を巡る注目点をMLB公式が分析",
-        "slug": "rays-rotation-outlook-for-2027",
-        "url": "https://www.mlb.com/news/rays-rotation-outlook-for-2027",
-        "contentDate": "2026-11-29T00:34:03.106Z",
-        "teamIds": [
-            139
-        ],
-        "playerIds": [
-            656876,
-            643377,
-            686752,
-            693855
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Mets secure Benge with 8-year, $130M extension (source)",
         "summaryJa": "C.ベンジ（NYM）の最新動向をMLB公式が詳報",
         "slug": "carson-benge-mets-extension",
@@ -658,7 +1697,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -680,7 +1718,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -700,71 +1737,6 @@
         "taxonomy": [
             "transactions",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Mets adding lefty reliever Vesia on 3-year deal (sources)",
-        "summaryJa": "A.ベシア（NYM）の移籍・契約に関する最新情報",
-        "slug": "alex-vesia-mets-contract",
-        "url": "https://www.mlb.com/news/alex-vesia-mets-contract",
-        "contentDate": "2026-11-28T23:15:00Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            681911
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "White Sox reach 2-year deal with veteran RHP Martinez (source)",
-        "summaryJa": "N.マルティネス（CWS）の移籍・契約に関する最新情報",
-        "slug": "nick-martinez-white-sox-contract",
-        "url": "https://www.mlb.com/news/nick-martinez-white-sox-contract",
-        "contentDate": "2026-11-28T22:33:00Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [
-            607259
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Right-hander Canning joins Cardinals on one-year deal (source)",
-        "summaryJa": "G.キャニング（STL）の移籍・契約に関する最新情報",
-        "slug": "griffin-canning-cardinals-contract",
-        "url": "https://www.mlb.com/news/griffin-canning-cardinals-contract",
-        "contentDate": "2026-11-28T22:22:25.303Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [
-            656288
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
         ],
         "sourceScopes": [
             "球団公式"
@@ -814,47 +1786,6 @@
         ]
     },
     {
-        "headline": "Dubón inks 3-year, $30 million deal to stay in Atlanta",
-        "summaryJa": "M.デュボーン（ATL）の移籍・契約に関する最新情報",
-        "slug": "mauricio-dubon-contract-braves",
-        "url": "https://www.mlb.com/news/mauricio-dubon-contract-braves",
-        "contentDate": "2026-11-28T20:52:00Z",
-        "teamIds": [
-            144
-        ],
-        "playerIds": [
-            643289
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "D-backs nab Japanese righty Takahashi on 1-year deal",
-        "summaryJa": "ダイヤモンドバックスの移籍・契約に関する最新情報",
-        "slug": "kona-takahashi-diamondbacks-deal",
-        "url": "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal",
-        "contentDate": "2026-11-28T19:35:00Z",
-        "teamIds": [
-            109
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Robert returns to Orioles on 1-year deal",
         "summaryJa": "L.ロバート Jr.（BAL）、復帰へ向けた最新状況",
         "slug": "luis-robert-jr-contract-orioles",
@@ -892,25 +1823,6 @@
         "taxonomy": [
             "trades",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Which righty starter could balance Red Sox's rotation?",
-        "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
-        "slug": "red-sox-options-for-right-handed-starters-on-free-agent-market",
-        "url": "https://www.mlb.com/news/red-sox-options-for-right-handed-starters-on-free-agent-market",
-        "contentDate": "2026-11-28T17:11:00Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "rumors"
         ],
         "sourceScopes": [
             "球団公式"
@@ -1136,28 +2048,6 @@
         ]
     },
     {
-        "headline": "D-backs trade for 2021's No. 1 overall Draft pick, send utility man to Pirates",
-        "summaryJa": "H.デービス（AZ）の移籍・契約に関する最新情報",
-        "slug": "henry-davis-traded-to-d-backs-for-tim-tawa",
-        "url": "https://www.mlb.com/news/henry-davis-traded-to-d-backs-for-tim-tawa",
-        "contentDate": "2026-11-27T20:09:00Z",
-        "teamIds": [
-            109
-        ],
-        "playerIds": [
-            680779,
-            694374
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "trades",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Blue Jays bring in Japanese ERA leader Taira on five-year deal",
         "summaryJa": "ブルージェイズの移籍・契約に関する最新情報",
         "slug": "blue-jays-kaima-taira-free-agent-contract",
@@ -1310,27 +2200,6 @@
         ]
     },
     {
-        "headline": "Mets finalize Ewing's 8-year, $95 million extension",
-        "summaryJa": "A.ユーイング（NYM）の移籍・契約に関する最新情報",
-        "slug": "a-j-ewing-contract-extension-mets",
-        "url": "https://www.mlb.com/news/a-j-ewing-contract-extension-mets",
-        "contentDate": "2026-11-27T15:16:00Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            805999
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Feeling healthy, free agent Woodruff sets sights on pitching in '27",
         "summaryJa": "B.ウッドラフ（MIL）の最新動向をMLB公式が詳報",
         "slug": "brandon-woodruff-plans-to-pitch-in-2027",
@@ -1411,27 +2280,6 @@
         ],
         "gamePks": [],
         "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Loáisiga reunites with Yankees on 2-year deal",
-        "summaryJa": "J.ロアイシガ（NYY）の移籍・契約に関する最新情報",
-        "slug": "jonathan-loaisiga-yankees-contract-2026",
-        "url": "https://www.mlb.com/news/jonathan-loaisiga-yankees-contract-2026",
-        "contentDate": "2026-11-26T19:07:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            642528
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
             "apple-news"
         ],
         "sourceScopes": [
@@ -1569,7 +2417,6 @@
             "mlb-top-prospects"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1673,35 +2520,17 @@
         ]
     },
     {
-        "headline": "Latest Guardians injuries and transactions",
-        "summaryJa": "ガーディアンズの負傷状況をMLB公式が詳報",
-        "slug": "guardians-injuries-and-roster-moves",
-        "url": "https://www.mlb.com/news/guardians-injuries-and-roster-moves",
-        "contentDate": "2026-11-25T20:57:00Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "injury",
-            "transactions",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Reds bring back catcher Stephenson on 2-year deal with player option",
-        "summaryJa": "レッズの移籍・契約に関する最新情報",
+        "summaryJa": "T.スティーブンソン（CIN）の移籍・契約に関する最新情報",
         "slug": "tyler-stephenson-reds-contract",
         "url": "https://www.mlb.com/news/tyler-stephenson-reds-contract",
         "contentDate": "2026-11-25T20:52:00Z",
         "teamIds": [
             113
         ],
-        "playerIds": [],
+        "playerIds": [
+            663886
+        ],
         "gamePks": [],
         "taxonomy": [
             "apple-news",
@@ -2256,27 +3085,6 @@
         ]
     },
     {
-        "headline": "Tyrone Taylor agrees to deal with White Sox, sticking in Chicago (source)",
-        "summaryJa": "T.テイラー（CWS）の移籍・契約に関する最新情報",
-        "slug": "tyrone-taylor-white-sox-free-agent-contract",
-        "url": "https://www.mlb.com/news/tyrone-taylor-white-sox-free-agent-contract",
-        "contentDate": "2026-11-24T23:35:00Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [
-            621438
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Was Wrobleski's All-Star season enough to earn rotation spot in 2027?",
         "summaryJa": "J.ロブレスキー（LAD）の最新動向をMLB公式が詳報",
         "slug": "justin-wrobleski-competing-for-spot-in-dodgers-2027-rotation",
@@ -2388,27 +3196,6 @@
         "gamePks": [],
         "taxonomy": [
             "pit-inside-the-pirates"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "O's add 'Fastball Freddy' to rotation on largest deal for pitcher in franchise history",
-        "summaryJa": "F.ペラルタ（BAL）の移籍・契約に関する最新情報",
-        "slug": "freddy-peralta-orioles-contract",
-        "url": "https://www.mlb.com/news/freddy-peralta-orioles-contract",
-        "contentDate": "2026-11-24T20:52:00Z",
-        "teamIds": [
-            110
-        ],
-        "playerIds": [
-            642547
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
         ],
         "sourceScopes": [
             "球団公式"
@@ -2654,28 +3441,6 @@
             "community",
             "uya-cincinnati",
             "youth-baseball"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "What to expect from Japanese superstar Sato in the Majors",
-        "summaryJa": "Teruaki Sato（CHC）の最新動向をMLB公式が詳報",
-        "slug": "what-to-expect-from-teruaki-sato-in-majors",
-        "url": "https://www.mlb.com/news/what-to-expect-from-teruaki-sato-in-majors",
-        "contentDate": "2026-11-24T15:40:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [
-            831664
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "japan",
-            "japan-related"
         ],
         "sourceScopes": [
             "球団公式"
@@ -3086,25 +3851,6 @@
         ]
     },
     {
-        "headline": "Where does Blue Jays' rotation stand before potential additions?",
-        "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
-        "slug": "blue-jays-starting-rotation-projection-ahead-of-2027",
-        "url": "https://www.mlb.com/news/blue-jays-starting-rotation-projection-ahead-of-2027",
-        "contentDate": "2026-11-23T15:14:36.105Z",
-        "teamIds": [
-            141
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "rumors"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Phanta Claus Returns! Phillies announce Thanksgiving Weekend holiday shopping events, fan experiences & savings, Nov. 27-29",
         "summaryJa": "フィリーズ、復帰へ向けた最新状況",
         "slug": "phillies-thanksgiving-weekend-holiday-shopping-events",
@@ -3217,25 +3963,6 @@
         ]
     },
     {
-        "headline": "Rotation a 'blank canvas,' here are SD's options with Skubal no longer in play",
-        "summaryJa": "パドレスの最新動向をMLB公式が詳報",
-        "slug": "padres-starting-pitching-plans-after-missing-out-on-tarik-skubal",
-        "url": "https://www.mlb.com/news/padres-starting-pitching-plans-after-missing-out-on-tarik-skubal",
-        "contentDate": "2026-11-23T01:18:53.538Z",
-        "teamIds": [
-            135
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rumors",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Could the Orioles use prospects for a big trade?",
         "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
         "slug": "mlb-teams-with-prospects-to-trade-offseason-2026",
@@ -3338,27 +4065,6 @@
             "injury",
             "transactions",
             "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Who's on first? It can't be Rice AND García -- so here are some solutions",
-        "summaryJa": "L.ガルシア Jr.（NYY）の最新動向をMLB公式が詳報",
-        "slug": "ben-rice-luis-garcia-jr-yankees-first-base-options-for-2027",
-        "url": "https://www.mlb.com/news/ben-rice-luis-garcia-jr-yankees-first-base-options-for-2027",
-        "contentDate": "2026-11-22T21:09:00.681Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            671277,
-            700250
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -3578,13 +4284,11 @@
     },
     {
         "headline": "Which Brewers prospects could break out in 2027?",
-        "summaryJa": "Brady Ebel（MIL）ら注目選手の最新動向",
+        "summaryJa": "Brady Ebelら注目選手の最新動向",
         "slug": "brady-ebel-matthew-wood-excelling-for-brewers-in-minor-leagues",
         "url": "https://www.mlb.com/news/brady-ebel-matthew-wood-excelling-for-brewers-in-minor-leagues",
         "contentDate": "2026-11-21T14:11:32.481Z",
-        "teamIds": [
-            158
-        ],
+        "teamIds": [],
         "playerIds": [
             815816,
             805807,
@@ -3661,28 +4365,6 @@
             "apple-news",
             "trades",
             "transactions"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Dodgers acquire INF Royce Lewis from Twins",
-        "summaryJa": "R.ルイス（LAD）の移籍・契約に関する最新情報",
-        "slug": "royce-lewis-dodgers-twins-trade",
-        "url": "https://www.mlb.com/news/royce-lewis-dodgers-twins-trade",
-        "contentDate": "2026-11-21T02:31:00Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [
-            668904,
-            676272
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "trades",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -4124,29 +4806,6 @@
         ]
     },
     {
-        "headline": "Yankees non-tender former Rookie of the Year Gil, reliever Cruz",
-        "summaryJa": "L.ヒル（NYY）の最新動向をMLB公式が詳報",
-        "slug": "yankees-non-tender-decisions-2026",
-        "url": "https://www.mlb.com/news/yankees-non-tender-decisions-2026",
-        "contentDate": "2026-11-20T23:31:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            661563,
-            518585
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
-            "apple-news",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Cardinals non-tender former first-round pick Nolan Gorman",
         "summaryJa": "N.ゴーマン（STL）の最新動向をMLB公式が詳報",
         "slug": "nolan-gorman-non-tendered-by-cardinals",
@@ -4308,24 +4967,6 @@
         "taxonomy": [
             "apple-news",
             "injury"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "After busy day in office, Cashman hits field to Sleep Out for good cause",
-        "summaryJa": "ヤンキースの最新動向をMLB公式が詳報",
-        "slug": "brian-cashman-on-yankees-offseason-moves-sleep-out-charity-event",
-        "url": "https://www.mlb.com/news/brian-cashman-on-yankees-offseason-moves-sleep-out-charity-event",
-        "contentDate": "2026-11-20T14:07:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -4539,25 +5180,6 @@
             "injury",
             "transactions",
             "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "More than a meal: Reds help serve families Thanksgiving cheer",
-        "summaryJa": "レッズの最新動向をMLB公式が詳報",
-        "slug": "reds-freestore-foodbank-thanksgiving-meal-giveaway-2026",
-        "url": "https://www.mlb.com/news/reds-freestore-foodbank-thanksgiving-meal-giveaway-2026",
-        "contentDate": "2026-11-19T21:58:25.8Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "community",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -4785,27 +5407,6 @@
         ]
     },
     {
-        "headline": "The case for -- and against -- dealing Burleson or Winn",
-        "summaryJa": "M.ウィン（STL）の移籍・契約に関する最新情報",
-        "slug": "cardinals-options-alec-burleson-masyn-winn",
-        "url": "https://www.mlb.com/news/cardinals-options-alec-burleson-masyn-winn",
-        "contentDate": "2026-11-19T12:46:43.257Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [
-            691026,
-            676475
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Pagán brings a veteran leadership to back end of Detroit's bullpen",
         "summaryJa": "E.パガーン（DET）の移籍・契約に関する最新情報",
         "slug": "emilio-pagan-discusses-signing-with-tigers",
@@ -4846,13 +5447,11 @@
     },
     {
         "headline": "Big 2027 could be in store for these Guardians prospects",
-        "summaryJa": "ガーディアンズら注目選手の最新動向",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
         "slug": "guardians-prospects-who-performed-well-in-2026",
         "url": "https://www.mlb.com/news/guardians-prospects-who-performed-well-in-2026",
         "contentDate": "2026-11-19T12:12:01.478Z",
-        "teamIds": [
-            114
-        ],
+        "teamIds": [],
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
@@ -5086,46 +5685,6 @@
         ]
     },
     {
-        "headline": "Latest Angels injuries & transactions",
-        "summaryJa": "エンゼルスの負傷状況をMLB公式が詳報",
-        "slug": "angels-injuries-and-roster-moves",
-        "url": "https://www.mlb.com/news/angels-injuries-and-roster-moves",
-        "contentDate": "2026-11-18T20:12:00Z",
-        "teamIds": [
-            108
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "injury",
-            "transactions",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Latest Tigers injuries and transactions",
-        "summaryJa": "タイガースの負傷状況をMLB公式が詳報",
-        "slug": "tigers-injuries-and-roster-moves",
-        "url": "https://www.mlb.com/news/tigers-injuries-and-roster-moves",
-        "contentDate": "2026-11-18T19:17:00Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "injury",
-            "transactions",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Twins win 2026 Selig Award for Philanthropic Excellence",
         "summaryJa": "ツインズ、勝利を呼び込む活躍",
         "slug": "twins-win-2026-selig-award-philanthropic-excellence",
@@ -5139,27 +5698,6 @@
         "taxonomy": [
             "apple-news",
             "mlb-community-org"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Silver Slugger caps breakout year for Meidroth, White Sox",
-        "summaryJa": "C.マイドロース（CWS）の最新動向をMLB公式が詳報",
-        "slug": "chase-meidroth-discusses-winning-silver-slugger-award",
-        "url": "https://www.mlb.com/news/chase-meidroth-discusses-winning-silver-slugger-award",
-        "contentDate": "2026-11-18T16:29:17.661Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [
-            805367
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "silver-slugger-award"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5185,13 +5723,11 @@
     },
     {
         "headline": "Prized Trade Deadline acquisition Lalane embracing new chapter with Giants",
-        "summaryJa": "Henry Lalane（SF）の移籍・契約に関する最新情報",
+        "summaryJa": "Henry Lalaneの移籍・契約に関する最新情報",
         "slug": "henry-lalane-settling-in-with-giants",
         "url": "https://www.mlb.com/news/henry-lalane-settling-in-with-giants",
         "contentDate": "2026-11-18T15:21:00Z",
-        "teamIds": [
-            137
-        ],
+        "teamIds": [],
         "playerIds": [
             700649
         ],
@@ -5304,47 +5840,6 @@
         ]
     },
     {
-        "headline": "Jeffers accepts qualifying offer to remain with Twins",
-        "summaryJa": "R.ジェファーズ（MIN）の最新動向をMLB公式が詳報",
-        "slug": "ryan-jeffers-accepts-twins-qualifying-offer",
-        "url": "https://www.mlb.com/news/ryan-jeffers-accepts-twins-qualifying-offer",
-        "contentDate": "2026-11-18T05:37:00Z",
-        "teamIds": [
-            142
-        ],
-        "playerIds": [
-            680777
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Latest Cubs injuries and transactions",
-        "summaryJa": "カブスの負傷状況をMLB公式が詳報",
-        "slug": "cubs-injuries-and-roster-moves",
-        "url": "https://www.mlb.com/news/cubs-injuries-and-roster-moves",
-        "contentDate": "2026-11-18T03:27:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "injury",
-            "transactions",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Rangers add pitcher Josh White off waivers before Rule 5 deadline",
         "summaryJa": "J.ホワイト（TEX）の移籍・契約に関する最新情報",
         "slug": "josh-white-claimed-on-waivers-by-rangers",
@@ -5415,13 +5910,11 @@
     },
     {
         "headline": "Rays add No. 18 prospect Xavier Isaac to 40-man roster",
-        "summaryJa": "X.アイザック（TB）ら注目選手の最新動向",
+        "summaryJa": "X.アイザックら注目選手の最新動向",
         "slug": "xavier-isaac-added-to-rays-40-man-roster",
         "url": "https://www.mlb.com/news/xavier-isaac-added-to-rays-40-man-roster",
         "contentDate": "2026-11-18T02:16:00Z",
-        "teamIds": [
-            139
-        ],
+        "teamIds": [],
         "playerIds": [
             800060
         ],
@@ -5436,60 +5929,13 @@
     },
     {
         "headline": "A's add prospect Conn to 40-man, deal for 2 pitchers in roster shuffle",
-        "summaryJa": "Cole Conn（ATH）の移籍・契約に関する最新情報",
+        "summaryJa": "Cole Connの移籍・契約に関する最新情報",
         "slug": "cole-conn-added-to-a-s-40-man-roster",
         "url": "https://www.mlb.com/news/cole-conn-added-to-a-s-40-man-roster",
         "contentDate": "2026-11-18T01:29:44.701Z",
-        "teamIds": [
-            133
-        ],
+        "teamIds": [],
         "playerIds": [
             813833
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions",
-            "mlb-top-prospects"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Reds add No. 22 prospect Carter Graham to 40-man roster",
-        "summaryJa": "Carter Graham（CIN）ら注目選手の最新動向",
-        "slug": "carter-graham-added-to-reds-40-man-roster-ahead-of-rule-5-draft",
-        "url": "https://www.mlb.com/news/carter-graham-added-to-reds-40-man-roster-ahead-of-rule-5-draft",
-        "contentDate": "2026-11-18T01:04:41.979Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [
-            807728
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "mlb-top-prospects",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Tigers add fast-rising prospect Graham to 40-man roster, DFA Vierling",
-        "summaryJa": "M.ビアリング（DET）の移籍・契約に関する最新情報",
-        "slug": "tigers-peyton-graham-40-man-roster-matt-vierling-designated-for-assignment",
-        "url": "https://www.mlb.com/news/tigers-peyton-graham-40-man-roster-matt-vierling-designated-for-assignment",
-        "contentDate": "2026-11-18T00:59:20.174Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [
-            663837,
-            689931
         ],
         "gamePks": [],
         "taxonomy": [
@@ -5544,13 +5990,11 @@
     },
     {
         "headline": "O's add 7 prospects to 40-man roster ahead of Rule 5 deadline",
-        "summaryJa": "E.ブラッドフィールドJr（BAL）ら注目選手の最新動向",
+        "summaryJa": "E.ブラッドフィールドJrら注目選手の最新動向",
         "slug": "orioles-prospects-protected-rule-5-draft-40-man-roster-2026",
         "url": "https://www.mlb.com/news/orioles-prospects-protected-rule-5-draft-40-man-roster-2026",
         "contentDate": "2026-11-18T00:16:15.037Z",
-        "teamIds": [
-            110
-        ],
+        "teamIds": [],
         "playerIds": [
             690961,
             800406,
@@ -5571,13 +6015,11 @@
     },
     {
         "headline": "Marlins' MiLB pitcher of the year highlights list of prospects added to 40-man roster",
-        "summaryJa": "マーリンズら注目選手の最新動向",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
         "slug": "marlins-eliazar-dishmey-prospects-40-man-roster",
         "url": "https://www.mlb.com/news/marlins-eliazar-dishmey-prospects-40-man-roster",
         "contentDate": "2026-11-18T00:07:30.268Z",
-        "teamIds": [
-            146
-        ],
+        "teamIds": [],
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
@@ -5591,13 +6033,11 @@
     },
     {
         "headline": "Guardians add trio of Top 30 prospects to 40-man roster",
-        "summaryJa": "Justin Campbell（CLE）ら注目選手の最新動向",
+        "summaryJa": "Justin Campbellら注目選手の最新動向",
         "slug": "guardians-add-three-prospects-to-40-man-roster",
         "url": "https://www.mlb.com/news/guardians-add-three-prospects-to-40-man-roster",
         "contentDate": "2026-11-18T00:07:28.176Z",
-        "teamIds": [
-            114
-        ],
+        "teamIds": [],
         "playerIds": [
             683235,
             687627,
@@ -5606,27 +6046,6 @@
         "gamePks": [],
         "taxonomy": [
             "apple-news",
-            "transactions",
-            "mlb-top-prospects"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Twins decline to add Mercedes to roster ahead of Rule 5 Draft",
-        "summaryJa": "Yasser Mercedes（MIN）の最新動向をMLB公式が詳報",
-        "slug": "twins-do-not-add-any-players-to-roster-ahead-of-rule-5-draft",
-        "url": "https://www.mlb.com/news/twins-do-not-add-any-players-to-roster-ahead-of-rule-5-draft",
-        "contentDate": "2026-11-18T00:06:14.869Z",
-        "teamIds": [
-            142
-        ],
-        "playerIds": [
-            703160
-        ],
-        "gamePks": [],
-        "taxonomy": [
             "transactions",
             "mlb-top-prospects"
         ],
@@ -5695,26 +6114,6 @@
         ]
     },
     {
-        "headline": "Latest Yankees injuries and transactions",
-        "summaryJa": "ヤンキースの負傷状況をMLB公式が詳報",
-        "slug": "yankees-injuries-and-roster-moves",
-        "url": "https://www.mlb.com/news/yankees-injuries-and-roster-moves",
-        "contentDate": "2026-11-17T23:47:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "injury",
-            "transactions",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Latest Royals injuries & transactions",
         "summaryJa": "ロイヤルズの負傷状況をMLB公式が詳報",
         "slug": "royals-injuries-and-roster-moves",
@@ -5756,13 +6155,11 @@
     },
     {
         "headline": "No. 8 prospect Cox among trio of Rockies added to 40-man roster",
-        "summaryJa": "Jackson Cox（COL）ら注目選手の最新動向",
+        "summaryJa": "Jackson Coxら注目選手の最新動向",
         "slug": "jackson-cox-jack-mahoney-bryant-betancourt-rockies-40-man-roster",
         "url": "https://www.mlb.com/news/jackson-cox-jack-mahoney-bryant-betancourt-rockies-40-man-roster",
         "contentDate": "2026-11-17T23:12:52.373Z",
-        "teamIds": [
-            115
-        ],
+        "teamIds": [],
         "playerIds": [
             702484,
             694968,
@@ -5793,29 +6190,6 @@
             "injury",
             "transactions",
             "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Royals add 30-30 prospect Roccaforte, righty Braun to 40-man",
-        "summaryJa": "C.ロッカフォート（KC）ら注目選手の最新動向",
-        "slug": "royals-add-two-prospects-to-40-man-roster",
-        "url": "https://www.mlb.com/news/royals-add-two-prospects-to-40-man-roster",
-        "contentDate": "2026-11-17T23:07:22.477Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [
-            811287,
-            814351
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions",
-            "mlb-top-prospects"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5883,13 +6257,11 @@
     },
     {
         "headline": "RHPs Polo, De Grandpre added to 40-man roster; RHP Foster claimed",
-        "summaryJa": "Cedric De Grandpre（ATL）の移籍・契約に関する最新情報",
+        "summaryJa": "Cedric De Grandpreの移籍・契約に関する最新情報",
         "slug": "davis-polo-cedric-de-grandpre-added-to-braves-40-man-roster",
         "url": "https://www.mlb.com/news/davis-polo-cedric-de-grandpre-added-to-braves-40-man-roster",
         "contentDate": "2026-11-17T22:23:59.685Z",
-        "teamIds": [
-            144
-        ],
+        "teamIds": [],
         "playerIds": [
             678142,
             671382
@@ -5919,27 +6291,6 @@
             "injury",
             "transactions",
             "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Phillies protect rising prospect Rincon from Rule 5 Draft",
-        "summaryJa": "B.リンカン（PHI）ら注目選手の最新動向",
-        "slug": "bryan-rincon-phillies-40-man-roster-rule-5-draft2026",
-        "url": "https://www.mlb.com/news/bryan-rincon-phillies-40-man-roster-rule-5-draft2026",
-        "contentDate": "2026-11-17T21:47:15.61Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            804858
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "mlb-top-prospects"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5991,13 +6342,11 @@
     },
     {
         "headline": "Angels add OF prospects Rada, Rodriguez to roster ahead of Rule 5 Draft deadline",
-        "summaryJa": "N.ラダ（LAA）ら注目選手の最新動向",
+        "summaryJa": "N.ラダら注目選手の最新動向",
         "slug": "angels-add-two-outfield-prospects-to-40-man-roster",
         "url": "https://www.mlb.com/news/angels-add-two-outfield-prospects-to-40-man-roster",
         "contentDate": "2026-11-17T20:59:18.66Z",
-        "teamIds": [
-            108
-        ],
+        "teamIds": [],
         "playerIds": [
             703185,
             804558
@@ -6006,6 +6355,27 @@
         "taxonomy": [
             "transactions",
             "mlb-top-prospects"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Red Sox sign breakout postseason star Bauers to 4-year deal",
+        "summaryJa": "J.バウアーズ（BOS）の移籍・契約に関する最新情報",
+        "slug": "jake-bauers-4-year-contract-with-red-sox",
+        "url": "https://www.mlb.com/news/jake-bauers-4-year-contract-with-red-sox",
+        "contentDate": "2026-11-17T20:23:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            641343
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6073,27 +6443,6 @@
             "apple-news",
             "savant",
             "player-tracking"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "4-year extension with Nats a fairy-tale moment for Young",
-        "summaryJa": "J.ヤング（WSH）の最新動向をMLB公式が詳報",
-        "slug": "jacob-young-discusses-extension-with-nationals",
-        "url": "https://www.mlb.com/news/jacob-young-discusses-extension-with-nationals",
-        "contentDate": "2026-11-16T21:56:14.591Z",
-        "teamIds": [
-            120
-        ],
-        "playerIds": [
-            696285
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6182,24 +6531,6 @@
         ]
     },
     {
-        "headline": "Offseason goal for Dipoto: Improve Mariners' defense",
-        "summaryJa": "マリナーズの最新動向をMLB公式が詳報",
-        "slug": "jerry-dipoto-prioritizing-defense-for-mariners",
-        "url": "https://www.mlb.com/news/jerry-dipoto-prioritizing-defense-for-mariners",
-        "contentDate": "2026-11-16T16:09:01.382Z",
-        "teamIds": [
-            136
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "3 Rangers takeaways from the GM Meetings",
         "summaryJa": "レンジャーズの最新動向をMLB公式が詳報",
         "slug": "rangers-takeaways-from-2026-general-managers-meetings",
@@ -6238,46 +6569,6 @@
             "trades",
             "transactions",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Rojas gets worthy send-off during final pro game in Miami",
-        "summaryJa": "M.ロハスの最新動向をMLB公式が詳報",
-        "slug": "miguel-rojas-plays-in-last-professional-baseball-game",
-        "url": "https://www.mlb.com/news/miguel-rojas-plays-in-last-professional-baseball-game",
-        "contentDate": "2026-11-15T23:41:02.851Z",
-        "teamIds": [],
-        "playerIds": [
-            500743
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Breaking down Brice Turang's 2026 season",
-        "summaryJa": "B.テュラング（MIL）を巡る注目点をMLB公式が分析",
-        "slug": "brice-turang-2026-analysis",
-        "url": "https://www.mlb.com/news/brice-turang-2026-analysis",
-        "contentDate": "2026-11-14T22:05:00Z",
-        "teamIds": [
-            158
-        ],
-        "playerIds": [
-            668930
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "player-tracking",
-            "savant"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6354,25 +6645,6 @@
         "gamePks": [],
         "taxonomy": [
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Pitching prospect Flesland has strong '26 campaign across Minors, AFL",
-        "summaryJa": "ロッキーズら注目選手の最新動向",
-        "slug": "stu-flesland-iii-impresses-in-minor-leagues-and-arizona-fall-league-in-2026",
-        "url": "https://www.mlb.com/news/stu-flesland-iii-impresses-in-minor-leagues-and-arizona-fall-league-in-2026",
-        "contentDate": "2026-11-14T14:31:47.216Z",
-        "teamIds": [
-            115
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "arizona-fall-league"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6603,26 +6875,6 @@
         ]
     },
     {
-        "headline": "Latest Twins injuries & transactions",
-        "summaryJa": "ツインズの負傷状況をMLB公式が詳報",
-        "slug": "twins-injuries-and-roster-moves",
-        "url": "https://www.mlb.com/news/twins-injuries-and-roster-moves",
-        "contentDate": "2026-11-11T04:13:00Z",
-        "teamIds": [
-            142
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "injury",
-            "transactions",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Mozeliak happy to assist Angels' new ownership in GM search, offseason",
         "summaryJa": "エンゼルスの最新動向をMLB公式が詳報",
         "slug": "john-mozeliak-talks-angels-new-ownership-plans-at-gm-meetings",
@@ -6678,24 +6930,6 @@
         ]
     },
     {
-        "headline": "New GM Castro, POBO Smith give glimpse into vision for A's",
-        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
-        "slug": "cam-castro-introduced-as-athletics-general-manager",
-        "url": "https://www.mlb.com/news/cam-castro-introduced-as-athletics-general-manager",
-        "contentDate": "2026-11-06T02:14:43.472Z",
-        "teamIds": [
-            133
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Latest D-backs injuries & transactions",
         "summaryJa": "ダイヤモンドバックスの負傷状況をMLB公式が詳報",
         "slug": "d-backs-injuries-and-roster-moves",
@@ -6730,26 +6964,6 @@
             "injury",
             "transactions",
             "apple-news",
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Latest Rangers injuries & transactions",
-        "summaryJa": "レンジャーズの負傷状況をMLB公式が詳報",
-        "slug": "rangers-injuries-and-roster-moves",
-        "url": "https://www.mlb.com/news/rangers-injuries-and-roster-moves",
-        "contentDate": "2026-10-29T22:25:00Z",
-        "teamIds": [
-            140
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "injury",
-            "transactions",
             "exclude-from-personalization"
         ],
         "sourceScopes": [
