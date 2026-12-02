@@ -1500,6 +1500,11 @@
                     "tenThousands": 500
                 },
                 {
+                    "name": "Aaron Civale",
+                    "years": 1,
+                    "tenThousands": 400
+                },
+                {
                     "name": "Adrian Morejon",
                     "years": 5,
                     "tenThousands": 11500
@@ -1548,6 +1553,11 @@
                     "name": "Cole Sulser",
                     "years": 1,
                     "tenThousands": 125
+                },
+                {
+                    "name": "Craig Kimbrel",
+                    "years": 1,
+                    "tenThousands": 150
                 },
                 {
                     "name": "Darwinzon Hernández",
@@ -1630,9 +1640,19 @@
                     "tenThousands": 500
                 },
                 {
+                    "name": "Hiromi Itoh",
+                    "years": 1,
+                    "tenThousands": 800
+                },
+                {
                     "name": "Ildemaro Vargas",
                     "years": 1,
                     "tenThousands": 300
+                },
+                {
+                    "name": "Isiah Kiner-Falefa",
+                    "years": 1,
+                    "tenThousands": 600
                 },
                 {
                     "name": "Jacob Waguespack",
@@ -1735,6 +1755,11 @@
                     "tenThousands": 10800
                 },
                 {
+                    "name": "Michael Soroka",
+                    "years": 1,
+                    "tenThousands": 1650
+                },
+                {
                     "name": "Myles Straw",
                     "years": 1,
                     "tenThousands": 450
@@ -1743,6 +1768,11 @@
                     "name": "Nick Martinez",
                     "years": 2,
                     "tenThousands": 4400
+                },
+                {
+                    "name": "Nick Pivetta",
+                    "years": 1,
+                    "tenThousands": 1000
                 },
                 {
                     "name": "Patrick Sandoval",
@@ -1758,6 +1788,21 @@
                     "name": "Paul Goldschmidt",
                     "years": 1,
                     "tenThousands": 800
+                },
+                {
+                    "name": "Pete Fairbanks",
+                    "years": 1,
+                    "tenThousands": 400
+                },
+                {
+                    "name": "Ramón Laureano",
+                    "years": 1,
+                    "tenThousands": 1000
+                },
+                {
+                    "name": "Randal Grichuk",
+                    "years": 1,
+                    "tenThousands": 500
                 },
                 {
                     "name": "Riley Thompson",
@@ -1785,9 +1830,14 @@
                     "tenThousands": 11000
                 },
                 {
+                    "name": "Shane Bieber",
+                    "years": 1,
+                    "tenThousands": 600
+                },
+                {
                     "name": "Shota Imanaga",
                     "years": 3,
-                    "tenThousands": 5100
+                    "tenThousands": 4500
                 },
                 {
                     "name": "Sonny Gray",
@@ -1823,6 +1873,11 @@
                     "name": "Trevor Rogers",
                     "years": 5,
                     "tenThousands": 12000
+                },
+                {
+                    "name": "Ty France",
+                    "years": 6,
+                    "tenThousands": 4500
                 },
                 {
                     "name": "Tyler Mahle",
