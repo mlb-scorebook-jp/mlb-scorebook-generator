@@ -16,6 +16,13 @@ const candidateSeasons = await readGlobal(
 );
 const candidatesById = new Map((candidateSeasons[2026] ?? [])
     .map((candidate) => [Number(candidate.playerId), candidate]));
+const postedPlayersByYear = await readGlobal(
+    "js/npb-posted-players.js",
+    "MLB_NPB_POSTED_PLAYERS"
+);
+Object.values(postedPlayersByYear).flat().forEach((player) => {
+    if (Number(player.playerId)) candidatesById.set(Number(player.playerId), player);
+});
 const oldProgress = await readGlobal("js/free-agent-progress.js", "MLB_FREE_AGENT_PROGRESS");
 const progress = structuredClone(oldProgress);
 const mlbTeamIds = new Set([

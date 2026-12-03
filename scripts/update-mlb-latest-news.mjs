@@ -5,6 +5,8 @@ import { fileURLToPath } from "node:url";
 const GRAPHQL_URL = "https://data-graph.mlb.com/graphql";
 const NEWS_PATH = "sel-mlb-news-list?$limit=30";
 const TEAM_NEWS_LIMIT = 20;
+const TEAM_FEEDS_PER_QUERY = 6;
+const REQUEST_ATTEMPTS = 4;
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const outputPath = process.env.MLB_LATEST_NEWS_OUTPUT
     ? resolve(process.env.MLB_LATEST_NEWS_OUTPUT)
@@ -58,15 +60,56 @@ const articleSelection = `{
     }
   }
 }`;
-const teamNewsSelections = [...teamNames.keys()].map((teamId) =>
-    `team${teamId}:getContentListFromPath(` +
-    `path:"sel-t${teamId}-news-list?$limit=${TEAM_NEWS_LIMIT}",` +
-    `language:EN_US,source:MLB)${articleSelection}`
-).join("\n");
-const query = `query Latest{
-  mlb:getContentListFromPath(path:"${NEWS_PATH}",language:EN_US,source:MLB)${articleSelection}
-  ${teamNewsSelections}
-}`;
+const queryForFeeds = (teamIds, includeLeagueFeed = false) => {
+    const leagueFeed = includeLeagueFeed
+        ? `mlb:getContentListFromPath(path:"${NEWS_PATH}",language:EN_US,source:MLB)${articleSelection}`
+        : "";
+    const teamFeeds = teamIds.map((teamId) =>
+        `team${teamId}:getContentListFromPath(` +
+        `path:"sel-t${teamId}-news-list?$limit=${TEAM_NEWS_LIMIT}",` +
+        `language:EN_US,source:MLB)${articleSelection}`
+    );
+    return `query Latest{\n${[leagueFeed, ...teamFeeds].filter(Boolean).join("\n")}\n}`;
+};
+
+const requestFeeds = async (query, label) => {
+    let lastError;
+    for (let attempt = 1; attempt <= REQUEST_ATTEMPTS; attempt += 1) {
+        try {
+            const response = await fetch(GRAPHQL_URL, {
+                method: "POST",
+                headers: { "content-type": "application/json" },
+                body: JSON.stringify({ query }),
+                signal: AbortSignal.timeout(30_000)
+            });
+            if (!response.ok) {
+                const detail = (await response.text()).slice(0, 300);
+                const error = new Error(`MLB ${label} request failed: ${response.status} ${detail}`);
+                if (![408, 425, 429].includes(response.status) && response.status < 500) {
+                    error.retryable = false;
+                    throw error;
+                }
+                lastError = error;
+            } else {
+                const payload = await response.json();
+                if (payload.errors?.length && !payload.data) {
+                    throw new Error(payload.errors[0]?.message || `MLB ${label} GraphQL error`);
+                }
+                return payload;
+            }
+        } catch (error) {
+            if (error?.retryable === false) throw error;
+            lastError = error;
+            if (attempt === REQUEST_ATTEMPTS) break;
+        }
+        if (attempt < REQUEST_ATTEMPTS) {
+            const delayMs = Math.min(1000 * (2 ** (attempt - 1)), 8000);
+            console.warn(`MLB ${label} attempt ${attempt}/${REQUEST_ATTEMPTS} failed; retrying in ${delayMs}ms.`);
+            await new Promise((resolveDelay) => setTimeout(resolveDelay, delayMs));
+        }
+    }
+    throw lastError || new Error(`MLB ${label} request failed after retries`);
+};
 
 const japaneseSummaries = new Map([
     ["2026-mlb-at-field-of-dreams-game-on-netflix-date-time-matchup",
@@ -287,18 +330,42 @@ const officialUrl = (relativeSiteUrl, slug) => {
     return parsed.href;
 };
 
-const response = await fetch(GRAPHQL_URL, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ query })
-});
-if (!response.ok) throw new Error(`MLB news request failed: ${response.status}`);
-const payload = await response.json();
-if (payload.errors?.length && !payload.data) {
-    throw new Error(payload.errors[0]?.message || "MLB GraphQL error");
+const teamIds = [...teamNames.keys()];
+const feeds = [];
+const leaguePayload = await requestFeeds(queryForFeeds([], true), "league news");
+if (leaguePayload.errors?.length) {
+    console.warn(`MLB league news returned ${leaguePayload.errors.length} partial GraphQL error(s).`);
 }
-if (payload.errors?.length) {
-    console.warn(`MLB news returned ${payload.errors.length} partial error(s); available feeds were retained.`);
+if (Array.isArray(leaguePayload.data?.mlb)) {
+    feeds.push(["mlb", leaguePayload.data.mlb]);
+} else {
+    throw new Error("MLB league news response did not contain its feed.");
+}
+
+const failedTeamIds = new Set();
+for (let index = 0; index < teamIds.length; index += TEAM_FEEDS_PER_QUERY) {
+    const batch = teamIds.slice(index, index + TEAM_FEEDS_PER_QUERY);
+    try {
+        const payload = await requestFeeds(queryForFeeds(batch), `team news ${batch.join(",")}`);
+        if (payload.errors?.length) {
+            console.warn(`MLB team feeds ${batch.join(",")} returned ${payload.errors.length} partial GraphQL error(s).`);
+        }
+        batch.forEach((teamId) => {
+            const items = payload.data?.[`team${teamId}`];
+            if (Array.isArray(items)) feeds.push([`team${teamId}`, items]);
+            else failedTeamIds.add(teamId);
+        });
+    } catch (error) {
+        batch.forEach((teamId) => failedTeamIds.add(teamId));
+        console.warn(`MLB team feeds ${batch.join(",")} unavailable after retries: ${error.message}`);
+    }
+}
+
+let previousNews = [];
+try {
+    previousNews = await readGlobal(outputPath, "MLB_LATEST_NEWS");
+} catch {
+    // A first run has no prior snapshot to preserve.
 }
 
 const normalizeArticle = (article, sourceScope) => {
@@ -338,7 +405,12 @@ const normalizeArticle = (article, sourceScope) => {
 };
 
 const articlesByKey = new Map();
-Object.entries(payload.data ?? {}).forEach(([sourceScope, items]) => {
+if (failedTeamIds.size) {
+    previousNews
+        .filter((article) => (article.teamIds ?? []).some((id) => failedTeamIds.has(Number(id))))
+        .forEach((article) => articlesByKey.set(article.slug || article.url, article));
+}
+feeds.forEach(([sourceScope, items]) => {
     (items ?? []).forEach((article) => {
         if (!article?.slug && !article?.relativeSiteUrl) return;
         const normalized = normalizeArticle(article, sourceScope === "mlb" ? "MLB" : "球団公式");
@@ -355,6 +427,9 @@ Object.entries(payload.data ?? {}).forEach(([sourceScope, items]) => {
         existing.sourceScopes = [...new Set([...existing.sourceScopes, ...normalized.sourceScopes])];
     });
 });
+if (failedTeamIds.size) {
+    console.warn(`Preserved prior team-news items for unavailable feeds: ${[...failedTeamIds].join(", ")}.`);
+}
 const articles = [...articlesByKey.values()]
     .sort((a, b) => String(b.contentDate).localeCompare(String(a.contentDate)));
 

@@ -175,29 +175,71 @@
             },
             {
                 name: "佐藤 輝明",
+                playerId: 831664,
                 formerTeam: "阪神タイガース",
                 formerTeamLogoUrl: "assets/npb-team-logos/t.png",
                 position: "3B",
                 postedDate: "2026-11-01",
-                sourceUrl: "https://www.mlb.com/news/teruaki-sato-mlb-posting-system"
+                sourceUrl: "https://www.mlb.com/news/teruaki-sato-mlb-posting-system",
+                signing: {
+                    teamId: 112,
+                    agreedDate: "2026-11-25",
+                    years: 6,
+                    tenThousands: 12000,
+                    url: "https://www.mlb.com/cubs/news/teruaki-sato-cubs-contract"
+                }
             },
             {
                 name: "平良 海馬",
+                playerId: 838343,
                 formerTeam: "埼玉西武ライオンズ",
                 formerTeamLogoUrl: "assets/npb-team-logos/l.png",
                 position: "RHP",
                 pitcherRole: "SP",
                 postedDate: "2026-11-01",
-                sourceUrl: "https://www.mlb.com/news/kaima-taira-will-enter-mlb-posting-system"
+                sourceUrl: "https://www.mlb.com/news/kaima-taira-will-enter-mlb-posting-system",
+                signing: {
+                    teamId: 141,
+                    agreedDate: "2026-11-27",
+                    years: 5,
+                    tenThousands: 8000,
+                    url: "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract"
+                }
             },
             {
                 name: "伊藤 大海",
+                playerId: 808955,
                 formerTeam: "北海道日本ハムファイターズ",
                 formerTeamLogoUrl: "assets/npb-team-logos/f.png",
                 position: "RHP",
                 pitcherRole: "SP",
                 postedDate: "2026-11-01",
-                sourceUrl: "https://www.mlb.com/news/hiromi-itoh-posted-hokkaido-nippon-ham-fighters"
+                sourceUrl: "https://www.mlb.com/news/hiromi-itoh-posted-hokkaido-nippon-ham-fighters",
+                signing: {
+                    teamId: 112,
+                    agreedDate: "2026-12-01",
+                    years: 1,
+                    tenThousands: 800,
+                    url: "https://www.mlb.com/cubs/news/hiromi-itoh-deal-cubs"
+                }
+            },
+            {
+                name: "髙橋 光成",
+                playerId: 678537,
+                formerTeam: "埼玉西武ライオンズ",
+                formerTeamLogoUrl: "assets/npb-team-logos/l.png",
+                position: "RHP",
+                pitcherRole: "SP",
+                transferType: "overseas-fa",
+                overseasFreeAgentDate: "2026-11-02",
+                sourceUrl: "https://www.seibulions.jp/news/detail/202602116032.html",
+                signing: {
+                    teamId: 109,
+                    agreedDate: "2026-11-28",
+                    years: 1,
+                    tenThousands: 300,
+                    url: "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal"
+                }
             }
         ])
     });

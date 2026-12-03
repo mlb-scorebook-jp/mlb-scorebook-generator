@@ -4642,7 +4642,16 @@
                     postingStatus.rel = "noopener noreferrer";
                     details.append(postingStatus);
                 }
-                const signing = player.signing?.agreedDate <= date ? player.signing : null;
+                const trackedSigning = player.playerId
+                    ? window.MLB_FREE_AGENT_PROGRESS?.[Number(player.playerId)]?.agreement
+                    : null;
+                const normalizedTrackedSigning = trackedSigning
+                    ? { ...trackedSigning, agreedDate: trackedSigning.agreedDate || trackedSigning.date }
+                    : null;
+                const signing = [player.signing, normalizedTrackedSigning]
+                    .filter((entry) => entry?.agreedDate <= date)
+                    .sort((left, right) => left.agreedDate.localeCompare(right.agreedDate))
+                    .at(-1) ?? null;
                 if (signing) {
                     const hasTerms = Number.isFinite(Number(signing.years)) &&
                         Number.isFinite(Number(signing.tenThousands));
