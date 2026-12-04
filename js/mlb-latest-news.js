@@ -2,6 +2,217 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Astros announce coaching staff under Ausmus for 2027",
+        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
+        "slug": "astros-coaching-staff-2027-season",
+        "url": "https://www.mlb.com/news/astros-coaching-staff-2027-season",
+        "contentDate": "2026-12-04T20:08:19.809Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Howard was a man of firsts for Yanks, MLB",
+        "summaryJa": "Elston Howard（NYY）を巡る注目点をMLB公式が分析",
+        "slug": "elston-howard-was-a-man-of-firsts-for-ny-mlb-c216273326",
+        "url": "https://www.mlb.com/news/elston-howard-was-a-man-of-firsts-for-ny-mlb-c216273326",
+        "contentDate": "2026-12-04T19:44:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            116204
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "All 11 cycles in Mets history",
+        "summaryJa": "メッツの最新動向をMLB公式が詳報",
+        "slug": "every-mets-cycle-in-team-history",
+        "url": "https://www.mlb.com/news/every-mets-cycle-in-team-history",
+        "contentDate": "2026-12-04T19:09:52.859Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "cycle",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are some of the Reds' most memorable melees",
+        "summaryJa": "レッズの最新動向をMLB公式が詳報",
+        "slug": "most-memorable-fights-in-reds-history",
+        "url": "https://www.mlb.com/news/most-memorable-fights-in-reds-history",
+        "contentDate": "2026-12-04T18:13:34.417Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The Padres-Phillies game that ended at 4:40 a.m.",
+        "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
+        "slug": "remembering-padres-phillies-marathon-game-in-1993",
+        "url": "https://www.mlb.com/news/remembering-padres-phillies-marathon-game-in-1993",
+        "contentDate": "2026-12-04T17:40:37.322Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "1 memorable cult hero from every team",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "cult-heroes-for-all-30-major-league-teams",
+        "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
+        "contentDate": "2026-12-04T17:08:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Phils' best free-agent deal of all time? Pete Rose",
+        "summaryJa": "P.ローズ（PHI）の移籍・契約に関する最新情報",
+        "slug": "pete-rose-is-phillies-best-free-agent-signing-c214171022",
+        "url": "https://www.mlb.com/news/pete-rose-is-phillies-best-free-agent-signing-c214171022",
+        "contentDate": "2026-12-04T17:01:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            121454
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Groundbreaking exec Alderson a worthy Hall of Fame candidate",
+        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
+        "slug": "sandy-alderson-baseball-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case",
+        "contentDate": "2026-12-04T16:20:38.635Z",
+        "teamIds": [
+            133,
+            121,
+            135
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The 18th-inning swing that still holds special place in Astros history",
+        "summaryJa": "C.バーク（HOU）、記録達成の最新情報",
+        "slug": "remembering-chris-burke-homer-in-game-4-of-2005-nlds",
+        "url": "https://www.mlb.com/news/remembering-chris-burke-homer-in-game-4-of-2005-nlds",
+        "contentDate": "2026-12-04T16:12:44.286Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [
+            429663
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These MiLB ballparks are spreading cheer with truly impressive holiday lights shows",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "minor-league-teams-holiday-lights-display-2026",
+        "url": "https://www.mlb.com/news/minor-league-teams-holiday-lights-display-2026",
+        "contentDate": "2026-12-04T15:03:06.565Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-traveler",
+            "minor-league-baseball",
+            "apple-news",
+            "offbeat"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Buehrle didn't need flash to be worthy of Hall of Fame",
+        "summaryJa": "M.バーリー（CWS）の最新動向をMLB公式が詳報",
+        "slug": "mark-buehrle-career-hall-of-fame-worthy",
+        "url": "https://www.mlb.com/news/mark-buehrle-career-hall-of-fame-worthy",
+        "contentDate": "2026-12-04T11:15:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            279824
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "The best baseball players born on Dec. 4",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "baseball-birthdays-for-december-4",
@@ -516,6 +727,25 @@
         ]
     },
     {
+        "headline": "Examining Sabean's case for Hall of Fame enshrinement",
+        "summaryJa": "ジャイアンツを巡る注目点をMLB公式が分析",
+        "slug": "brian-sabean-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/brian-sabean-hall-of-fame-case",
+        "contentDate": "2026-11-21T15:01:18.949Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "White Sox all-time retired numbers",
         "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
         "slug": "white-sox-retired-numbers-c300106640",
@@ -552,6 +782,48 @@
         ]
     },
     {
+        "headline": "Ted Turner’s case for Hall made through the power of television",
+        "summaryJa": "ブレーブスの最新動向をMLB公式が詳報",
+        "slug": "ted-turner-s-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
+        "url": "https://www.mlb.com/news/ted-turner-s-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
+        "contentDate": "2026-11-19T12:20:36.77Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "After falling just short twice, will Piniella be elected to the Hall?",
+        "summaryJa": "L.ピネラ（CIN）の最新動向をMLB公式が詳報",
+        "slug": "lou-piniella-baseball-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/lou-piniella-baseball-hall-of-fame-case",
+        "contentDate": "2026-11-17T14:02:00Z",
+        "teamIds": [
+            113,
+            136,
+            147
+        ],
+        "playerIds": [
+            120586
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "10 players you forgot were Cardinals",
         "summaryJa": "カージナルスの最新動向をMLB公式が詳報",
         "slug": "10-players-you-forgot-were-cardinals-c303528908",
@@ -567,22 +839,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "1 memorable cult hero from every team",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "cult-heroes-for-all-30-major-league-teams",
-        "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
-        "contentDate": "2026-11-16T19:23:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -710,6 +966,49 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Is four-time World Series champ Bochy a HOF slam dunk?",
+        "summaryJa": "B.ボーチー（SF）の最新動向をMLB公式が詳報",
+        "slug": "bruce-bochy-baseball-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/bruce-bochy-baseball-hall-of-fame-case",
+        "contentDate": "2026-11-14T16:11:11.295Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            111136
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "'Respect 70': Maddon presents strong HOF case on Contemporary Baseball Era ballot",
+        "summaryJa": "J.マッドン（TB）の最新動向をMLB公式が詳報",
+        "slug": "joe-maddon-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/joe-maddon-hall-of-fame-case",
+        "contentDate": "2026-11-14T14:15:12.152Z",
+        "teamIds": [
+            139,
+            112
+        ],
+        "playerIds": [
+            427309
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
         ],
         "sourceScopes": [
             "球団公式"
@@ -1189,7 +1488,8 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB"
+            "MLB",
+            "球団公式"
         ]
     },
     {
