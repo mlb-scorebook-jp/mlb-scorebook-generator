@@ -2,6 +2,256 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The best baseball players born on Dec. 4",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-4",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
+        "contentDate": "2026-12-04T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "10 moments that defined Lee Smith's career",
+        "summaryJa": "Lee Smith（LAA）の最新動向をMLB公式が詳報",
+        "slug": "lee-smith-top-career-moments",
+        "url": "https://www.mlb.com/news/lee-smith-top-career-moments",
+        "contentDate": "2026-12-04T04:23:00Z",
+        "teamIds": [
+            108,
+            111,
+            110,
+            138,
+            147,
+            112,
+            113
+        ],
+        "playerIds": [
+            122426
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "These Red Sox pitchers won the AL Cy Young Award",
+        "summaryJa": "P.マルティネス（BOS）、勝利を呼び込む活躍",
+        "slug": "red-sox-pitchers-to-win-cy-young-award",
+        "url": "https://www.mlb.com/news/red-sox-pitchers-to-win-cy-young-award",
+        "contentDate": "2026-12-04T02:59:09.739Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            118377,
+            112388,
+            117886,
+            519144
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Hatcher's 1986 NLCS homer a legendary part of Astros lore",
+        "summaryJa": "Billy Hatcher（HOU）、本塁打で存在感",
+        "slug": "billy-hatcher-remembers-huge-homer-in-1986-nlcs-game-6",
+        "url": "https://www.mlb.com/news/billy-hatcher-remembers-huge-homer-in-1986-nlcs-game-6",
+        "contentDate": "2026-12-04T01:39:29.544Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [
+            115602
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here is every cycle in Orioles history",
+        "summaryJa": "C.マリンズ（BAL）の最新動向をMLB公式が詳報",
+        "slug": "every-cycle-in-baltimore-orioles-history",
+        "url": "https://www.mlb.com/news/every-cycle-in-baltimore-orioles-history",
+        "contentDate": "2026-12-04T00:39:21.825Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [
+            656775,
+            669720,
+            542340,
+            429712,
+            333492,
+            121222,
+            121301
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back on the 'Eighth Wonder of the World': The Astrodome",
+        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
+        "slug": "remembering-the-astrodome-houston-astros",
+        "url": "https://www.mlb.com/news/remembering-the-astrodome-houston-astros",
+        "contentDate": "2026-12-03T21:32:59.624Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The deafening silence of Pujols' monster HR off Lidge in 2005",
+        "summaryJa": "A.プーホールズ（STL）、本塁打で存在感",
+        "slug": "albert-pujols-homer-brad-lidge-2005-nlcs",
+        "url": "https://www.mlb.com/news/albert-pujols-homer-brad-lidge-2005-nlcs",
+        "contentDate": "2026-12-03T19:02:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            405395
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Cardinals Help Ensure Local Children Get Christmas Toys",
+        "summaryJa": "カージナルスの最新動向をMLB公式が詳報",
+        "slug": "cardinals-help-ensure-local-children-get-christmas-toys",
+        "url": "https://www.mlb.com/news/featured/cardinals-help-ensure-local-children-get-christmas-toys",
+        "contentDate": "2026-12-03T17:44:27.8Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "stl-magazine"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Piniella's 1990 ejection still one of most beloved moments in Reds history",
+        "summaryJa": "L.ピネラ（CIN）の最新動向をMLB公式が詳報",
+        "slug": "lou-piniella-relives-1990-ejection-at-reds-hall-of-fame-ceremony",
+        "url": "https://www.mlb.com/news/lou-piniella-relives-1990-ejection-at-reds-hall-of-fame-ceremony",
+        "contentDate": "2026-12-03T17:00:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            120586
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Revisiting when AL/NL baseball finally saw the light in 1935",
+        "summaryJa": "レッズの最新動向をMLB公式が詳報",
+        "slug": "first-night-game-in-al-nl-history",
+        "url": "https://www.mlb.com/news/first-night-game-in-al-nl-history",
+        "contentDate": "2026-12-03T16:45:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "trivia",
+            "history"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Paul O'Neill's blooper might be the funniest ever",
+        "summaryJa": "P.オニール（CIN）の最新動向をMLB公式が詳報",
+        "slug": "paul-o-neill-on-kick-ball-blooper",
+        "url": "https://www.mlb.com/news/paul-o-neill-on-kick-ball-blooper",
+        "contentDate": "2026-12-03T16:45:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            120028
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "bloopers"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Chicago Cubs statement on Cubs Convention",
+        "summaryJa": "カブスの最新動向をMLB公式が詳報",
+        "slug": "cubs-cancel-2027-cubs-convention",
+        "url": "https://www.mlb.com/news/cubs-cancel-2027-cubs-convention",
+        "contentDate": "2026-12-03T16:34:28.056Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Here are top 10 moments in GABP history",
         "summaryJa": "J.ブルース（CIN）ら注目選手の最新動向",
         "slug": "great-american-ball-park-best-moments",
@@ -30,10 +280,10 @@
         ]
     },
     {
-        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
-        "slug": "daily-walkoff-trivia-about-your-favorite-team",
-        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
@@ -46,10 +296,10 @@
         ]
     },
     {
-        "headline": "Australian Baseball League now available on MLB.TV",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
+        "slug": "daily-walkoff-trivia-about-your-favorite-team",
+        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
@@ -121,39 +371,6 @@
         "gamePks": [],
         "taxonomy": [],
         "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Without agreement on new CBA, MLB commences lockout",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-lockout-begins-december-2-2026",
-        "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
-        "contentDate": "2026-12-02T05:01:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "A note about our website content",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "a-note-about-our-website-content",
-        "url": "https://www.mlb.com/news/a-note-about-our-website-content",
-        "contentDate": "2026-12-02T05:01:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -173,37 +390,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "A letter to baseball fans from Commissioner Rob Manfred",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "commissioner-letter-to-fans-december-2026",
-        "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026",
-        "contentDate": "2026-12-02T00:00:12.924Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 2",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-2",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-2",
-        "contentDate": "2026-12-01T19:22:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -381,6 +567,44 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "1 memorable cult hero from every team",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "cult-heroes-for-all-30-major-league-teams",
+        "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
+        "contentDate": "2026-11-16T19:23:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Lester lands on HOF ballot with interesting choice for voters",
+        "summaryJa": "J.レスター（BOS）の最新動向をMLB公式が詳報",
+        "slug": "jon-lester-case-for-baseball-hall-of-fame",
+        "url": "https://www.mlb.com/news/jon-lester-case-for-baseball-hall-of-fame",
+        "contentDate": "2026-11-16T17:06:29.431Z",
+        "teamIds": [
+            111,
+            112
+        ],
+        "playerIds": [
+            452657
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -945,6 +1169,27 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Baker's illustrious résumé boasts clear case for Cooperstown",
+        "summaryJa": "D.ベイカー Jr.（HOU）の最新動向をMLB公式が詳報",
+        "slug": "dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
+        "url": "https://www.mlb.com/news/dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
+        "contentDate": "2026-11-06T14:16:48.757Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [
+            110481
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
