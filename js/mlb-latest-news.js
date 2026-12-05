@@ -2,11 +2,281 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The best baseball players born on Dec. 5",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-5",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-5",
+        "contentDate": "2026-12-05T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "9 moments that cemented Mathews' place in baseball history",
+        "summaryJa": "Eddie Mathews（ATL）の最新動向をMLB公式が詳報",
+        "slug": "eddie-mathews-greatest-career-moments",
+        "url": "https://www.mlb.com/news/eddie-mathews-greatest-career-moments",
+        "contentDate": "2026-12-05T04:30:41.332Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [
+            118416
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here's every batting champion in Giants history",
+        "summaryJa": "Larry Doyle（SF）の最新動向をMLB公式が詳報",
+        "slug": "giants-all-time-batting-champions",
+        "url": "https://www.mlb.com/news/giants-all-time-batting-champions",
+        "contentDate": "2026-12-05T03:33:11.249Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            113531,
+            123203,
+            118495,
+            111188,
+            457763
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are the biggest comebacks in Phillies history",
+        "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
+        "slug": "biggest-comebacks-in-phillies-history",
+        "url": "https://www.mlb.com/news/biggest-comebacks-in-phillies-history",
+        "contentDate": "2026-12-05T02:58:54.778Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Hawk Harrelson an unforgettable White Sox legend",
+        "summaryJa": "Ken Harrelson（CWS）の最新動向をMLB公式が詳報",
+        "slug": "ken-hawk-harrelson-a-white-sox-legend",
+        "url": "https://www.mlb.com/news/ken-hawk-harrelson-a-white-sox-legend",
+        "contentDate": "2026-12-05T02:25:02.522Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            115503
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "broadcasters",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here is every Cy Young Award winner in D-backs history",
+        "summaryJa": "B.ウェブ（AZ）の最新動向をMLB公式が詳報",
+        "slug": "cy-young-award-winners-in-d-backs-history",
+        "url": "https://www.mlb.com/news/cy-young-award-winners-in-d-backs-history",
+        "contentDate": "2026-12-05T00:28:52.663Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            425630,
+            116615
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Remembering the Dodgers' famous '4+1' game",
+        "summaryJa": "N.ガルシアパーラ（LAD）、サヨナラ勝利の主役に",
+        "slug": "dodgers-four-straight-homers-walk-off-win-in-2006",
+        "url": "https://www.mlb.com/news/dodgers-four-straight-homers-walk-off-win-in-2006",
+        "contentDate": "2026-12-05T00:19:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            114596,
+            136770,
+            116999,
+            431145,
+            136724
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "From Fergie to Jake: Taking a look at the Cubs' 5 Cys",
+        "summaryJa": "J.アリエタ（CHC）を巡る注目点をMLB公式が分析",
+        "slug": "cubs-cy-young-award-winners",
+        "url": "https://www.mlb.com/news/cubs-cy-young-award-winners",
+        "contentDate": "2026-12-04T23:53:38.803Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            453562,
+            118120,
+            122996,
+            123004,
+            116522
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Local legends: 10 Angels greats who grew up in SoCal",
+        "summaryJa": "G.アンダーソン（LAA）の最新動向をMLB公式が詳報",
+        "slug": "best-angels-players-from-southern-california",
+        "url": "https://www.mlb.com/news/best-angels-players-from-southern-california",
+        "contentDate": "2026-12-04T23:42:29.364Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [
+            110236,
+            113516,
+            450308,
+            115130,
+            120401,
+            136267,
+            113744,
+            113183,
+            118040,
+            150456
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27",
+        "summaryJa": "ツインズの最新動向をMLB公式が詳報",
+        "slug": "twins-double-a-affiliate-unveils-turbo-tubs-logos",
+        "url": "https://www.mlb.com/news/twins-double-a-affiliate-unveils-turbo-tubs-logos",
+        "contentDate": "2026-12-04T23:00:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "minor-league-baseball",
+            "offbeat",
+            "apple-news",
+            "baseball-traveler"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Former saves leader Estévez among 13 Giants non-roster invitees",
+        "summaryJa": "V.べリコート（SF）の最新動向をMLB公式が詳報",
+        "slug": "giants-2027-spring-training-non-roster-invitees",
+        "url": "https://www.mlb.com/news/giants-2027-spring-training-non-roster-invitees",
+        "contentDate": "2026-12-04T22:13:31.559Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            682674,
+            608032,
+            683232
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Reds sign veteran shortstop Arcia to Minors deal with camp invite",
+        "summaryJa": "O.アーシア（CIN）の移籍・契約に関する最新情報",
+        "slug": "orlando-arcia-minor-league-deal-reds",
+        "url": "https://www.mlb.com/news/orlando-arcia-minor-league-deal-reds",
+        "contentDate": "2026-12-04T21:54:21.398Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            606115
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "transactions",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Astros announce coaching staff under Ausmus for 2027",
         "summaryJa": "アストロズの最新動向をMLB公式が詳報",
         "slug": "astros-coaching-staff-2027-season",
         "url": "https://www.mlb.com/news/astros-coaching-staff-2027-season",
-        "contentDate": "2026-12-04T20:08:19.809Z",
+        "contentDate": "2026-12-04T21:36:00Z",
         "teamIds": [
             117
         ],
@@ -16,6 +286,64 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The franchise legends in the Rays Hall of Fame",
+        "summaryJa": "レイズの最新動向をMLB公式が詳報",
+        "slug": "members-of-the-rays-hall-of-fame",
+        "url": "https://www.mlb.com/news/members-of-the-rays-hall-of-fame",
+        "contentDate": "2026-12-04T21:18:02.085Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "'Holy Toledo!' These are the best broadcasters in A’s history",
+        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
+        "slug": "top-broadcasters-athletics-history",
+        "url": "https://www.mlb.com/news/top-broadcasters-athletics-history",
+        "contentDate": "2026-12-04T20:54:14.498Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Why Gaston, greatest manager in Blue Jays history, is worthy of HOF",
+        "summaryJa": "ブルージェイズを巡る注目点をMLB公式が分析",
+        "slug": "cito-gaston-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/cito-gaston-hall-of-fame-case",
+        "contentDate": "2026-12-04T20:37:37.615Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -74,6 +402,27 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "6 reasons David Wright belongs in the Hall",
+        "summaryJa": "D.ライト（NYM）の最新動向をMLB公式が詳報",
+        "slug": "david-wright-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/david-wright-hall-of-fame-case",
+        "contentDate": "2026-12-04T18:00:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            431151
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -213,22 +562,6 @@
         ]
     },
     {
-        "headline": "The best baseball players born on Dec. 4",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-4",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
-        "contentDate": "2026-12-04T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "10 moments that defined Lee Smith's career",
         "summaryJa": "Lee Smith（LAA）の最新動向をMLB公式が詳報",
         "slug": "lee-smith-top-career-moments",
@@ -276,6 +609,26 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "5 reasons Dustin Pedroia belongs in the Hall of Fame",
+        "summaryJa": "D.ペドロイア（BOS）の最新動向をMLB公式が詳報",
+        "slug": "dustin-pedroia-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
+        "contentDate": "2026-12-04T01:59:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            456030
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -989,6 +1342,7 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -1175,6 +1529,25 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Making the Hall of Fame case for the long, varied career of Bill White",
+        "summaryJa": "B.ホワイトの最新動向をMLB公式が詳報",
+        "slug": "bill-white-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
+        "url": "https://www.mlb.com/news/bill-white-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
+        "contentDate": "2026-11-08T02:01:41.098Z",
+        "teamIds": [],
+        "playerIds": [
+            124191
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -2664,6 +3037,26 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Reliever was traded for same HOFer -- twice",
+        "summaryJa": "R.ヘンダーソン（NYY）の移籍・契約に関する最新情報",
+        "slug": "rickey-henderson-eric-plunk-trades-history",
+        "url": "https://www.mlb.com/news/rickey-henderson-eric-plunk-trades-history",
+        "contentDate": "2024-12-05T05:00:00Z",
+        "teamIds": [
+            147,
+            133
+        ],
+        "playerIds": [
+            115749,
+            120631
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
