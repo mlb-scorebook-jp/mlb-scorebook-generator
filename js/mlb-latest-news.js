@@ -2,6 +2,46 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "These are all the cycles in Dodgers history",
+        "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
+        "slug": "cycles-in-dodgers-history",
+        "url": "https://www.mlb.com/news/cycles-in-dodgers-history",
+        "contentDate": "2026-12-05T17:37:47.997Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen",
+            "cycle"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
+        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
+        "slug": "buck-o-neil-legacy-seat-history",
+        "url": "https://www.mlb.com/news/buck-o-neil-legacy-seat-history",
+        "contentDate": "2026-12-05T16:06:13.031Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "community",
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "The best baseball players born on Dec. 5",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "baseball-birthdays-for-december-5",
