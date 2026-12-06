@@ -1847,7 +1847,7 @@
                 {
                     "name": "Steven Okert",
                     "years": 1,
-                    "tenThousands": 700
+                    "tenThousands": 500
                 },
                 {
                     "name": "Tarik Skubal",
