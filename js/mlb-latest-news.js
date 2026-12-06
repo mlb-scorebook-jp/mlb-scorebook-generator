@@ -2,6 +2,156 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The case for each HOF Contemporary Era candidate",
+        "summaryJa": "Sandy Aldersonの最新動向をMLB公式が詳報",
+        "slug": "case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
+        "url": "https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
+        "contentDate": "2026-12-06T05:01:00Z",
+        "teamIds": [],
+        "playerIds": [
+            599723,
+            110481,
+            111136,
+            120586,
+            124191,
+            427309
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 6",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-6",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-6",
+        "contentDate": "2026-12-06T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Twelve walks, 11 K's and one wild win for Williams",
+        "summaryJa": "ドジャース、勝利を呼び込む活躍",
+        "slug": "stan-williams-walks-12-strikes-out-11-for-dodgers-in-1961-win",
+        "url": "https://www.mlb.com/news/stan-williams-walks-12-strikes-out-11-for-dodgers-in-1961-win",
+        "contentDate": "2026-12-06T01:48:25.353Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Remembering Gehrig's special HOF election",
+        "summaryJa": "Lou Gehrig（NYY）の最新動向をMLB公式が詳報",
+        "slug": "lou-gehrig-hall-of-fame-special-election",
+        "url": "https://www.mlb.com/news/lou-gehrig-hall-of-fame-special-election",
+        "contentDate": "2026-12-05T21:55:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            114680
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "HOF players and managers, broken down by team",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "hall-of-famers-broken-down-by-mlb-team-c302916132",
+        "url": "https://www.mlb.com/news/hall-of-famers-broken-down-by-mlb-team-c302916132",
+        "contentDate": "2026-12-05T21:53:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "baseball-hall-of-fame",
+            "rankings",
+            "savant-evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Every Baseball Hall of Fame class, ranked",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "every-baseball-hall-of-fame-class-ranked",
+        "url": "https://www.mlb.com/news/every-baseball-hall-of-fame-class-ranked",
+        "contentDate": "2026-12-05T21:49:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "baseball-hall-of-fame",
+            "savant-evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Everything you need to know about Baseball Hall of Fame voting",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-hall-of-fame-voting-guide-dates-ballot-rules",
+        "url": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
+        "contentDate": "2026-12-05T21:48:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Top free-agent signings in Tigers history",
+        "summaryJa": "タイガースの移籍・契約に関する最新情報",
+        "slug": "tigers-all-time-best-free-agent-signings",
+        "url": "https://www.mlb.com/news/tigers-all-time-best-free-agent-signings",
+        "contentDate": "2026-12-05T20:48:11.47Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "These are all the cycles in Dodgers history",
         "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
         "slug": "cycles-in-dodgers-history",
@@ -39,22 +189,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 5",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-5",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-5",
-        "contentDate": "2026-12-05T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -949,22 +1083,6 @@
         ]
     },
     {
-        "headline": "1 guy you forgot was ever on your favorite team",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "each-mlb-team-s-players-you-forgot-played-for-them",
-        "url": "https://www.mlb.com/news/each-mlb-team-s-players-you-forgot-played-for-them",
-        "contentDate": "2026-12-02T05:30:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "FAQ on CBA negotiations between MLB and MLBPA",
         "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
         "slug": "why-is-there-a-lockout-in-mlb-2026-27",
@@ -1029,23 +1147,6 @@
         ]
     },
     {
-        "headline": "Everything you need to know about Baseball Hall of Fame voting",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-        "url": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-        "contentDate": "2026-12-01T18:43:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "8 candidates up for HOF on Contemporary Era ballot",
         "summaryJa": "D.ベイカー Jr.の最新動向をMLB公式が詳報",
         "slug": "hall-of-fame-2026-contemporary-baseball-era-ballot-nominees",
@@ -1100,23 +1201,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best season in every club's history",
-        "summaryJa": "MLBの最新情報、記録達成の最新情報",
-        "slug": "best-regular-season-record-for-every-mlb-team-c293612050",
-        "url": "https://www.mlb.com/news/best-regular-season-record-for-every-mlb-team-c293612050",
-        "contentDate": "2026-11-24T04:13:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
