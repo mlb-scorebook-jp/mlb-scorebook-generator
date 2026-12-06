@@ -2,6 +2,54 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Core Four? The story of how the Yankees found the 'Fab Five'",
+        "summaryJa": "D.ジーター（NYY）を巡る注目点をMLB公式が分析",
+        "slug": "how-yankees-found-core-players-for-1990s-dynasty",
+        "url": "https://www.mlb.com/news/how-yankees-found-core-players-for-1990s-dynasty",
+        "contentDate": "2026-12-06T17:37:56.012Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            116539,
+            120485,
+            121250,
+            124288,
+            120691
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best native Texans to play for the Rangers",
+        "summaryJa": "Nolan Ryan Jr.（TEX）の最新動向をMLB公式が詳報",
+        "slug": "rangers-best-players-from-texas",
+        "url": "https://www.mlb.com/news/rangers-best-players-from-texas",
+        "contentDate": "2026-12-06T16:57:59.601Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            121597,
+            115474
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "The case for each HOF Contemporary Era candidate",
         "summaryJa": "Sandy Aldersonの最新動向をMLB公式が詳報",
         "slug": "case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
@@ -1018,10 +1066,10 @@
         ]
     },
     {
-        "headline": "Australian Baseball League now available on MLB.TV",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
+        "slug": "daily-walkoff-trivia-about-your-favorite-team",
+        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
@@ -1034,10 +1082,10 @@
         ]
     },
     {
-        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
-        "slug": "daily-walkoff-trivia-about-your-favorite-team",
-        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
@@ -1059,23 +1107,6 @@
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Best debut season in each team's history",
-        "summaryJa": "MLBの最新情報、メジャー昇格・初出場に関する最新情報",
-        "slug": "best-debut-season-in-each-mlb-team-s-history",
-        "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
-        "contentDate": "2026-12-02T05:30:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rankings",
             "evergreen"
         ],
         "sourceScopes": [
