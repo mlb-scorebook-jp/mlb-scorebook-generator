@@ -2,6 +2,210 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The best baseball players born on Dec. 7",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-7",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-7",
+        "contentDate": "2026-12-07T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "How Bochy and Baker stack up among the game’s legendary managers",
+        "summaryJa": "B.ボーチーを巡る注目点をMLB公式が分析",
+        "slug": "bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know",
+        "url": "https://www.mlb.com/news/bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know",
+        "contentDate": "2026-12-07T04:11:22.688Z",
+        "teamIds": [],
+        "playerIds": [
+            111136,
+            110481
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Baker to be enshrined in Hall of Fame following one-of-a-kind baseball career",
+        "summaryJa": "D.ベイカー Jr.の最新動向をMLB公式が詳報",
+        "slug": "dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
+        "url": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
+        "contentDate": "2026-12-07T03:13:59.166Z",
+        "teamIds": [],
+        "playerIds": [
+            110481
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The L.A. Browns? How one day in '41 changed MLB",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "the-story-of-the-los-angeles-browns-changed-baseball-forever",
+        "url": "https://www.mlb.com/news/featured/the-story-of-the-los-angeles-browns-changed-baseball-forever",
+        "contentDate": "2026-12-07T03:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "long-form"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Four-time World Series champ Bochy earns spot in Cooperstown",
+        "summaryJa": "ジャイアンツの最新動向をMLB公式が詳報",
+        "slug": "bruce-bochy-elected-to-national-baseball-hall-of-fame",
+        "url": "https://www.mlb.com/news/bruce-bochy-elected-to-national-baseball-hall-of-fame",
+        "contentDate": "2026-12-07T02:45:40.929Z",
+        "teamIds": [
+            137,
+            135,
+            140
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Every manager to reach 2,000 wins",
+        "summaryJa": "レッズ、勝利を呼び込む活躍",
+        "slug": "managers-with-2000-career-wins",
+        "url": "https://www.mlb.com/news/managers-with-2000-career-wins",
+        "contentDate": "2026-12-07T02:30:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Pirates Insider: Age is just a number for this fantasy camper",
+        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
+        "slug": "pirates-insider-age-is-just-a-number-for-this-fantasy-camper",
+        "url": "https://www.mlb.com/news/pirates-insider-age-is-just-a-number-for-this-fantasy-camper",
+        "contentDate": "2026-12-07T01:55:53.696Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "pit-inside-the-pirates"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Everything you need to know about Baseball Hall of Fame voting",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-hall-of-fame-voting-guide-dates-ballot-rules",
+        "url": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
+        "contentDate": "2026-12-07T01:52:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "How many toothpicks has Dusty Baker chewed?",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "how-many-toothpicks-has-dusty-baker-chewed",
+        "url": "https://www.mlb.com/news/how-many-toothpicks-has-dusty-baker-chewed",
+        "contentDate": "2026-12-07T01:46:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Hall of Fame welcomes world-class skippers Bochy, Baker on Contemporary Era ballot",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
+        "url": "https://www.mlb.com/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
+        "contentDate": "2026-12-07T01:22:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "On one glorious day, the Angels got a slam, a cycle and 21 runs",
+        "summaryJa": "J.ダバノン（LAA）、勝利を呼び込む活躍",
+        "slug": "angels-win-21-6-in-2004-jeff-davanon-cycle-jose-molina-grand-slam",
+        "url": "https://www.mlb.com/news/angels-win-21-6-in-2004-jeff-davanon-cycle-jose-molina-grand-slam",
+        "contentDate": "2026-12-06T21:07:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [
+            237800,
+            150040
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news",
+            "cycle"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Core Four? The story of how the Yankees found the 'Fab Five'",
         "summaryJa": "D.ジーター（NYY）を巡る注目点をMLB公式が分析",
         "slug": "how-yankees-found-core-players-for-1990s-dynasty",
@@ -47,46 +251,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The case for each HOF Contemporary Era candidate",
-        "summaryJa": "Sandy Aldersonの最新動向をMLB公式が詳報",
-        "slug": "case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
-        "url": "https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
-        "contentDate": "2026-12-06T05:01:00Z",
-        "teamIds": [],
-        "playerIds": [
-            599723,
-            110481,
-            111136,
-            120586,
-            124191,
-            427309
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 6",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-6",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-6",
-        "contentDate": "2026-12-06T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -158,23 +322,6 @@
             "rankings",
             "baseball-hall-of-fame",
             "savant-evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Everything you need to know about Baseball Hall of Fame voting",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-        "url": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-        "contentDate": "2026-12-05T21:48:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
         ],
         "sourceScopes": [
             "MLB"
@@ -565,7 +712,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -719,7 +865,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -781,32 +926,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "10 moments that defined Lee Smith's career",
-        "summaryJa": "Lee Smith（LAA）の最新動向をMLB公式が詳報",
-        "slug": "lee-smith-top-career-moments",
-        "url": "https://www.mlb.com/news/lee-smith-top-career-moments",
-        "contentDate": "2026-12-04T04:23:00Z",
-        "teamIds": [
-            108,
-            111,
-            110,
-            138,
-            147,
-            112,
-            113
-        ],
-        "playerIds": [
-            122426
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1114,6 +1233,23 @@
         ]
     },
     {
+        "headline": "Best debut season in each team's history",
+        "summaryJa": "MLBの最新情報、メジャー昇格・初出場に関する最新情報",
+        "slug": "best-debut-season-in-each-mlb-team-s-history",
+        "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
+        "contentDate": "2026-12-02T05:30:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "FAQ on CBA negotiations between MLB and MLBPA",
         "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
         "slug": "why-is-there-a-lockout-in-mlb-2026-27",
@@ -1178,27 +1314,6 @@
         ]
     },
     {
-        "headline": "8 candidates up for HOF on Contemporary Era ballot",
-        "summaryJa": "D.ベイカー Jr.の最新動向をMLB公式が詳報",
-        "slug": "hall-of-fame-2026-contemporary-baseball-era-ballot-nominees",
-        "url": "https://www.mlb.com/news/hall-of-fame-2026-contemporary-baseball-era-ballot-nominees",
-        "contentDate": "2026-12-01T18:31:00Z",
-        "teamIds": [],
-        "playerIds": [
-            110481,
-            111136,
-            120586
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-hall-of-fame",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Remembering '27 HOF candidates as prospects",
         "summaryJa": "MLBの最新情報ら注目選手の最新動向",
         "slug": "2027-hall-of-fame-candidates-as-prospects",
@@ -1235,25 +1350,6 @@
         ]
     },
     {
-        "headline": "Examining Sabean's case for Hall of Fame enshrinement",
-        "summaryJa": "ジャイアンツを巡る注目点をMLB公式が分析",
-        "slug": "brian-sabean-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/brian-sabean-hall-of-fame-case",
-        "contentDate": "2026-11-21T15:01:18.949Z",
-        "teamIds": [
-            137
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "White Sox all-time retired numbers",
         "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
         "slug": "white-sox-retired-numbers-c300106640",
@@ -1284,25 +1380,6 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Ted Turner’s case for Hall made through the power of television",
-        "summaryJa": "ブレーブスの最新動向をMLB公式が詳報",
-        "slug": "ted-turner-s-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
-        "url": "https://www.mlb.com/news/ted-turner-s-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
-        "contentDate": "2026-11-19T12:20:36.77Z",
-        "teamIds": [
-            144
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
         ],
         "sourceScopes": [
             "球団公式"
@@ -1480,50 +1557,6 @@
         ]
     },
     {
-        "headline": "Is four-time World Series champ Bochy a HOF slam dunk?",
-        "summaryJa": "B.ボーチー（SF）の最新動向をMLB公式が詳報",
-        "slug": "bruce-bochy-baseball-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/bruce-bochy-baseball-hall-of-fame-case",
-        "contentDate": "2026-11-14T16:11:11.295Z",
-        "teamIds": [
-            137
-        ],
-        "playerIds": [
-            111136
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "'Respect 70': Maddon presents strong HOF case on Contemporary Baseball Era ballot",
-        "summaryJa": "J.マッドン（TB）の最新動向をMLB公式が詳報",
-        "slug": "joe-maddon-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/joe-maddon-hall-of-fame-case",
-        "contentDate": "2026-11-14T14:15:12.152Z",
-        "teamIds": [
-            139,
-            112
-        ],
-        "playerIds": [
-            427309
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Nats' and Expos' all-time retired numbers",
         "summaryJa": "ナショナルズの最新動向をMLB公式が詳報",
         "slug": "nationals-and-expos-retired-numbers-c300042640",
@@ -1684,25 +1717,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Making the Hall of Fame case for the long, varied career of Bill White",
-        "summaryJa": "B.ホワイトの最新動向をMLB公式が詳報",
-        "slug": "bill-white-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
-        "url": "https://www.mlb.com/news/bill-white-case-for-hall-of-fame-on-contemporary-baseball-era-ballot",
-        "contentDate": "2026-11-08T02:01:41.098Z",
-        "teamIds": [],
-        "playerIds": [
-            124191
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1995,28 +2009,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Baker's illustrious résumé boasts clear case for Cooperstown",
-        "summaryJa": "D.ベイカー Jr.（HOU）の最新動向をMLB公式が詳報",
-        "slug": "dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
-        "url": "https://www.mlb.com/news/dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
-        "contentDate": "2026-11-06T14:16:48.757Z",
-        "teamIds": [
-            117
-        ],
-        "playerIds": [
-            110481
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
