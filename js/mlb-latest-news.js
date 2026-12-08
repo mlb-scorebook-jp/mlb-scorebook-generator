@@ -2,6 +2,123 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Japanese fireballer gets first look at hoped-for future home in Bronx",
+        "summaryJa": "ヤンキースを巡る注目点をMLB公式が分析",
+        "slug": "kosei-hiroike-tours-yankee-stadium",
+        "url": "https://www.mlb.com/news/kosei-hiroike-tours-yankee-stadium",
+        "contentDate": "2026-12-08T17:37:13.65Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The day that Johan Santana tried to save the Mets' season",
+        "summaryJa": "J.サンタナ（NYM）、マウンドで好投",
+        "slug": "johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008",
+        "url": "https://www.mlb.com/news/johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008",
+        "contentDate": "2026-12-08T15:30:19.438Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            276371
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "11 moments that got Moose to Cooperstown",
+        "summaryJa": "M.ムッシーナ（NYY）の最新動向をMLB公式が詳報",
+        "slug": "mike-mussina-s-top-moments-c303002702",
+        "url": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702",
+        "contentDate": "2026-12-08T13:46:00Z",
+        "teamIds": [
+            147,
+            110
+        ],
+        "playerIds": [
+            119608
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 8",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-8",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-8",
+        "contentDate": "2026-12-08T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Warriors coach Kerr shouts out Baker, Bochy for HOF nods",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "steve-kerr-congratulates-dusty-baker-bruce-bochy-on-hall-of-fame-selection",
+        "url": "https://www.mlb.com/news/steve-kerr-congratulates-dusty-baker-bruce-bochy-on-hall-of-fame-selection",
+        "contentDate": "2026-12-08T02:26:28.372Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Hall call renders Baker, Bochy speechless — and grateful",
+        "summaryJa": "ジャイアンツの最新動向をMLB公式が詳報",
+        "slug": "dusty-baker-and-bruce-bochy-reflect-on-hall-of-fame-election",
+        "url": "https://www.mlb.com/news/dusty-baker-and-bruce-bochy-reflect-on-hall-of-fame-election",
+        "contentDate": "2026-12-08T02:24:03.145Z",
+        "teamIds": [
+            137,
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Patriots' Day deeply meaningful to Red Sox, Boston",
         "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
         "slug": "boston-red-sox-patriots-day-meaning",
@@ -223,6 +340,7 @@
             "evergreen"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -958,7 +1076,7 @@
     },
     {
         "headline": "Legendary track record has Bochy set for just due in Cooperstown",
-        "summaryJa": "B.ボーチー（SF）、記録達成の最新情報",
+        "summaryJa": "ジャイアンツ、記録達成の最新情報",
         "slug": "bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
         "url": "https://www.mlb.com/news/bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
         "contentDate": "2026-12-07T15:05:16.207Z",
@@ -967,9 +1085,7 @@
             140,
             135
         ],
-        "playerIds": [
-            111136
-        ],
+        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "baseball-hall-of-fame"
@@ -977,22 +1093,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 7",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-7",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-7",
-        "contentDate": "2026-12-07T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1210,7 +1310,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1560,29 +1659,6 @@
         ]
     },
     {
-        "headline": "Former saves leader Estévez among 13 Giants non-roster invitees",
-        "summaryJa": "V.べリコート（SF）の最新動向をMLB公式が詳報",
-        "slug": "giants-2027-spring-training-non-roster-invitees",
-        "url": "https://www.mlb.com/news/giants-2027-spring-training-non-roster-invitees",
-        "contentDate": "2026-12-04T22:13:31.559Z",
-        "teamIds": [
-            137
-        ],
-        "playerIds": [
-            682674,
-            608032,
-            683232
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "transactions"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Reds sign veteran shortstop Arcia to Minors deal with camp invite",
         "summaryJa": "O.アーシア（CIN）の移籍・契約に関する最新情報",
         "slug": "orlando-arcia-minor-league-deal-reds",
@@ -1618,7 +1694,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1755,22 +1830,6 @@
         ]
     },
     {
-        "headline": "1 memorable cult hero from every team",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "cult-heroes-for-all-30-major-league-teams",
-        "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
-        "contentDate": "2026-12-04T17:08:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Phils' best free-agent deal of all time? Pete Rose",
         "summaryJa": "P.ローズ（PHI）の移籍・契約に関する最新情報",
         "slug": "pete-rose-is-phillies-best-free-agent-signing-c214171022",
@@ -1892,6 +1951,27 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "When Fernandomania ruled baseball",
+        "summaryJa": "Fernando Valenzuela（LAD）の最新動向をMLB公式が詳報",
+        "slug": "fernando-valenzuela-fernandomania-ruled-baseball-in-1981",
+        "url": "https://www.mlb.com/news/fernando-valenzuela-fernandomania-ruled-baseball-in-1981",
+        "contentDate": "2026-12-04T00:51:35.689Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            123619
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "history"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -2102,22 +2182,6 @@
         ]
     },
     {
-        "headline": "Australian Baseball League now available on MLB.TV",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "contentDate": "2026-12-02T05:30:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "FAQ on CBA negotiations between MLB and MLBPA",
         "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
         "slug": "why-is-there-a-lockout-in-mlb-2026-27",
@@ -2201,6 +2265,23 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "The best catcher in every team’s history",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "best-all-time-catcher-for-every-mlb-team",
+        "url": "https://www.mlb.com/news/best-all-time-catcher-for-every-mlb-team",
+        "contentDate": "2026-11-15T23:20:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "headline-breakout"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -3939,26 +4020,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Reliever was traded for same HOFer -- twice",
-        "summaryJa": "R.ヘンダーソン（NYY）の移籍・契約に関する最新情報",
-        "slug": "rickey-henderson-eric-plunk-trades-history",
-        "url": "https://www.mlb.com/news/rickey-henderson-eric-plunk-trades-history",
-        "contentDate": "2024-12-05T05:00:00Z",
-        "teamIds": [
-            147,
-            133
-        ],
-        "playerIds": [
-            115749,
-            120631
-        ],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
