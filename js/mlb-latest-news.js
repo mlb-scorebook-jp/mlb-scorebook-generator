@@ -2,6 +2,231 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Minor League phase of Rule 5 Draft results, pick by pick",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "2026-rule-5-draft-minor-league-phase",
+        "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
+        "contentDate": "2026-12-09T19:50:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner",
+        "summaryJa": "カブスの最新動向をMLB公式が詳報",
+        "slug": "jack-quinlan-named-2027-ford-c-frick-award-winner",
+        "url": "https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner",
+        "contentDate": "2026-12-09T18:35:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "award"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Remembering Soriano's historic 40-40 season with the Nats",
+        "summaryJa": "A.ソリアーノ（WSH）の最新動向をMLB公式が詳報",
+        "slug": "alfonso-soriano-nationals-40-40-season-2006",
+        "url": "https://www.mlb.com/news/alfonso-soriano-nationals-40-40-season-2006",
+        "contentDate": "2026-12-09T18:05:46.435Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [
+            150093
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen",
+            "stolen-base"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Joe Espada returns to Yanks as senior director of baseball development",
+        "summaryJa": "J.エスパーダ（NYY）、復帰へ向けた最新状況",
+        "slug": "joe-espada-joins-yankees-senior-director-of-baseball-development",
+        "url": "https://www.mlb.com/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
+        "contentDate": "2026-12-09T16:28:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            440053
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Where will 2026's Top 10 Draft picks start next season? Experts weigh in",
+        "summaryJa": "Roch Cholowskyの移籍・契約に関する最新情報",
+        "slug": "potential-opening-day-assignments-2026-draft-picks",
+        "url": "https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks",
+        "contentDate": "2026-12-09T15:37:34.291Z",
+        "teamIds": [],
+        "playerIds": [
+            800604,
+            815690,
+            822518,
+            814176,
+            815156,
+            805799,
+            806039,
+            806088,
+            815628,
+            835727
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Crawford's greatest feat of speed: A mind-boggling 6 steals in 1 game",
+        "summaryJa": "C.クロフォード（TB）の最新動向をMLB公式が詳報",
+        "slug": "carl-crawford-steals-six-bases-in-one-game",
+        "url": "https://www.mlb.com/news/carl-crawford-steals-six-bases-in-one-game",
+        "contentDate": "2026-12-09T13:51:59.38Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [
+            408307
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The infamous tarp mishap that kept a Cardinals speedster out of the World Series",
+        "summaryJa": "Vince Coleman（STL）の負傷状況をMLB公式が詳報",
+        "slug": "vince-coleman-tarp-injury-1985-nlcs",
+        "url": "https://www.mlb.com/news/vince-coleman-tarp-injury-1985-nlcs",
+        "contentDate": "2026-12-09T13:36:48.058Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            112487
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The day 'The Franchise' returned to Flushing",
+        "summaryJa": "Tom Seaver（NYM）、復帰へ向けた最新状況",
+        "slug": "tom-seaver-returns-to-mets-on-opening-day-1983",
+        "url": "https://www.mlb.com/news/tom-seaver-returns-to-mets-on-opening-day-1983",
+        "contentDate": "2026-12-09T13:11:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            121961
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "From 25-game winner to naval hero",
+        "summaryJa": "Bob Feller（CLE）の最新動向をMLB公式が詳報",
+        "slug": "bob-feller-enlists-in-navy-for-world-war-ii",
+        "url": "https://www.mlb.com/news/bob-feller-enlists-in-navy-for-world-war-ii",
+        "contentDate": "2026-12-09T05:00:00Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [
+            114055
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Crime Dog part of multiple history-making trades",
+        "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
+        "slug": "fred-mcgriff-trade-history",
+        "url": "https://www.mlb.com/news/fred-mcgriff-trade-history",
+        "contentDate": "2026-12-09T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "MLB, MLBPA scheduled to meet on Thursday",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-mlbpa-meeting",
+        "url": "https://www.mlb.com/news/mlb-mlbpa-meeting",
+        "contentDate": "2026-12-09T04:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Cue the dramatics: Remembering the best walk-off HRs in Rockies history",
         "summaryJa": "ロッキーズ、サヨナラ勝利の主役に",
         "slug": "best-walk-off-home-runs-in-rockies-history",
@@ -42,7 +267,7 @@
         ]
     },
     {
-        "headline": "Ten years later, Granderson trade is still paying off for Tigers",
+        "headline": "17 years later, Granderson trade is still paying off for Tigers",
         "summaryJa": "C.グランダーソン（DET）の移籍・契約に関する最新情報",
         "slug": "how-curtis-granderson-trade-tree-impacted-tigers",
         "url": "https://www.mlb.com/news/how-curtis-granderson-trade-tree-impacted-tigers",
@@ -162,6 +387,7 @@
             "evergreen"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -236,23 +462,7 @@
             "mlb-top-prospects"
         ],
         "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The Minor League phase of the Rule 5 Draft is tomorrow -- here’s what to know",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "rule-5-draft-2026-minor-league-phase-preview",
-        "url": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
-        "contentDate": "2026-12-08T15:37:22.368Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "mlb-top-prospects"
-        ],
-        "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -273,6 +483,7 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -297,6 +508,22 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 9",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-9",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-9",
+        "contentDate": "2026-12-08T10:02:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -1372,24 +1599,7 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The L.A. Browns? How one day in '41 changed MLB",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "the-story-of-the-los-angeles-browns-changed-baseball-forever",
-        "url": "https://www.mlb.com/news/featured/the-story-of-the-los-angeles-browns-changed-baseball-forever",
-        "contentDate": "2026-12-07T03:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "long-form"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1410,26 +1620,7 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Every manager to reach 2,000 wins",
-        "summaryJa": "レッズ、勝利を呼び込む活躍",
-        "slug": "managers-with-2000-career-wins",
-        "url": "https://www.mlb.com/news/managers-with-2000-career-wins",
-        "contentDate": "2026-12-07T02:30:00Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1451,39 +1642,6 @@
         ]
     },
     {
-        "headline": "Everything you need to know about Baseball Hall of Fame voting",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-        "url": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
-        "contentDate": "2026-12-07T01:52:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "How many toothpicks has Dusty Baker chewed?",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "how-many-toothpicks-has-dusty-baker-chewed",
-        "url": "https://www.mlb.com/news/how-many-toothpicks-has-dusty-baker-chewed",
-        "contentDate": "2026-12-07T01:46:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "offbeat"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Hall of Fame welcomes world-class skippers Bochy, Baker on Contemporary Era ballot",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
@@ -1497,7 +1655,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1605,45 +1762,7 @@
         "gamePks": [],
         "taxonomy": [],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "HOF players and managers, broken down by team",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "hall-of-famers-broken-down-by-mlb-team-c302916132",
-        "url": "https://www.mlb.com/news/hall-of-famers-broken-down-by-mlb-team-c302916132",
-        "contentDate": "2026-12-05T21:53:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "baseball-hall-of-fame",
-            "rankings",
-            "savant-evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Every Baseball Hall of Fame class, ranked",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "every-baseball-hall-of-fame-class-ranked",
-        "url": "https://www.mlb.com/news/every-baseball-hall-of-fame-class-ranked",
-        "contentDate": "2026-12-05T21:49:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rankings",
-            "baseball-hall-of-fame",
-            "savant-evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -2104,25 +2223,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "These MiLB ballparks are spreading cheer with truly impressive holiday lights shows",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "minor-league-teams-holiday-lights-display-2026",
-        "url": "https://www.mlb.com/news/minor-league-teams-holiday-lights-display-2026",
-        "contentDate": "2026-12-04T15:03:06.565Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-traveler",
-            "minor-league-baseball",
-            "apple-news",
-            "offbeat"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
