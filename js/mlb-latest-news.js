@@ -2,14 +2,250 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Cue the dramatics: Remembering the best walk-off HRs in Rockies history",
+        "summaryJa": "ロッキーズ、サヨナラ勝利の主役に",
+        "slug": "best-walk-off-home-runs-in-rockies-history",
+        "url": "https://www.mlb.com/news/best-walk-off-home-runs-in-rockies-history",
+        "contentDate": "2026-12-09T02:27:24.331Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Bochy's return to manage Rangers helped him earn unanimous HOF election",
+        "summaryJa": "B.ボーチー（TEX）、復帰へ向けた最新状況",
+        "slug": "bruce-bochy-on-managing-rangers-after-hall-of-fame-election",
+        "url": "https://www.mlb.com/news/bruce-bochy-on-managing-rangers-after-hall-of-fame-election",
+        "contentDate": "2026-12-09T01:25:05.534Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            111136
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Ten years later, Granderson trade is still paying off for Tigers",
+        "summaryJa": "C.グランダーソン（DET）の移籍・契約に関する最新情報",
+        "slug": "how-curtis-granderson-trade-tree-impacted-tigers",
+        "url": "https://www.mlb.com/news/how-curtis-granderson-trade-tree-impacted-tigers",
+        "contentDate": "2026-12-09T00:19:40.587Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            434158
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Infamous tombstone graphic gave Astros fuel for epic run to pennant in '05",
+        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
+        "slug": "2005-astros-remember-houston-chronicle-tombstone-graphic",
+        "url": "https://www.mlb.com/news/2005-astros-remember-houston-chronicle-tombstone-graphic",
+        "contentDate": "2026-12-08T23:38:04.847Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "What will it take to get Delgado to Cooperstown?",
+        "summaryJa": "C.デルガード（TOR）の最新動向をMLB公式が詳報",
+        "slug": "carlos-delgado-case-for-hall-of-fame",
+        "url": "https://www.mlb.com/news/carlos-delgado-case-for-hall-of-fame",
+        "contentDate": "2026-12-08T22:46:16.65Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [
+            113232
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A rare feat: The 9 players to hit for the cycle for Cleveland",
+        "summaryJa": "Earl Averill Sr.（CLE）の最新動向をMLB公式が詳報",
+        "slug": "every-cycle-in-cleveland-franchise-history",
+        "url": "https://www.mlb.com/news/every-cycle-in-cleveland-franchise-history",
+        "contentDate": "2026-12-08T21:52:17.678Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [
+            110396,
+            113411,
+            116161,
+            123313,
+            400098,
+            434658,
+            641343
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Reds Youth Academy community standout honored at World Series",
+        "summaryJa": "レッズの最新動向をMLB公式が詳報",
+        "slug": "da-nyiah-shamel-honored-at-world-series-reds-youth-academy",
+        "url": "https://www.mlb.com/news/da-nyiah-shamel-honored-at-world-series-reds-youth-academy",
+        "contentDate": "2026-12-08T21:29:16.091Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "community"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Flying bags, ump bumps, midgame naps: The Reds' wildest ejections",
+        "summaryJa": "レッズの最新動向をMLB公式が詳報",
+        "slug": "reds-most-memorable-ejections",
+        "url": "https://www.mlb.com/news/reds-most-memorable-ejections",
+        "contentDate": "2026-12-08T19:41:06.216Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Scott Miller posthumously honored with BBWAA Career Excellence Award",
+        "summaryJa": "MLBの最新情報、勝利を呼び込む活躍",
+        "slug": "scott-miller-wins-bbwaa-career-excellence-award",
+        "url": "https://www.mlb.com/news/scott-miller-wins-bbwaa-career-excellence-award",
+        "contentDate": "2026-12-08T18:34:31.854Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Pirates Insider: Minor League Baseball all about ‘the adventure’ for Ty Smith",
+        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
+        "slug": "pirates-insider-minor-league-baseball-all-about-the-adventure-for-ty-smith",
+        "url": "https://www.mlb.com/news/pirates-insider-minor-league-baseball-all-about-the-adventure-for-ty-smith",
+        "contentDate": "2026-12-08T18:29:21.805Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "pit-inside-the-pirates"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A home of their own: Remembering Marlins' historic Opening Night",
+        "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
+        "slug": "remembering-marlins-park-opening-night-2012",
+        "url": "https://www.mlb.com/news/remembering-marlins-park-opening-night-2012",
+        "contentDate": "2026-12-08T18:12:57.549Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Japanese fireballer gets first look at hoped-for future home in Bronx",
         "summaryJa": "ヤンキースを巡る注目点をMLB公式が分析",
         "slug": "kosei-hiroike-tours-yankee-stadium",
         "url": "https://www.mlb.com/news/kosei-hiroike-tours-yankee-stadium",
-        "contentDate": "2026-12-08T17:37:13.65Z",
+        "contentDate": "2026-12-08T18:03:00Z",
         "teamIds": [
             147
         ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The Minor League phase of the Rule 5 Draft is tomorrow -- here’s what to know",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "rule-5-draft-2026-minor-league-phase-preview",
+        "url": "https://www.mlb.com/news/rule-5-draft-2026-minor-league-phase-preview",
+        "contentDate": "2026-12-08T15:37:22.368Z",
+        "teamIds": [],
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
@@ -1904,7 +2140,6 @@
         "gamePks": [],
         "taxonomy": [],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
