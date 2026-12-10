@@ -2,17 +2,319 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
-        "headline": "Minor League phase of Rule 5 Draft results, pick by pick",
+        "headline": "Best All-Star moments for Cubs players",
+        "summaryJa": "Ernie Banks（CHC）の最新動向をMLB公式が詳報",
+        "slug": "cubs-best-all-star-moments",
+        "url": "https://www.mlb.com/news/cubs-best-all-star-moments",
+        "contentDate": "2026-12-10T03:41:06.661Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            110533,
+            121665,
+            116522,
+            122426,
+            123004,
+            121710,
+            122544,
+            118127,
+            115896
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news",
+            "all-star-game"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top moments of José Abreu's White Sox career",
+        "summaryJa": "J.アブレイユ（CWS）の最新動向をMLB公式が詳報",
+        "slug": "top-moments-of-jose-abreu-s-white-sox-career",
+        "url": "https://www.mlb.com/news/top-moments-of-jose-abreu-s-white-sox-career",
+        "contentDate": "2026-12-10T03:26:07.262Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            547989
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The youngest ranked hitting prospect in each farm system",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "youngest-ranked-hitting-prospect-on-each-team-2026",
+        "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+        "contentDate": "2026-12-10T02:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A's take familiar face in Pérez in Minors phase of Rule 5 Draft",
+        "summaryJa": "C.ペレス（ATH）の最新動向をMLB公式が詳報",
+        "slug": "athletics-select-carlos-perez-in-minor-league-rule-5-draft",
+        "url": "https://www.mlb.com/news/athletics-select-carlos-perez-in-minor-league-rule-5-draft",
+        "contentDate": "2026-12-10T01:24:25.91Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [
+            542208
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
+        "summaryJa": "レッドソックス、メジャー昇格・初出場に関する最新情報",
+        "slug": "billy-rohr-red-sox-dies",
+        "url": "https://www.mlb.com/news/billy-rohr-red-sox-dies",
+        "contentDate": "2026-12-10T01:19:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "obituary",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
+        "summaryJa": "M.ノール（CLE）の移籍・契約に関する最新情報",
+        "slug": "guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
+        "url": "https://www.mlb.com/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
+        "contentDate": "2026-12-10T00:09:37.548Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [
+            681077,
+            814193
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects",
+            "transactions",
+            "minor-league-baseball"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "One and done: 5 best years from players who were LA Dodgers for a single season",
+        "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
+        "slug": "best-seasons-by-players-who-played-one-season-with-los-angeles-dodgers",
+        "url": "https://www.mlb.com/news/best-seasons-by-players-who-played-one-season-with-los-angeles-dodgers",
+        "contentDate": "2026-12-09T23:55:33.951Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
+        "summaryJa": "Zach Messinger（COL）の最新動向をMLB公式が詳報",
+        "slug": "rockies-select-zach-messinger-in-minor-league-rule-5-draft",
+        "url": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
+        "contentDate": "2026-12-09T23:39:34.372Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [
+            684725,
+            699325
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions",
+            "minor-league-baseball"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A banner year for giving: Brewers raise record $7.3 million",
+        "summaryJa": "ブルワーズ、記録達成の最新情報",
+        "slug": "brewers-community-foundation-record-fundraising-2026",
+        "url": "https://www.mlb.com/news/brewers-community-foundation-record-fundraising-2026",
+        "contentDate": "2026-12-09T23:27:32.267Z",
+        "teamIds": [
+            158
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "community"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Remembering when Frank Tanana FIRST threw 13 scoreless innings",
+        "summaryJa": "Frank Tanana（LAA）、マウンドで好投",
+        "slug": "frank-tanana-throws-13-scoreless-innings-1975",
+        "url": "https://www.mlb.com/news/frank-tanana-throws-13-scoreless-innings-1975",
+        "contentDate": "2026-12-09T23:11:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [
+            123084
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "McClendon’s base-stealing ejection an epic part of Pirates lore",
+        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
+        "slug": "lloyd-mcclendon-ejected-took-first-base-bag-with-him-in-2001",
+        "url": "https://www.mlb.com/news/lloyd-mcclendon-ejected-took-first-base-bag-with-him-in-2001",
+        "contentDate": "2026-12-09T22:49:30.149Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen",
+            "ejection"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "When baseball stayed: Remembering the Florida Marlins' debut",
+        "summaryJa": "マーリンズ、メジャー昇格・初出場に関する最新情報",
+        "slug": "remembering-the-marlins-first-game",
+        "url": "https://www.mlb.com/news/remembering-the-marlins-first-game",
+        "contentDate": "2026-12-09T22:13:47.02Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "2026-rule-5-draft-minor-league-phase",
         "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
-        "contentDate": "2026-12-09T19:50:00Z",
+        "contentDate": "2026-12-09T20:58:00Z",
         "teamIds": [],
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "apple-news",
             "mlb-top-prospects"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
+        "summaryJa": "A.ローワンド（PHI）の最新動向をMLB公式が詳報",
+        "slug": "aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
+        "url": "https://www.mlb.com/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
+        "contentDate": "2026-12-09T20:42:09.11Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            400023
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back on Reds' trade that landed Tom Seaver from Mets",
+        "summaryJa": "Tom Seaver（CIN）の移籍・契約に関する最新情報",
+        "slug": "reds-trade-for-tom-seaver-from-mets-in-1977",
+        "url": "https://www.mlb.com/news/reds-trade-for-tom-seaver-from-mets-in-1977",
+        "contentDate": "2026-12-09T20:26:21.691Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            121961
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
         ],
         "sourceScopes": [
             "MLB",
@@ -58,6 +360,7 @@
             "stolen-base"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -80,6 +383,27 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Gooden flourishes in All-Star Game -- at 19 years old",
+        "summaryJa": "D.グッデン（NYM）の最新動向をMLB公式が詳報",
+        "slug": "dwight-gooden-strikes-out-the-side-at-1984-all-star-game",
+        "url": "https://www.mlb.com/news/dwight-gooden-strikes-out-the-side-at-1984-all-star-game",
+        "contentDate": "2026-12-09T16:02:59.548Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            114947
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -130,6 +454,7 @@
             "evergreen"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -506,32 +831,15 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
     {
-        "headline": "The best baseball players born on Dec. 9",
+        "headline": "The best baseball players born on Dec. 10",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-9",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-9",
-        "contentDate": "2026-12-08T10:02:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 8",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-8",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-8",
-        "contentDate": "2026-12-08T05:00:00Z",
+        "slug": "baseball-birthdays-for-december-10",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-10",
+        "contentDate": "2026-12-08T13:21:00Z",
         "teamIds": [],
         "playerIds": [],
         "gamePks": [],
@@ -635,46 +943,7 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Bochy becomes first Hall of Fame manager born outside the U.S.",
-        "summaryJa": "イチロー（鈴木一朗）の最新動向をMLB公式が詳報",
-        "slug": "mlb-hall-of-famers-born-outside-the-united-states",
-        "url": "https://www.mlb.com/news/mlb-hall-of-famers-born-outside-the-united-states",
-        "contentDate": "2026-12-07T23:11:00Z",
-        "teamIds": [],
-        "playerIds": [
-            400085,
-            116522,
-            123833,
-            119176,
-            119980,
-            120404,
-            134181,
-            115223,
-            118283,
-            118377,
-            120074,
-            111126,
-            111986,
-            121250,
-            110290,
-            110183,
-            112157,
-            112391,
-            121358
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -692,7 +961,6 @@
             "mlbx"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -803,7 +1071,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -847,22 +1114,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Clase found guilty on all counts in betting scheme",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "emmanuel-clase-luis-ortiz-trial-verdict",
-        "url": "https://www.mlb.com/news/emmanuel-clase-luis-ortiz-trial-verdict",
-        "contentDate": "2026-12-07T19:16:24.178Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -948,7 +1199,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1515,29 +1765,6 @@
         ]
     },
     {
-        "headline": "The first time the Yankees' 'Core Four' played together, nobody noticed",
-        "summaryJa": "D.ジーター（NYY）の最新動向をMLB公式が詳報",
-        "slug": "yankees-core-four-first-game-together-september-28-1996",
-        "url": "https://www.mlb.com/news/yankees-core-four-first-game-together-september-28-1996",
-        "contentDate": "2026-12-07T15:38:41.842Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            116539,
-            121250,
-            120485,
-            120691
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Legendary track record has Bochy set for just due in Cooperstown",
         "summaryJa": "ジャイアンツ、記録達成の最新情報",
         "slug": "bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
@@ -1556,26 +1783,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "How Bochy and Baker stack up among the game’s legendary managers",
-        "summaryJa": "B.ボーチーを巡る注目点をMLB公式が分析",
-        "slug": "bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know",
-        "url": "https://www.mlb.com/news/bruce-bochy-dusty-baker-2027-hall-of-fame-did-you-know",
-        "contentDate": "2026-12-07T04:11:22.688Z",
-        "teamIds": [],
-        "playerIds": [
-            111136,
-            110481
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-hall-of-fame",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -2289,27 +2496,6 @@
         ]
     },
     {
-        "headline": "When Fernandomania ruled baseball",
-        "summaryJa": "Fernando Valenzuela（LAD）の最新動向をMLB公式が詳報",
-        "slug": "fernando-valenzuela-fernandomania-ruled-baseball-in-1981",
-        "url": "https://www.mlb.com/news/fernando-valenzuela-fernandomania-ruled-baseball-in-1981",
-        "contentDate": "2026-12-04T00:51:35.689Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [
-            123619
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "history"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Here is every cycle in Orioles history",
         "summaryJa": "C.マリンズ（BAL）の最新動向をMLB公式が詳報",
         "slug": "every-cycle-in-baltimore-orioles-history",
@@ -2389,26 +2575,6 @@
         "gamePks": [],
         "taxonomy": [
             "stl-magazine"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Piniella's 1990 ejection still one of most beloved moments in Reds history",
-        "summaryJa": "L.ピネラ（CIN）の最新動向をMLB公式が詳報",
-        "slug": "lou-piniella-relives-1990-ejection-at-reds-hall-of-fame-ceremony",
-        "url": "https://www.mlb.com/news/lou-piniella-relives-1990-ejection-at-reds-hall-of-fame-ceremony",
-        "contentDate": "2026-12-03T17:00:00Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [
-            120586
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -2498,6 +2664,22 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "contentDate": "2026-12-02T05:30:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -2600,23 +2782,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best catcher in every team’s history",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "best-all-time-catcher-for-every-mlb-team",
-        "url": "https://www.mlb.com/news/best-all-time-catcher-for-every-mlb-team",
-        "contentDate": "2026-11-15T23:20:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "headline-breakout"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
