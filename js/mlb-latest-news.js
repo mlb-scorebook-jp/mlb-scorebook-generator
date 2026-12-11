@@ -2,6 +2,1004 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "60 wins in a season? Old Hoss one of a kind",
+        "summaryJa": "MLBの最新情報、記録達成の最新情報",
+        "slug": "old-hoss-radbourn-unbreakable-baseball-records",
+        "url": "https://www.mlb.com/news/old-hoss-radbourn-unbreakable-baseball-records",
+        "contentDate": "2026-12-11T05:08:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "history"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 11",
+        "summaryJa": "Old Hoss Radbournの最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-11",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-11",
+        "contentDate": "2026-12-11T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [
+            120867,
+            119774,
+            110826,
+            123394,
+            110818
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Mariners history",
+        "summaryJa": "F.ヘルナンデス（SEA）、メジャー昇格・初出場に関する最新情報",
+        "slug": "mariners-best-debut-seasons",
+        "url": "https://www.mlb.com/news/mariners-best-debut-seasons",
+        "contentDate": "2026-12-11T02:50:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            433587,
+            119469,
+            443558,
+            111214,
+            113096
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Astros finalize 2027 coaching staff",
+        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
+        "slug": "astros-2027-major-league-coaching-staff",
+        "url": "https://www.mlb.com/news/astros-2027-major-league-coaching-staff",
+        "contentDate": "2026-12-11T00:35:00Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Charlie Hustle, Big Donkey and more: Greatest nicknames in Reds history",
+        "summaryJa": "P.ローズ（CIN）の最新動向をMLB公式が詳報",
+        "slug": "best-nicknames-in-reds-history",
+        "url": "https://www.mlb.com/news/best-nicknames-in-reds-history",
+        "contentDate": "2026-12-10T23:35:19.167Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            121454,
+            115307,
+            112087,
+            121606,
+            121321,
+            121009,
+            235194,
+            276055,
+            111048
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "O Captain! The 5 players to earn the title for Dodgers",
+        "summaryJa": "Pee Wee Reese（LAD）の最新動向をMLB公式が詳報",
+        "slug": "dodgers-team-captain-history",
+        "url": "https://www.mlb.com/news/dodgers-team-captain-history",
+        "contentDate": "2026-12-10T23:07:46.293Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            121010,
+            122488,
+            124371,
+            113146,
+            117912
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "history",
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Ethan Wilson honored with Fishel Award for PR excellence",
+        "summaryJa": "メッツの最新動向をMLB公式が詳報",
+        "slug": "ethan-wilson-receives-fishel-award",
+        "url": "https://www.mlb.com/news/ethan-wilson-receives-fishel-award",
+        "contentDate": "2026-12-10T22:51:08.586Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mariners' Top 5 catchers",
+        "summaryJa": "マリナーズら注目選手の最新動向",
+        "slug": "mariners-catchers-all-time-rankings",
+        "url": "https://www.mlb.com/news/mariners-catchers-all-time-rankings",
+        "contentDate": "2026-12-10T22:50:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "MLB, MLBPA hold first post-lockout bargaining session",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
+        "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
+        "contentDate": "2026-12-10T21:35:46.724Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "How Dave Parker won the Pirates' first (and only) All-Star Game MVP",
+        "summaryJa": "Dave Parker（PIT）、勝利を呼び込む活躍",
+        "slug": "dave-parker-wins-all-star-game-mvp",
+        "url": "https://www.mlb.com/news/dave-parker-wins-all-star-game-mvp",
+        "contentDate": "2026-12-10T20:01:47.514Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            120225
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A roster for the ages: The stories behind the Twins' statues",
+        "summaryJa": "J.マウアー（MIN）の最新動向をMLB公式が詳報",
+        "slug": "minnesota-twins-target-field-statues",
+        "url": "https://www.mlb.com/news/minnesota-twins-target-field-statues",
+        "contentDate": "2026-12-10T19:59:17.558Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [
+            408045,
+            116946,
+            116243,
+            119980,
+            120790,
+            117051,
+            111986
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "To make up for a mistake earlier that day, he hit 4 homers",
+        "summaryJa": "M.ウィッテン（STL）、本塁打で存在感",
+        "slug": "mark-whiten-four-homer-game",
+        "url": "https://www.mlb.com/news/mark-whiten-four-homer-game",
+        "contentDate": "2026-12-10T19:57:44.649Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            124207
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Free baseball: The longest games in O's history",
+        "summaryJa": "オリオールズの最新動向をMLB公式が詳報",
+        "slug": "longest-games-in-orioles-history",
+        "url": "https://www.mlb.com/news/longest-games-in-orioles-history",
+        "contentDate": "2026-12-10T19:04:03.752Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A history of the Rangers' home ballparks",
+        "summaryJa": "レンジャーズの最新動向をMLB公式が詳報",
+        "slug": "rangers-ballpark-history",
+        "url": "https://www.mlb.com/news/rangers-ballpark-history",
+        "contentDate": "2026-12-10T18:53:19.164Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These Cards starred in their debut seasons",
+        "summaryJa": "A.プーホールズ（STL）、メジャー昇格・初出場に関する最新情報",
+        "slug": "cardinals-best-debut-seasons",
+        "url": "https://www.mlb.com/news/cardinals-best-debut-seasons",
+        "contentDate": "2026-12-10T18:19:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            405395,
+            111495,
+            123004,
+            119602,
+            113744
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Milwaukee's best: Top Crew debut seasons",
+        "summaryJa": "Rollie Fingers（MIL）、メジャー昇格・初出場に関する最新情報",
+        "slug": "brewers-best-debut-seasons",
+        "url": "https://www.mlb.com/news/brewers-best-debut-seasons",
+        "contentDate": "2026-12-10T18:19:00Z",
+        "teamIds": [
+            158
+        ],
+        "playerIds": [
+            114129,
+            592885,
+            282332,
+            115979,
+            461334
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These five debuts were best in Cubs history",
+        "summaryJa": "Ed Reulbach（CHC）、メジャー昇格・初出場に関する最新情報",
+        "slug": "cubs-best-debut-seasons",
+        "url": "https://www.mlb.com/news/cubs-best-debut-seasons",
+        "contentDate": "2026-12-10T18:18:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            121087,
+            116156,
+            592178,
+            113151,
+            122996,
+            134268,
+            119374,
+            124412,
+            123535,
+            120128
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The Top 5 debut seasons in Pirates history",
+        "summaryJa": "H.ワグナー（PIT）、メジャー昇格・初出場に関する最新情報",
+        "slug": "pirates-best-debut-seasons",
+        "url": "https://www.mlb.com/news/pirates-best-debut-seasons",
+        "contentDate": "2026-12-10T18:17:00Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            123784,
+            124319,
+            114789,
+            124364,
+            114989
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Reds history",
+        "summaryJa": "Frank Robinson（CIN）、メジャー昇格・初出場に関する最新情報",
+        "slug": "reds-best-debut-seasons",
+        "url": "https://www.mlb.com/news/reds-best-debut-seasons",
+        "contentDate": "2026-12-10T18:16:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            121311,
+            121961,
+            123675,
+            116424,
+            119626
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The 5 best debut seasons in Twins history",
+        "summaryJa": "ツインズ、メジャー昇格・初出場に関する最新情報",
+        "slug": "twins-best-debut-seasons",
+        "url": "https://www.mlb.com/news/twins-best-debut-seasons",
+        "contentDate": "2026-12-10T17:58:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Tigers history",
+        "summaryJa": "Mark Fidrych（DET）、メジャー昇格・初出場に関する最新情報",
+        "slug": "tigers-best-debut-seasons",
+        "url": "https://www.mlb.com/news/tigers-best-debut-seasons",
+        "contentDate": "2026-12-10T17:56:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            114102,
+            115822,
+            121358,
+            451491,
+            408234,
+            457706,
+            805808
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best debut seasons in Royals history",
+        "summaryJa": "ロイヤルズ、メジャー昇格・初出場に関する最新情報",
+        "slug": "royals-best-debut-seasons",
+        "url": "https://www.mlb.com/news/royals-best-debut-seasons",
+        "contentDate": "2026-12-10T17:54:00Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best debut seasons in White Sox history",
+        "summaryJa": "ホワイトソックス、メジャー昇格・初出場に関する最新情報",
+        "slug": "white-sox-best-debut-seasons",
+        "url": "https://www.mlb.com/news/white-sox-best-debut-seasons",
+        "contentDate": "2026-12-10T17:47:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Cleveland history",
+        "summaryJa": "A.ミラー（CLE）、メジャー昇格・初出場に関する最新情報",
+        "slug": "guardians-best-debut-seasons",
+        "url": "https://www.mlb.com/news/guardians-best-debut-seasons",
+        "contentDate": "2026-12-10T17:45:00Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [
+            453192,
+            120438,
+            121923,
+            123474,
+            121461,
+            112210,
+            110184,
+            112180,
+            112455
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons with D-backs",
+        "summaryJa": "R.ジョンソン（AZ）、メジャー昇格・初出場に関する最新情報",
+        "slug": "d-backs-best-debut-seasons",
+        "url": "https://www.mlb.com/news/d-backs-best-debut-seasons",
+        "contentDate": "2026-12-10T17:27:00Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            116615,
+            114935,
+            425630,
+            429717,
+            502110
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 debut seasons in Giants history",
+        "summaryJa": "ジャイアンツ、メジャー昇格・初出場に関する最新情報",
+        "slug": "giants-best-debut-seasons",
+        "url": "https://www.mlb.com/news/giants-best-debut-seasons",
+        "contentDate": "2026-12-10T16:58:00Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rockin' from the start -- best debut seasons",
+        "summaryJa": "T.ストーリー（COL）、メジャー昇格・初出場に関する最新情報",
+        "slug": "rockies-best-debut-seasons",
+        "url": "https://www.mlb.com/news/rockies-best-debut-seasons",
+        "contentDate": "2026-12-10T16:36:00Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [
+            596115,
+            123833,
+            114526,
+            453064,
+            407298
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Welcome to DC: Top debut seasons for Nats",
+        "summaryJa": "M.シャーザー（WSH）、メジャー昇格・初出場に関する最新情報",
+        "slug": "nationals-best-season-debuts",
+        "url": "https://www.mlb.com/news/nationals-best-season-debuts",
+        "contentDate": "2026-12-10T16:17:00Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [
+            453286,
+            665742,
+            547180
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Jackie atop list of best debut seasons with the Dodgers",
+        "summaryJa": "Jackie Robinson（LAD）、メジャー昇格・初出場に関する最新情報",
+        "slug": "greatest-debut-seasons-with-the-dodgers",
+        "url": "https://www.mlb.com/news/greatest-debut-seasons-with-the-dodgers",
+        "contentDate": "2026-12-10T16:09:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            121314,
+            660271,
+            123619,
+            119733,
+            114752
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 debut seasons in Marlins history",
+        "summaryJa": "J.フェルナンデス（MIA）、メジャー昇格・初出場に関する最新情報",
+        "slug": "marlins-best-debut-seasons",
+        "url": "https://www.mlb.com/news/marlins-best-debut-seasons",
+        "contentDate": "2026-12-10T16:05:00Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [
+            605228,
+            111554,
+            121358,
+            543829,
+            434670
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Dominant debuts: Phils who starred instantly",
+        "summaryJa": "Steve Carlton（PHI）、メジャー昇格・初出場に関する最新情報",
+        "slug": "phillies-best-debut-seasons",
+        "url": "https://www.mlb.com/news/phillies-best-debut-seasons",
+        "contentDate": "2026-12-10T15:46:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            112008,
+            121454,
+            110157,
+            136880,
+            123272
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These Mets starred in their debut seasons",
+        "summaryJa": "P.アロンゾ（NYM）、メジャー昇格・初出場に関する最新情報",
+        "slug": "mets-best-debut-seasons",
+        "url": "https://www.mlb.com/news/mets-best-debut-seasons",
+        "contentDate": "2026-12-10T15:45:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            624413,
+            112061,
+            114947,
+            276371,
+            121961
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Braves history",
+        "summaryJa": "G.マダックス（ATL）、メジャー昇格・初出場に関する最新情報",
+        "slug": "braves-best-debut-seasons",
+        "url": "https://www.mlb.com/news/braves-best-debut-seasons",
+        "contentDate": "2026-12-10T15:44:00Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [
+            118120,
+            116156,
+            110904,
+            136770,
+            660670
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Best debut season in each team's history",
+        "summaryJa": "MLBの最新情報、メジャー昇格・初出場に関する最新情報",
+        "slug": "best-debut-season-in-each-mlb-team-s-history",
+        "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
+        "contentDate": "2026-12-10T15:31:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Rangers history",
+        "summaryJa": "J.ハミルトン（TEX）、メジャー昇格・初出場に関する最新情報",
+        "slug": "rangers-best-debut-seasons",
+        "url": "https://www.mlb.com/news/rangers-best-debut-seasons",
+        "contentDate": "2026-12-10T15:20:00Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            285078,
+            121597,
+            121347,
+            116522,
+            134181
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The youngest ranked hitting prospect in each farm system",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "youngest-ranked-hitting-prospect-on-each-team-2026",
+        "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+        "contentDate": "2026-12-10T15:15:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The Top 5 debut seasons in A's history",
+        "summaryJa": "F.トーマス（ATH）、メジャー昇格・初出場に関する最新情報",
+        "slug": "athletics-best-debut-seasons",
+        "url": "https://www.mlb.com/news/athletics-best-debut-seasons",
+        "contentDate": "2026-12-10T14:47:00Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [
+            123245,
+            123767,
+            118743,
+            501981,
+            121386
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Blue Jays history",
+        "summaryJa": "J.ドナルドソン（TOR）、メジャー昇格・初出場に関する最新情報",
+        "slug": "blue-jays-best-debut-seasons",
+        "url": "https://www.mlb.com/news/blue-jays-best-debut-seasons",
+        "contentDate": "2026-12-10T14:37:00Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [
+            518626,
+            112388,
+            124164,
+            119236,
+            110183
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Orioles history",
+        "summaryJa": "Frank Robinson（BAL）、メジャー昇格・初出場に関する最新情報",
+        "slug": "orioles-best-debut-seasons",
+        "url": "https://www.mlb.com/news/orioles-best-debut-seasons",
+        "contentDate": "2026-12-10T14:31:00Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [
+            121311,
+            123173,
+            112915,
+            119579,
+            624413
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Rays history",
+        "summaryJa": "レイズ、メジャー昇格・初出場に関する最新情報",
+        "slug": "rays-best-debut-seasons",
+        "url": "https://www.mlb.com/news/rays-best-debut-seasons",
+        "contentDate": "2026-12-10T14:29:00Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Boston's finest: Best Sox debut seasons",
+        "summaryJa": "Ted Williams（BOS）、メジャー昇格・初出場に関する最新情報",
+        "slug": "red-sox-best-debut-seasons",
+        "url": "https://www.mlb.com/news/red-sox-best-debut-seasons",
+        "contentDate": "2026-12-10T14:26:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            124341,
+            118040,
+            114596,
+            121811,
+            502110
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 debut seasons in Yankees history",
+        "summaryJa": "Babe Ruth（NYY）、メジャー昇格・初出場に関する最新情報",
+        "slug": "yankees-best-debut-seasons",
+        "url": "https://www.mlb.com/news/yankees-best-debut-seasons",
+        "contentDate": "2026-12-10T14:24:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            121578,
+            116439,
+            113376,
+            116334,
+            118287
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Launch point: Best debut seasons for Astros",
+        "summaryJa": "R.クレメンス（HOU）、メジャー昇格・初出場に関する最新情報",
+        "slug": "astros-best-debut-seasons",
+        "url": "https://www.mlb.com/news/astros-best-debut-seasons",
+        "contentDate": "2026-12-10T14:17:00Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [
+            112388,
+            434378,
+            670541,
+            110432,
+            116615
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are the top 5 Angels debut seasons",
+        "summaryJa": "大谷 翔平（LAA）、メジャー昇格・初出場に関する最新情報",
+        "slug": "angels-best-debut-seasons",
+        "url": "https://www.mlb.com/news/angels-best-debut-seasons",
+        "contentDate": "2026-12-10T14:01:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [
+            660271,
+            115223,
+            121597,
+            113183,
+            116780
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Pirates Insider: Briles Family has deep ties to Fantasy Camp",
+        "summaryJa": "Nelson Briles（PIT）の最新動向をMLB公式が詳報",
+        "slug": "pirates-insider-briles-family-has-deep-ties-to-fantasy-camp",
+        "url": "https://www.mlb.com/news/pirates-insider-briles-family-has-deep-ties-to-fantasy-camp",
+        "contentDate": "2026-12-10T13:51:55.857Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            111468
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "pit-inside-the-pirates"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Best All-Star moments for Cubs players",
         "summaryJa": "Ernie Banks（CHC）の最新動向をMLB公式が詳報",
         "slug": "cubs-best-all-star-moments",
@@ -49,24 +1047,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The youngest ranked hitting prospect in each farm system",
-        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
-        "slug": "youngest-ranked-hitting-prospect-on-each-team-2026",
-        "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
-        "contentDate": "2026-12-10T02:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "mlb-top-prospects",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -260,7 +1240,7 @@
         ]
     },
     {
-        "headline": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
+        "headline": "Complete results of the 2026 Rule 5 Draft",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "2026-rule-5-draft-minor-league-phase",
         "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
@@ -520,38 +1500,6 @@
         ]
     },
     {
-        "headline": "Crime Dog part of multiple history-making trades",
-        "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
-        "slug": "fred-mcgriff-trade-history",
-        "url": "https://www.mlb.com/news/fred-mcgriff-trade-history",
-        "contentDate": "2026-12-09T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "MLB, MLBPA scheduled to meet on Thursday",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-mlbpa-meeting",
-        "url": "https://www.mlb.com/news/mlb-mlbpa-meeting",
-        "contentDate": "2026-12-09T04:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Cue the dramatics: Remembering the best walk-off HRs in Rockies history",
         "summaryJa": "ロッキーズ、サヨナラ勝利の主役に",
         "slug": "best-walk-off-home-runs-in-rockies-history",
@@ -712,7 +1660,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -808,7 +1755,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -835,22 +1781,6 @@
         ]
     },
     {
-        "headline": "The best baseball players born on Dec. 10",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-10",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-10",
-        "contentDate": "2026-12-08T13:21:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Warriors coach Kerr shouts out Baker, Bochy for HOF nods",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "steve-kerr-congratulates-dusty-baker-bruce-bochy-on-hall-of-fame-selection",
@@ -864,7 +1794,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -885,7 +1814,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -924,7 +1852,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -944,6 +1871,38 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Picking each '27 HOF ballot newcomer's best season",
+        "summaryJa": "B.ポージーの最新動向をMLB公式が詳報",
+        "slug": "hall-of-fame-2027-ballot-newcomers-best-seasons",
+        "url": "https://www.mlb.com/news/hall-of-fame-2027-ballot-newcomers-best-seasons",
+        "contentDate": "2026-12-07T23:19:00Z",
+        "teamIds": [],
+        "playerIds": [
+            457763,
+            458731,
+            452657,
+            572122,
+            475582,
+            452678,
+            429722,
+            453562,
+            457803,
+            467055,
+            465657,
+            451584,
+            516770,
+            453192
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -1281,24 +2240,6 @@
         ]
     },
     {
-        "headline": "Mariners' Top 5 catchers",
-        "summaryJa": "マリナーズら注目選手の最新動向",
-        "slug": "mariners-catchers-all-time-rankings",
-        "url": "https://www.mlb.com/news/mariners-catchers-all-time-rankings",
-        "contentDate": "2026-12-07T18:06:00Z",
-        "teamIds": [
-            136
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "A's Top 5 catchers: Gallegos' take",
         "summaryJa": "アスレチックスら注目選手の最新動向",
         "slug": "a-s-catchers-all-time-rankings",
@@ -1457,7 +2398,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1781,7 +2721,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -2575,46 +3514,6 @@
         "gamePks": [],
         "taxonomy": [
             "stl-magazine"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Revisiting when AL/NL baseball finally saw the light in 1935",
-        "summaryJa": "レッズの最新動向をMLB公式が詳報",
-        "slug": "first-night-game-in-al-nl-history",
-        "url": "https://www.mlb.com/news/first-night-game-in-al-nl-history",
-        "contentDate": "2026-12-03T16:45:00Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "trivia",
-            "history"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Paul O'Neill's blooper might be the funniest ever",
-        "summaryJa": "P.オニール（CIN）の最新動向をMLB公式が詳報",
-        "slug": "paul-o-neill-on-kick-ball-blooper",
-        "url": "https://www.mlb.com/news/paul-o-neill-on-kick-ball-blooper",
-        "contentDate": "2026-12-03T16:45:00Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [
-            120028
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "bloopers"
         ],
         "sourceScopes": [
             "球団公式"
@@ -4191,6 +5090,23 @@
         ]
     },
     {
+        "headline": "250 for 250: Top 10 perfectos and no-nos",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "top-perfect-games-and-no-hitters-in-mlb-history",
+        "url": "https://www.mlb.com/news/top-perfect-games-and-no-hitters-in-mlb-history",
+        "contentDate": "2026-08-05T16:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Yankees' all-time retired numbers",
         "summaryJa": "ヤンキースの最新動向をMLB公式が詳報",
         "slug": "yankees-retired-numbers-c300027600",
@@ -4422,6 +5338,31 @@
             114
         ],
         "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Dream debuts: Padres who starred instantly",
+        "summaryJa": "K.ブラウン（SD）、メジャー昇格・初出場に関する最新情報",
+        "slug": "padres-best-debut-seasons",
+        "url": "https://www.mlb.com/news/padres-best-debut-seasons",
+        "contentDate": "2025-12-27T00:45:00Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [
+            111567,
+            121693,
+            120438,
+            122111,
+            408236,
+            701538
+        ],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
@@ -5362,30 +6303,6 @@
             110
         ],
         "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "These Mets starred in their debut seasons",
-        "summaryJa": "P.アロンゾ（NYM）、メジャー昇格・初出場に関する最新情報",
-        "slug": "mets-best-debut-seasons",
-        "url": "https://www.mlb.com/news/mets-best-debut-seasons",
-        "contentDate": "2021-02-01T15:39:40.033Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            624413,
-            112061,
-            114947,
-            276371,
-            121961
-        ],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
