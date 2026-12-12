@@ -2,6 +2,105 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "This amazing Phillies pitching performance remains one of a kind",
+        "summaryJa": "Chris Short（PHI）、マウンドで好投",
+        "slug": "chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
+        "url": "https://www.mlb.com/news/chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
+        "contentDate": "2026-12-12T21:39:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            122188
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Reliving Fred Lynn's monster night in the Motor City",
+        "summaryJa": "Fred Lynn（BOS）、本塁打で存在感",
+        "slug": "fred-lynn-3-homer-10-rbi-game-in-detroit",
+        "url": "https://www.mlb.com/news/fred-lynn-3-homer-10-rbi-game-in-detroit",
+        "contentDate": "2026-12-12T20:03:27.626Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            118040
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
+        "summaryJa": "ヤンキース、記録達成の最新情報",
+        "slug": "yankees-host-17th-annual-winter-wonderland-event",
+        "url": "https://www.mlb.com/news/yankees-host-17th-annual-winter-wonderland-event",
+        "contentDate": "2026-12-12T16:46:42.647Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Best moment of Bell's career? A life-changing $1 million grand slam",
+        "summaryJa": "J.ベル（AZ）、メジャー昇格・初出場に関する最新情報",
+        "slug": "jay-bell-grand-slam-helps-fan-win-contest-promotion",
+        "url": "https://www.mlb.com/news/jay-bell-grand-slam-helps-fan-win-contest-promotion",
+        "contentDate": "2026-12-12T15:47:30.547Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            110826
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back on the Royals' annual Salute to the Negro Leagues",
+        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
+        "slug": "history-of-royals-salute-to-negro-leagues",
+        "url": "https://www.mlb.com/news/history-of-royals-salute-to-negro-leagues",
+        "contentDate": "2026-12-12T15:08:51.698Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "negro-leagues"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "A multiyear deal for a 47-year-old?!",
         "summaryJa": "メッツの移籍・契約に関する最新情報",
         "slug": "julio-franco-signs-with-mets",
@@ -16,7 +115,8 @@
             "offbeat"
         ],
         "sourceScopes": [
-            "MLB"
+            "MLB",
+            "球団公式"
         ]
     },
     {
@@ -384,7 +484,8 @@
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
-            "community"
+            "community",
+            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -1782,7 +1883,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -2580,27 +2680,6 @@
             "india",
             "mlb-international",
             "mlbx"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "This amazing Phillies pitching performance remains one of a kind",
-        "summaryJa": "Chris Short（PHI）、マウンドで好投",
-        "slug": "chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
-        "url": "https://www.mlb.com/news/chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
-        "contentDate": "2026-12-07T22:26:10.02Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            122188
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -4228,10 +4307,10 @@
         ]
     },
     {
-        "headline": "Australian Baseball League now available on MLB.TV",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
+        "slug": "daily-walkoff-trivia-about-your-favorite-team",
+        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
@@ -4244,10 +4323,10 @@
         ]
     },
     {
-        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
-        "slug": "daily-walkoff-trivia-about-your-favorite-team",
-        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
@@ -6711,42 +6790,6 @@
         "contentDate": "2021-12-01T18:07:00Z",
         "teamIds": [
             142
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players you forgot played for the Royals",
-        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-royals-c303542710",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-royals-c303542710",
-        "contentDate": "2021-12-01T18:04:00Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Royals' all-time retired numbers",
-        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
-        "slug": "royals-retired-numbers-c299529354",
-        "url": "https://www.mlb.com/news/royals-retired-numbers-c299529354",
-        "contentDate": "2021-12-01T17:59:00Z",
-        "teamIds": [
-            118
         ],
         "playerIds": [],
         "gamePks": [],
