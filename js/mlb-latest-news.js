@@ -2,6 +2,153 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The best baseball players born on Dec. 13",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-13",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-13",
+        "contentDate": "2026-12-13T05:05:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Hall of Famer Fergie Jenkins' top 10 moments",
+        "summaryJa": "Fergie Jenkins（CHC）ら注目選手の最新動向",
+        "slug": "fergie-jenkins-best-moments",
+        "url": "https://www.mlb.com/news/fergie-jenkins-best-moments",
+        "contentDate": "2026-12-13T05:00:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            116522
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "In a David vs. Goliath matchup, they turned to the greatest trick play ever executed",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "the-greatest-trick-play-in-baseball-history",
+        "url": "https://www.mlb.com/news/the-greatest-trick-play-in-baseball-history",
+        "contentDate": "2026-12-13T01:30:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "50-stories-50-states",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "How a gamble on Junior gave Seattle a franchise icon",
+        "summaryJa": "K.グリフィー Jr.（SEA）を巡る注目点をMLB公式が分析",
+        "slug": "ken-griffey-jr-mike-harkey-mariners-choice-1987-draft",
+        "url": "https://www.mlb.com/news/ken-griffey-jr-mike-harkey-mariners-choice-1987-draft",
+        "contentDate": "2026-12-13T00:20:26.719Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            115135
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "How I missed White Sox perfection -- twice",
+        "summaryJa": "M.バーリー（CWS）を巡る注目点をMLB公式が分析",
+        "slug": "scott-merkin-missed-mark-buehrle-philip-humber-perfect-games",
+        "url": "https://www.mlb.com/news/scott-merkin-missed-mark-buehrle-philip-humber-perfect-games",
+        "contentDate": "2026-12-12T23:58:37.305Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            279824,
+            458950
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "perfect-game",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A lineup of the most underrated HOFers",
+        "summaryJa": "Gary Carterの最新動向をMLB公式が詳報",
+        "slug": "most-underrated-hall-of-famers",
+        "url": "https://www.mlb.com/news/most-underrated-hall-of-famers",
+        "contentDate": "2026-12-12T21:40:00Z",
+        "teamIds": [],
+        "playerIds": [
+            112061,
+            119207,
+            121314,
+            118416,
+            113411,
+            116822,
+            111126,
+            120891,
+            123671
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "These players hit multiple home runs in three straight games",
+        "summaryJa": "J.ダバノン、本塁打で存在感",
+        "slug": "players-to-hit-multiple-home-runs-in-three-straight-mlb-games",
+        "url": "https://www.mlb.com/news/players-to-hit-multiple-home-runs-in-three-straight-mlb-games",
+        "contentDate": "2026-12-12T21:39:00Z",
+        "teamIds": [],
+        "playerIds": [
+            237800,
+            118474,
+            124759,
+            123246
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "This amazing Phillies pitching performance remains one of a kind",
         "summaryJa": "Chris Short（PHI）、マウンドで好投",
         "slug": "chris-short-pitches-15-scoreless-innings-strikes-out-18-for-phillies",
@@ -19,6 +166,7 @@
             "evergreen"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -117,22 +265,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 12",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-12",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-12",
-        "contentDate": "2026-12-12T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1001,7 +1133,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1585,7 +1716,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1930,7 +2060,7 @@
         ]
     },
     {
-        "headline": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
+        "headline": "Rockies take RHP Messinger, 3 others in Minors phase of Rule 5 Draft",
         "summaryJa": "Zach Messinger（COL）の最新動向をMLB公式が詳報",
         "slug": "rockies-select-zach-messinger-in-minor-league-rule-5-draft",
         "url": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
@@ -1949,7 +2079,6 @@
             "minor-league-baseball"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -2045,7 +2174,6 @@
             "mlb-top-prospects"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -2178,7 +2306,6 @@
             "mlb-draft"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -4307,10 +4434,10 @@
         ]
     },
     {
-        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
-        "slug": "daily-walkoff-trivia-about-your-favorite-team",
-        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
@@ -4323,10 +4450,10 @@
         ]
     },
     {
-        "headline": "Australian Baseball League now available on MLB.TV",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
+        "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
+        "slug": "daily-walkoff-trivia-about-your-favorite-team",
+        "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
         "contentDate": "2026-12-02T05:30:00Z",
         "teamIds": [],
         "playerIds": [],
