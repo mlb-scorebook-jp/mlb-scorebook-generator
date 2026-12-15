@@ -2,11 +2,11 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
-        "headline": "The best baseball players born on Dec. 14",
+        "headline": "The best baseball players born on Dec. 15",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-14",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-14",
-        "contentDate": "2026-12-14T05:05:00Z",
+        "slug": "baseball-birthdays-for-december-15",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-15",
+        "contentDate": "2026-12-15T05:00:00Z",
         "teamIds": [],
         "playerIds": [],
         "gamePks": [],
@@ -15,6 +15,902 @@
         ],
         "sourceScopes": [
             "MLB"
+        ]
+    },
+    {
+        "headline": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "2027-hall-of-fame-ballot-no-hitters",
+        "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters",
+        "contentDate": "2026-12-15T03:00:09.199Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "hall-of-fame-related",
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "women-s-pro-baseball-league-trophy-in-hall-of-fame",
+        "url": "https://www.mlb.com/news/women-s-pro-baseball-league-trophy-in-hall-of-fame",
+        "contentDate": "2026-12-14T23:27:43.934Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "women-in-baseball"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Blyleven on hand for annual salute to veterans at Target Field",
+        "summaryJa": "ツインズの最新動向をMLB公式が詳報",
+        "slug": "bert-blyleven-twins-mac-v-salute-to-veterans",
+        "url": "https://www.mlb.com/news/bert-blyleven-twins-mac-v-salute-to-veterans",
+        "contentDate": "2026-12-14T22:36:08.304Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "community"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Longtime Rockies announcers will not return to TV broadcast booth",
+        "summaryJa": "ロッキーズ、復帰へ向けた最新状況",
+        "slug": "rockies-tv-broadcast-team-changes",
+        "url": "https://www.mlb.com/news/rockies-tv-broadcast-team-changes",
+        "contentDate": "2026-12-14T21:58:00Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Philly phone tag: Rose passes Musial in '81, then chats up Reagan",
+        "summaryJa": "P.ローズ（PHI）、記録達成の最新情報",
+        "slug": "when-pete-rose-set-nl-hits-record",
+        "url": "https://www.mlb.com/news/when-pete-rose-set-nl-hits-record",
+        "contentDate": "2026-12-14T21:19:15.08Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            121454
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Pirates Insider: Blown hamstring offers fascinating perspective on injuries",
+        "summaryJa": "パイレーツの負傷状況をMLB公式が詳報",
+        "slug": "pirates-insider-blown-hamstring-offers-fascinating-perspective-on-injuries",
+        "url": "https://www.mlb.com/news/pirates-insider-blown-hamstring-offers-fascinating-perspective-on-injuries",
+        "contentDate": "2026-12-14T20:49:30.565Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "pit-inside-the-pirates"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Every Pirates player to earn NL MVP Award",
+        "summaryJa": "P.ウェイナー（PIT）、勝利を呼び込む活躍",
+        "slug": "pirates-players-to-win-mvp-award",
+        "url": "https://www.mlb.com/news/pirates-players-to-win-mvp-award",
+        "contentDate": "2026-12-14T20:49:11.074Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            123905,
+            115176,
+            112391,
+            120225,
+            122685,
+            111188,
+            457705
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Community heroes honored at annual Phillies Charities, Inc. holiday reception",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
+        "url": "https://www.mlb.com/news/featured/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
+        "contentDate": "2026-12-14T20:31:26.927Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
+        "summaryJa": "M.カーペンター（STL）の最新動向をMLB公式が詳報",
+        "slug": "matt-carpenter-salsa-hot-streak-cardinals",
+        "url": "https://www.mlb.com/news/matt-carpenter-salsa-hot-streak-cardinals",
+        "contentDate": "2026-12-14T19:35:28.463Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            572761
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Athletics players born outside the United States",
+        "summaryJa": "Bert Campaneris（ATH）ら注目選手の最新動向",
+        "slug": "athletics-top-internationally-born-players",
+        "url": "https://www.mlb.com/news/athletics-top-internationally-born-players",
+        "contentDate": "2026-12-14T18:42:49.153Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [
+            111916,
+            111962,
+            123173,
+            493316,
+            425848
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Marlins finalize McCullough's coaching staff for 2027",
+        "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
+        "slug": "jose-ceballos-dillon-lawson-join-marlins-coaching-staff-for-2027",
+        "url": "https://www.mlb.com/news/jose-ceballos-dillon-lawson-join-marlins-coaching-staff-for-2027",
+        "contentDate": "2026-12-14T17:36:52.12Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rockies’ Top 5 first basemen: Harding's take",
+        "summaryJa": "J.ジオンビー（COL）ら注目選手の最新動向",
+        "slug": "rockies-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/rockies-first-basemen-all-time-ranking",
+        "contentDate": "2026-12-14T16:55:00Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [
+            114739,
+            114526,
+            115732,
+            448602,
+            408047
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "His curveball was a perfect pitch. Now he's going for perfect pitch on 'The Voice'",
+        "summaryJa": "A.ウェインライトの最新動向をMLB公式が詳報",
+        "slug": "adam-wainwright-the-voice-celebrity-contestant",
+        "url": "https://www.mlb.com/news/adam-wainwright-the-voice-celebrity-contestant",
+        "contentDate": "2026-12-14T16:34:51.206Z",
+        "teamIds": [],
+        "playerIds": [
+            425794
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "offbeat"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 catches in Mets history",
+        "summaryJa": "E.チャベス（NYM）ら注目選手の最新動向",
+        "slug": "top-catches-in-mets-history",
+        "url": "https://www.mlb.com/news/top-catches-in-mets-history",
+        "contentDate": "2026-12-14T16:13:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            346795,
+            136860,
+            431151,
+            110084,
+            123062,
+            488689
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Angels' Top 5 first basemen: Bollinger's take",
+        "summaryJa": "エンゼルスら注目選手の最新動向",
+        "slug": "angels-best-first-basemen-all-time",
+        "url": "https://www.mlb.com/news/angels-best-first-basemen-all-time",
+        "contentDate": "2026-12-14T16:00:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "D-backs’ Top 5 first basemen: Gilbert’s take",
+        "summaryJa": "P.ゴールドシュミット（AZ）ら注目選手の最新動向",
+        "slug": "d-backs-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/d-backs-first-basemen-all-time-ranking",
+        "contentDate": "2026-12-14T16:00:00Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            502671,
+            220194,
+            433582,
+            112461,
+            115007
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Dodgers’ Top 5 first basemen of all time",
+        "summaryJa": "Gil Hodges（LAD）ら注目選手の最新動向",
+        "slug": "dodgers-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/dodgers-first-basemen-all-time-ranking",
+        "contentDate": "2026-12-14T16:00:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            116008,
+            114641,
+            113069,
+            111905,
+            120232
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A's Top 5 first basemen: Gallegos' take",
+        "summaryJa": "Jimmie Foxx（ATH）ら注目選手の最新動向",
+        "slug": "athletics-first-basemen-best-all-time",
+        "url": "https://www.mlb.com/news/athletics-first-basemen-best-all-time",
+        "contentDate": "2026-12-14T16:00:00Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [
+            114367,
+            118743,
+            113111,
+            118753,
+            114739
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Padres’ Top 5 first basemen: Cassavell's take",
+        "summaryJa": "Adrián González（SD）ら注目選手の最新動向",
+        "slug": "padres-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/padres-first-basemen-all-time-ranking",
+        "contentDate": "2026-12-14T16:00:00Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [
+            408236,
+            112458,
+            117148,
+            116780,
+            114641
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mariners' Top 5 first basemen",
+        "summaryJa": "Alvin Davis（SEA）ら注目選手の最新動向",
+        "slug": "mariners-first-basemen-all-time-best",
+        "url": "https://www.mlb.com/news/mariners-first-basemen-all-time-best",
+        "contentDate": "2026-12-14T16:00:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            113096,
+            119976,
+            111134,
+            118362,
+            122027
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 first basemen in Giants history",
+        "summaryJa": "Willie McCovey（SF）ら注目選手の最新動向",
+        "slug": "giants-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/giants-first-basemen-all-time-ranking",
+        "contentDate": "2026-12-14T16:00:00Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            118605,
+            123203,
+            112345,
+            112157,
+            112589
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best first baseman in every team's history",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "best-all-time-first-baseman-every-mlb-team",
+        "url": "https://www.mlb.com/news/best-all-time-first-baseman-every-mlb-team",
+        "contentDate": "2026-12-14T15:51:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Phillies’ Top 5 first basemen",
+        "summaryJa": "R.ハワード（PHI）ら注目選手の最新動向",
+        "slug": "phillies-all-time-best-first-basemen",
+        "url": "https://www.mlb.com/news/phillies-all-time-best-first-basemen",
+        "contentDate": "2026-12-14T15:44:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            429667,
+            123272,
+            121454,
+            117339
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 first basemen in Nats-Expos history",
+        "summaryJa": "A.ガララーガ（WSH）ら注目選手の最新動向",
+        "slug": "nationals-expos-first-basemen-all-time-best",
+        "url": "https://www.mlb.com/news/nationals-expos-first-basemen-all-time-best",
+        "contentDate": "2026-12-14T15:37:00Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [
+            114526,
+            425560,
+            113984,
+            276376,
+            276055
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mets' Top 5 first basemen: DiComo's take",
+        "summaryJa": "P.アロンゾ（NYM）ら注目選手の最新動向",
+        "slug": "mets-all-time-best-first-basemen",
+        "url": "https://www.mlb.com/news/mets-all-time-best-first-basemen",
+        "contentDate": "2026-12-14T15:30:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            624413,
+            115826,
+            117293,
+            119976,
+            113232
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Marlins' Top 5 first basemen",
+        "summaryJa": "J.コーナイン（MIA）ら注目選手の最新動向",
+        "slug": "marlins-all-time-best-first-basemen",
+        "url": "https://www.mlb.com/news/marlins-all-time-best-first-basemen",
+        "contentDate": "2026-12-14T15:26:00Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [
+            112559,
+            571506,
+            117601,
+            113232,
+            459991
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mariano Rivera and Barry Bonds faced off one time. Here's what happened",
+        "summaryJa": "M.リベラの最新動向をMLB公式が詳報",
+        "slug": "mariano-rivera-vs-barry-bonds-one-career-matchup-june-8-2002",
+        "url": "https://www.mlb.com/news/mariano-rivera-vs-barry-bonds-one-career-matchup-june-8-2002",
+        "contentDate": "2026-12-14T15:23:32.808Z",
+        "teamIds": [],
+        "playerIds": [
+            121250,
+            111188
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Best first basemen in Astros history: McTaggart's take",
+        "summaryJa": "J.バグウェル（HOU）の最新動向をMLB公式が詳報",
+        "slug": "astros-all-time-first-basemen",
+        "url": "https://www.mlb.com/news/astros-all-time-first-basemen",
+        "contentDate": "2026-12-14T15:15:00Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [
+            110432,
+            123988,
+            113109,
+            493329,
+            118474
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Braves' Top 5 first basemen: Bowman's take",
+        "summaryJa": "F.フリーマン（ATL）ら注目選手の最新動向",
+        "slug": "braves-best-first-basemen-all-time",
+        "url": "https://www.mlb.com/news/braves-best-first-basemen-all-time",
+        "contentDate": "2026-12-14T14:59:00Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [
+            518692,
+            110071,
+            118730,
+            123188,
+            621566
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Yankees' Top 5 first basemen: Hoch's take",
+        "summaryJa": "ヤンキースら注目選手の最新動向",
+        "slug": "best-first-basemen-in-yankees-history",
+        "url": "https://www.mlb.com/news/best-first-basemen-in-yankees-history",
+        "contentDate": "2026-12-14T14:51:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Red Sox's Top 5 first basemen: Browne's take",
+        "summaryJa": "Jimmie Foxx（BOS）ら注目選手の最新動向",
+        "slug": "best-first-basemen-in-red-sox-history",
+        "url": "https://www.mlb.com/news/best-first-basemen-in-red-sox-history",
+        "contentDate": "2026-12-14T14:45:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            114367,
+            123678,
+            425903,
+            121932,
+            408236
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 first basemen in Rays history",
+        "summaryJa": "J.ローニー（TB）ら注目選手の最新動向",
+        "slug": "best-first-basemen-in-rays-history",
+        "url": "https://www.mlb.com/news/best-first-basemen-in-rays-history",
+        "contentDate": "2026-12-14T14:31:00Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [
+            425766,
+            333492,
+            118730,
+            150289,
+            650490
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Royals first basemen in history",
+        "summaryJa": "ロイヤルズら注目選手の最新動向",
+        "slug": "royals-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/royals-first-basemen-all-time-ranking",
+        "contentDate": "2026-12-14T14:28:00Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Tigers first basemen in history",
+        "summaryJa": "Hank Greenberg（DET）ら注目選手の最新動向",
+        "slug": "tigers-all-time-first-basemen",
+        "url": "https://www.mlb.com/news/tigers-all-time-first-basemen",
+        "contentDate": "2026-12-14T14:26:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            115096,
+            408234,
+            112090,
+            114106,
+            124678
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Twins first basemen in history",
+        "summaryJa": "ツインズら注目選手の最新動向",
+        "slug": "twins-first-basemen-all-time-best",
+        "url": "https://www.mlb.com/news/twins-first-basemen-all-time-best",
+        "contentDate": "2026-12-14T14:25:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 White Sox first basemen in history",
+        "summaryJa": "ホワイトソックスら注目選手の最新動向",
+        "slug": "best-first-basemen-in-white-sox-history",
+        "url": "https://www.mlb.com/news/best-first-basemen-in-white-sox-history",
+        "contentDate": "2026-12-14T14:24:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Orioles' Top 5 first basemen of all time",
+        "summaryJa": "オリオールズら注目選手の最新動向",
+        "slug": "best-first-basemen-in-orioles-history",
+        "url": "https://www.mlb.com/news/best-first-basemen-in-orioles-history",
+        "contentDate": "2026-12-14T14:23:00Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 first basemen in Cardinals history",
+        "summaryJa": "カージナルスら注目選手の最新動向",
+        "slug": "cardinals-first-baseman-all-time-ranking",
+        "url": "https://www.mlb.com/news/cardinals-first-baseman-all-time-ranking",
+        "contentDate": "2026-12-14T14:18:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Cubs first basemen in history",
+        "summaryJa": "カブスら注目選手の最新動向",
+        "slug": "cubs-first-baseman-all-time-ranking",
+        "url": "https://www.mlb.com/news/cubs-first-baseman-all-time-ranking",
+        "contentDate": "2026-12-14T14:17:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Blue Jays' Top 5 first basemen: Matheson's take",
+        "summaryJa": "ブルージェイズら注目選手の最新動向",
+        "slug": "best-first-basemen-in-blue-jays-history",
+        "url": "https://www.mlb.com/news/best-first-basemen-in-blue-jays-history",
+        "contentDate": "2026-12-14T14:17:00Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Pirates first basemen in history",
+        "summaryJa": "パイレーツら注目選手の最新動向",
+        "slug": "pirates-first-baseman-all-time-ranking",
+        "url": "https://www.mlb.com/news/pirates-first-baseman-all-time-ranking",
+        "contentDate": "2026-12-14T14:15:00Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Reds first basemen in history",
+        "summaryJa": "J.ボットー（CIN）ら注目選手の最新動向",
+        "slug": "reds-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/reds-first-basemen-all-time-ranking",
+        "contentDate": "2026-12-14T14:11:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            458015,
+            120404,
+            117172,
+            118593,
+            118474
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
         ]
     },
     {
@@ -74,7 +970,8 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB"
+            "MLB",
+            "球団公式"
         ]
     },
     {
@@ -155,7 +1052,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -204,8 +1100,7 @@
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
-            "evergreen",
-            "apple-news"
+            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -302,6 +1197,7 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -325,6 +1221,7 @@
             "evergreen"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -493,7 +1390,6 @@
             "offbeat"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1005,7 +1901,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1027,7 +1922,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1049,7 +1943,6 @@
             "obituary"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1072,7 +1965,6 @@
             "trade-tree"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1092,7 +1984,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1114,7 +2005,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1136,7 +2026,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -4281,25 +5170,6 @@
         ]
     },
     {
-        "headline": "Here are some of the Reds' most memorable melees",
-        "summaryJa": "レッズの最新動向をMLB公式が詳報",
-        "slug": "most-memorable-fights-in-reds-history",
-        "url": "https://www.mlb.com/news/most-memorable-fights-in-reds-history",
-        "contentDate": "2026-12-04T18:13:34.417Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The Padres-Phillies game that ended at 4:40 a.m.",
         "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
         "slug": "remembering-padres-phillies-marathon-game-in-1993",
@@ -4600,40 +5470,6 @@
         ]
     },
     {
-        "headline": "The 5 best trades in Astros history",
-        "summaryJa": "アストロズの移籍・契約に関する最新情報",
-        "slug": "astros-top-trades-in-team-history",
-        "url": "https://www.mlb.com/news/astros-top-trades-in-team-history",
-        "contentDate": "2026-11-24T04:25:00Z",
-        "teamIds": [
-            117
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The best first baseman in every team's history",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "best-all-time-first-baseman-every-mlb-team",
-        "url": "https://www.mlb.com/news/best-all-time-first-baseman-every-mlb-team",
-        "contentDate": "2026-11-23T19:15:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "White Sox all-time retired numbers",
         "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
         "slug": "white-sox-retired-numbers-c300106640",
@@ -4803,6 +5639,24 @@
         "contentDate": "2026-11-11T20:00:00Z",
         "teamIds": [
             138
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Best Brewers first basemen of all time",
+        "summaryJa": "ブルワーズら注目選手の最新動向",
+        "slug": "brewers-first-baseman-all-time-ranking",
+        "url": "https://www.mlb.com/news/brewers-first-baseman-all-time-ranking",
+        "contentDate": "2026-11-11T00:35:00Z",
+        "teamIds": [
+            158
         ],
         "playerIds": [],
         "gamePks": [],
@@ -5306,24 +6160,6 @@
         ]
     },
     {
-        "headline": "10 biggest trades in Cubs history",
-        "summaryJa": "カブスの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-cubs-history-c301358766",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-cubs-history-c301358766",
-        "contentDate": "2026-11-05T19:41:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "These are the top moments in Target Field history",
         "summaryJa": "ツインズの最新動向をMLB公式が詳報",
         "slug": "target-field-best-moments",
@@ -5589,24 +6425,6 @@
         "slug": "best-astros-players-by-uniform-number",
         "url": "https://www.mlb.com/news/best-astros-players-by-uniform-number",
         "contentDate": "2026-11-04T19:09:00Z",
-        "teamIds": [
-            117
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Astros' all-time retired numbers",
-        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
-        "slug": "houston-astros-retired-numbers-c300326268",
-        "url": "https://www.mlb.com/news/houston-astros-retired-numbers-c300326268",
-        "contentDate": "2026-11-04T19:02:00Z",
         "teamIds": [
             117
         ],
@@ -5968,24 +6786,6 @@
         ]
     },
     {
-        "headline": "Best Yankees of all time, by uniform number",
-        "summaryJa": "ヤンキースの最新動向をMLB公式が詳報",
-        "slug": "best-yankees-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-yankees-players-by-uniform-number",
-        "contentDate": "2026-10-27T22:52:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top moments at Nationals Park",
         "summaryJa": "ナショナルズの最新動向をMLB公式が詳報",
         "slug": "nationals-park-best-moments",
@@ -6208,6 +7008,24 @@
         ]
     },
     {
+        "headline": "Guardians’ Top 5 first basemen: MLB.com's take",
+        "summaryJa": "ガーディアンズら注目選手の最新動向",
+        "slug": "guardians-best-first-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/guardians-best-first-basemen-all-time-ranking",
+        "contentDate": "2026-01-14T20:00:00Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Top 9 moments in T-Mobile Park history",
         "summaryJa": "マリナーズら注目選手の最新動向",
         "slug": "t-mobile-park-best-moments",
@@ -6318,24 +7136,6 @@
         "taxonomy": [
             "evergreen",
             "rankings"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Dodgers' all-time retired numbers",
-        "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
-        "slug": "dodgers-retired-numbers-c300197294",
-        "url": "https://www.mlb.com/news/dodgers-retired-numbers-c300197294",
-        "contentDate": "2025-12-13T04:49:00Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -7131,6 +7931,31 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rangers' all-time top 5 first basemen",
+        "summaryJa": "Will Clark（TEX）ら注目選手の最新動向",
+        "slug": "rangers-all-time-first-basemen",
+        "url": "https://www.mlb.com/news/rangers-all-time-first-basemen",
+        "contentDate": "2020-03-31T01:17:00.691Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            112345,
+            120191,
+            407893,
+            119903,
+            115474
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
