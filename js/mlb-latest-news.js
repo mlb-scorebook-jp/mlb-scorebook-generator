@@ -2,6 +2,196 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Blue Jays' 9 international signings span 3 continents",
+        "summaryJa": "ブルージェイズの移籍・契約に関する最新情報",
+        "slug": "blue-jays-2026-international-signings",
+        "url": "https://www.mlb.com/news/blue-jays-2026-international-signings",
+        "contentDate": "2026-12-16T22:18:00.048Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "transactions"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Onion? Yep, you're saying it right -- just ask his basketball broadcast partner",
+        "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
+        "slug": "connor-onion-on-unique-last-name-bill-raftery",
+        "url": "https://www.mlb.com/news/connor-onion-on-unique-last-name-bill-raftery",
+        "contentDate": "2026-12-16T21:02:16.253Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "'Operation Holiday Joy' brings cheer to San Diego military families",
+        "summaryJa": "パドレスの最新動向をMLB公式が詳報",
+        "slug": "padres-hold-holiday-event-for-military-families-in-san-diego",
+        "url": "https://www.mlb.com/news/padres-hold-holiday-event-for-military-families-in-san-diego",
+        "contentDate": "2026-12-16T20:32:29.594Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "community",
+            "sd-community",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 catches in Mets history",
+        "summaryJa": "E.チャベス（NYM）ら注目選手の最新動向",
+        "slug": "top-catches-in-mets-history",
+        "url": "https://www.mlb.com/news/top-catches-in-mets-history",
+        "contentDate": "2026-12-16T20:22:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            346795,
+            136860,
+            431151,
+            110084,
+            123062,
+            488689
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Halladay made 1st postseason start a no-hitter ... and Phillies knew it early",
+        "summaryJa": "R.ハラデイ（PHI）、記録達成の最新情報",
+        "slug": "roy-halladay-no-hitter-against-reds-2010-nlds",
+        "url": "https://www.mlb.com/news/roy-halladay-no-hitter-against-reds-2010-nlds",
+        "contentDate": "2026-12-16T20:05:47.482Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            136880
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Onion shares 3 key reasons for decision to join White Sox booth",
+        "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
+        "slug": "connor-onion-on-joining-white-sox-broadcast",
+        "url": "https://www.mlb.com/news/connor-onion-on-joining-white-sox-broadcast",
+        "contentDate": "2026-12-16T19:51:48.126Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Pullovers, polyester and pennants: Boston's bold '70s look",
+        "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
+        "slug": "red-sox-1970s-pullover-uniforms-history",
+        "url": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
+        "contentDate": "2026-12-16T19:30:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Beltrán had uphill climb -- literally -- to make career-defining catch",
+        "summaryJa": "C.ベルトラン（NYM）の最新動向をMLB公式が詳報",
+        "slug": "carlos-beltran-makes-over-the-shoulder-catch-on-tal-s-hill",
+        "url": "https://www.mlb.com/news/carlos-beltran-makes-over-the-shoulder-catch-on-tal-s-hill",
+        "contentDate": "2026-12-16T18:31:55.47Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            136860
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The José Bautista trade: How a minor deal created a major star",
+        "summaryJa": "J.ボティースタ（TOR）の移籍・契約に関する最新情報",
+        "slug": "impact-of-jose-bautista-trade-to-blue-jays",
+        "url": "https://www.mlb.com/news/impact-of-jose-bautista-trade-to-blue-jays",
+        "contentDate": "2026-12-16T17:21:23.913Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [
+            430832
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen",
+            "trades"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Lou Brock's record-breaking '74 season was aided by ... an injury?",
         "summaryJa": "L.ブロック（STL）の負傷状況をMLB公式が詳報",
         "slug": "lou-brock-set-stolen-base-record-1974",
@@ -224,26 +414,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Pullovers, polyester and pennants: Boston's bold '70s look",
-        "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
-        "slug": "red-sox-1970s-pullover-uniforms-history",
-        "url": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
-        "contentDate": "2026-12-15T22:23:49.642Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -747,31 +917,6 @@
         ]
     },
     {
-        "headline": "Top 5 catches in Mets history",
-        "summaryJa": "E.チャベス（NYM）ら注目選手の最新動向",
-        "slug": "top-catches-in-mets-history",
-        "url": "https://www.mlb.com/news/top-catches-in-mets-history",
-        "contentDate": "2026-12-14T16:13:00Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            346795,
-            136860,
-            431151,
-            110084,
-            123062,
-            488689
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Angels' Top 5 first basemen: Bollinger's take",
         "summaryJa": "エンゼルスら注目選手の最新動向",
         "slug": "angels-best-first-basemen-all-time",
@@ -937,22 +1082,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best first baseman in every team's history",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "best-all-time-first-baseman-every-mlb-team",
-        "url": "https://www.mlb.com/news/best-all-time-first-baseman-every-mlb-team",
-        "contentDate": "2026-12-14T15:51:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1435,7 +1564,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1463,27 +1591,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Gooden flourishes in All-Star Game -- at 19 years old",
-        "summaryJa": "D.グッデン（NYM）の最新動向をMLB公式が詳報",
-        "slug": "dwight-gooden-strikes-out-the-side-at-1984-all-star-game",
-        "url": "https://www.mlb.com/news/dwight-gooden-strikes-out-the-side-at-1984-all-star-game",
-        "contentDate": "2026-12-13T22:38:00Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            114947
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1588,24 +1695,6 @@
         ]
     },
     {
-        "headline": "MLB helps make 'Winter Wishes' come true for Boys & Girls Club",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-together-gives-holiday-gifts-at-boys-girls-club-2026",
-        "url": "https://www.mlb.com/news/mlb-together-gives-holiday-gifts-at-boys-girls-club-2026",
-        "contentDate": "2026-12-13T14:38:40.899Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "community",
-            "apple-news",
-            "mlb-community-org"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Hall of Famer Fergie Jenkins' top 10 moments",
         "summaryJa": "Fergie Jenkins（CHC）ら注目選手の最新動向",
         "slug": "fergie-jenkins-best-moments",
@@ -1669,34 +1758,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "A lineup of the most underrated HOFers",
-        "summaryJa": "Gary Carterの最新動向をMLB公式が詳報",
-        "slug": "most-underrated-hall-of-famers",
-        "url": "https://www.mlb.com/news/most-underrated-hall-of-famers",
-        "contentDate": "2026-12-12T21:40:00Z",
-        "teamIds": [],
-        "playerIds": [
-            112061,
-            119207,
-            121314,
-            118416,
-            113411,
-            116822,
-            111126,
-            120891,
-            123671
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-hall-of-fame",
-            "evergreen",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -6002,24 +6063,6 @@
         ]
     },
     {
-        "headline": "Phillies' all-time retired numbers",
-        "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
-        "slug": "philadelphia-phillies-retired-numbers-c300197226",
-        "url": "https://www.mlb.com/news/philadelphia-phillies-retired-numbers-c300197226",
-        "contentDate": "2026-11-09T21:01:00Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Rays' all-time retired numbers",
         "summaryJa": "レイズの最新動向をMLB公式が詳報",
         "slug": "rays-retired-numbers-c300003912",
@@ -7763,24 +7806,6 @@
         ]
     },
     {
-        "headline": "Biggest trades in Mets history",
-        "summaryJa": "メッツの移籍・契約に関する最新情報",
-        "slug": "mets-10-biggest-trades-in-history-c301004314",
-        "url": "https://www.mlb.com/news/mets-10-biggest-trades-in-history-c301004314",
-        "contentDate": "2021-12-01T18:34:00Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Brewers' all-time retired numbers",
         "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
         "slug": "brewers-retired-numbers-c300318334",
@@ -7860,24 +7885,6 @@
         "contentDate": "2021-12-01T17:47:00Z",
         "teamIds": [
             116
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players you forgot were once White Sox",
-        "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-white-sox-c303687274",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-white-sox-c303687274",
-        "contentDate": "2021-12-01T17:19:00Z",
-        "teamIds": [
-            145
         ],
         "playerIds": [],
         "gamePks": [],
