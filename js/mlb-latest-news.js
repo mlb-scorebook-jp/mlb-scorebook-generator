@@ -2,6 +2,67 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Lou Brock's record-breaking '74 season was aided by ... an injury?",
+        "summaryJa": "L.ブロック（STL）の負傷状況をMLB公式が詳報",
+        "slug": "lou-brock-set-stolen-base-record-1974",
+        "url": "https://www.mlb.com/news/lou-brock-set-stolen-base-record-1974",
+        "contentDate": "2026-12-16T16:09:58.649Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            111495
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These five games were Castillo's best with the Marlins",
+        "summaryJa": "L.カスティーヨ（MIA）の最新動向をMLB公式が詳報",
+        "slug": "luis-castillo-best-games-with-marlins",
+        "url": "https://www.mlb.com/news/luis-castillo-best-games-with-marlins",
+        "contentDate": "2026-12-16T15:31:22.22Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [
+            112116
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Reliving the greatest postseason game in Royals history",
+        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
+        "slug": "royals-2014-american-league-wild-card-game-vs-athletics",
+        "url": "https://www.mlb.com/news/royals-2014-american-league-wild-card-game-vs-athletics",
+        "contentDate": "2026-12-16T14:06:55.859Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Hodges, Green boast Dodgers' only 4-HR games",
         "summaryJa": "Gil Hodges（LAD）、本塁打で存在感",
         "slug": "dodgers-players-with-4-homer-games",
@@ -220,6 +281,34 @@
         ],
         "sourceScopes": [
             "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These are the longest hitting streaks in Cleveland history",
+        "summaryJa": "Sandy Alomar Jr.（CLE）の最新動向をMLB公式が詳報",
+        "slug": "longest-hitting-streaks-cleveland-franchise-history",
+        "url": "https://www.mlb.com/news/longest-hitting-streaks-cleveland-franchise-history",
+        "contentDate": "2026-12-15T20:03:07.958Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [
+            110184,
+            117414,
+            123474,
+            116432,
+            122566,
+            232694
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "hitting-streak",
+            "apple-news",
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
             "球団公式"
         ]
     },
@@ -5768,24 +5857,6 @@
         ]
     },
     {
-        "headline": "10 biggest trades in Cardinals history",
-        "summaryJa": "カージナルスの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-cardinals-history-c300863204",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-cardinals-history-c300863204",
-        "contentDate": "2026-11-14T21:30:00Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The best Cards to wear each uniform number",
         "summaryJa": "カージナルスの最新動向をMLB公式が詳報",
         "slug": "best-cardinals-players-by-uniform-number",
@@ -7164,24 +7235,6 @@
         "slug": "10-biggest-trades-in-guardians-history",
         "url": "https://www.mlb.com/news/10-biggest-trades-in-guardians-history",
         "contentDate": "2026-01-14T00:03:00Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Guardians' all-time retired numbers",
-        "summaryJa": "ガーディアンズの最新動向をMLB公式が詳報",
-        "slug": "cleveland-guardians-retired-numbers",
-        "url": "https://www.mlb.com/news/cleveland-guardians-retired-numbers",
-        "contentDate": "2026-01-13T21:30:00Z",
         "teamIds": [
             114
         ],
