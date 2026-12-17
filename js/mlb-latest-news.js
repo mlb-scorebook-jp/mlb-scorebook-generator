@@ -2,6 +2,861 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Astros postpone 2027 FanFest; Astros Caravan still planned",
+        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
+        "slug": "2027-astros-fanfest-postponed",
+        "url": "https://www.mlb.com/news/2027-astros-fanfest-postponed",
+        "contentDate": "2026-12-17T21:25:37.34Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Each franchise's best homegrown Draft pick",
+        "summaryJa": "D.ライトの最新動向をMLB公式が詳報",
+        "slug": "best-draft-pick-for-every-major-league-team-c182546864",
+        "url": "https://www.mlb.com/news/best-draft-pick-for-every-major-league-team-c182546864",
+        "contentDate": "2026-12-17T21:15:00Z",
+        "teamIds": [],
+        "playerIds": [
+            431151,
+            519317,
+            446334,
+            435079,
+            405395,
+            477132
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A perfect fit: History of Blue Jays' spring home in Dunedin",
+        "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
+        "slug": "blue-jays-history-in-dunedin",
+        "url": "https://www.mlb.com/news/blue-jays-history-in-dunedin",
+        "contentDate": "2026-12-17T19:39:44.426Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A's announce 2027 Major League coaching staff",
+        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
+        "slug": "athletics-2027-major-league-coaching-staff",
+        "url": "https://www.mlb.com/news/athletics-2027-major-league-coaching-staff",
+        "contentDate": "2026-12-17T19:37:50.342Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Impact of Pirates Charities’ Fields for Kids program felt throughout region",
+        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
+        "slug": "impact-of-pirates-charities-fields-for-kids-program-felt-throughout-region",
+        "url": "https://www.mlb.com/news/impact-of-pirates-charities-fields-for-kids-program-felt-throughout-region",
+        "contentDate": "2026-12-17T19:06:07.543Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "pit-inside-the-pirates"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "MLB, MLBPA hold second meeting since lockout",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-mlbpa-hold-second-meeting-since-lockout",
+        "url": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout",
+        "contentDate": "2026-12-17T18:39:26.875Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The Twins' 5 best homegrown Draft picks",
+        "summaryJa": "Kirby Puckett（MIN）の最新動向をMLB公式が詳報",
+        "slug": "twins-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/twins-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T17:34:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [
+            120790,
+            111126,
+            408045,
+            120878,
+            116243
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are Tigers' best homegrown Draft picks",
+        "summaryJa": "A.トラメル（DET）の最新動向をMLB公式が詳報",
+        "slug": "tigers-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/tigers-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T17:33:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            123437,
+            124154,
+            114752,
+            119399,
+            120248,
+            434378
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Best 5 Draft picks in Royals history",
+        "summaryJa": "G.ブレット（KC）の最新動向をMLB公式が詳報",
+        "slug": "royals-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/royals-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T17:32:00Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [
+            111437,
+            121604,
+            115217,
+            124435,
+            110293
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Best 5 Draft picks in White Sox history",
+        "summaryJa": "F.トーマス（CWS）の最新動向をMLB公式が詳報",
+        "slug": "white-sox-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/white-sox-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T17:28:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            123245,
+            110456,
+            123697,
+            279824,
+            519242
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Guardians' Top 5 homegrown Draft picks",
+        "summaryJa": "J.トーミ（CLE）ら注目選手の最新動向",
+        "slug": "guardians-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/guardians-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T17:27:00Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [
+            123272,
+            120903,
+            110839,
+            282332,
+            596019
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rockies' 5 best homegrown Draft picks",
+        "summaryJa": "T.ヘルトン（COL）の最新動向をMLB公式が詳報",
+        "slug": "rockies-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/rockies-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T16:47:00Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [
+            115732,
+            453064,
+            596115,
+            407812
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Giants' 5 best homegrown Draft picks",
+        "summaryJa": "Will Clark（SF）の最新動向をMLB公式が詳報",
+        "slug": "giants-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/giants-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T16:40:00Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            112345,
+            124326,
+            518516,
+            123300,
+            457763
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Best homegrown players in D-backs history",
+        "summaryJa": "P.ゴールドシュミット（AZ）の最新動向をMLB公式が詳報",
+        "slug": "d-backs-best-homegrown-players",
+        "url": "https://www.mlb.com/news/d-backs-best-homegrown-players",
+        "contentDate": "2026-12-17T16:36:00Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            502671,
+            425630,
+            572041,
+            457708,
+            471083
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Dodgers' Top 5 homegrown Draft picks",
+        "summaryJa": "C.カーショー（LAD）ら注目選手の最新動向",
+        "slug": "dodgers-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/dodgers-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T16:36:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            477132,
+            120536,
+            115861,
+            114641,
+            121919
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Padres' 5 best homegrown Draft picks",
+        "summaryJa": "T.グウィン（SD）の最新動向をMLB公式が詳報",
+        "slug": "padres-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/padres-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T16:36:00Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [
+            115270,
+            124448,
+            116715,
+            425867,
+            408241
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are Reds' best homegrown Draft picks",
+        "summaryJa": "Johnny Bench（CIN）の最新動向をMLB公式が詳報",
+        "slug": "reds-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/reds-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T16:17:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            110849,
+            117501,
+            458015,
+            113102,
+            119822
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best homegrown Blue Jays in history",
+        "summaryJa": "R.ハラデイ（TOR）の最新動向をMLB公式が詳報",
+        "slug": "blue-jays-best-homegrown-players",
+        "url": "https://www.mlb.com/news/blue-jays-best-homegrown-players",
+        "contentDate": "2026-12-17T16:02:00Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [
+            136880,
+            117032,
+            122791,
+            110559,
+            119976
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These are the Cards' most fruitful Draft picks",
+        "summaryJa": "A.プーホールズ（STL）の最新動向をMLB公式が詳報",
+        "slug": "cardinals-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/cardinals-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T15:50:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            405395,
+            425877,
+            122247,
+            115826,
+            114316
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The Rays' 5 best homegrown Draft picks",
+        "summaryJa": "E.ロンゴリア（TB）の最新動向をMLB公式が詳報",
+        "slug": "rays-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/rays-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T15:49:00Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [
+            446334,
+            456034,
+            408307,
+            448306,
+            595281
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Orioles' 5 best homegrown Draft picks",
+        "summaryJa": "C.リプケン Jr.（BAL）の最新動向をMLB公式が詳報",
+        "slug": "orioles-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/orioles-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T15:44:00Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [
+            121222,
+            119579,
+            119608
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Ranking Bucs' best homegrown Draft talent",
+        "summaryJa": "R.クレメンテ（PIT）ら注目選手の最新動向",
+        "slug": "pirates-best-homegrown-draft-talent",
+        "url": "https://www.mlb.com/news/pirates-best-homegrown-draft-talent",
+        "contentDate": "2026-12-17T15:40:00Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            112391,
+            111188,
+            457705,
+            120225,
+            111952
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The Yankees' best homegrown Draft picks",
+        "summaryJa": "D.ジーター（NYY）の最新動向をMLB公式が詳報",
+        "slug": "yankees-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/yankees-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T15:31:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            116539,
+            120485,
+            115228,
+            119531,
+            120691,
+            118443
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are Cubs' best homegrown Draft picks",
+        "summaryJa": "K.ブライアント（CHC）の最新動向をMLB公式が詳報",
+        "slug": "cubs-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/cubs-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T15:21:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            592178,
+            656941,
+            595879,
+            134268,
+            115007,
+            118120,
+            122426,
+            121089,
+            116115,
+            113645,
+            434567,
+            407578
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Nats' Top 5 homegrown Draft picks",
+        "summaryJa": "S.ストラスバーグ（WSH）ら注目選手の最新動向",
+        "slug": "nationals-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/nationals-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T15:14:00Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [
+            544931,
+            475582
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Phillies' Top 5 homegrown Draft picks",
+        "summaryJa": "Mike Schmidt（PHI）ら注目選手の最新動向",
+        "slug": "best-mlb-draft-picks-in-phillies-history",
+        "url": "https://www.mlb.com/news/best-mlb-draft-picks-in-phillies-history",
+        "contentDate": "2026-12-17T15:08:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            121836,
+            400284,
+            430935,
+            605400,
+            276519
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Homegrown Crew: Best picks in club history",
+        "summaryJa": "R.ヤウント（MIL）の最新動向をMLB公式が詳報",
+        "slug": "best-mlb-draft-picks-in-brewers-history",
+        "url": "https://www.mlb.com/news/best-mlb-draft-picks-in-brewers-history",
+        "contentDate": "2026-12-17T15:05:00Z",
+        "teamIds": [
+            158
+        ],
+        "playerIds": [
+            124721,
+            119236,
+            460075,
+            282656,
+            112297
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mets' Top 5 homegrown Draft picks",
+        "summaryJa": "D.ライト（NYM）ら注目選手の最新動向",
+        "slug": "mets-all-time-best-homegrown-players",
+        "url": "https://www.mlb.com/news/mets-all-time-best-homegrown-players",
+        "contentDate": "2026-12-17T15:02:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            431151,
+            594798,
+            114947,
+            122864,
+            124434
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Marlins' Top 5 homegrown Draft picks",
+        "summaryJa": "J.ジョンソン（MIA）ら注目選手の最新動向",
+        "slug": "marlins-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/marlins-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T14:57:00Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [
+            435178,
+            116569,
+            277417,
+            605228,
+            519317
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Braves' Top 5 homegrown Draft picks",
+        "summaryJa": "C.ジョーンズ（ATL）ら注目選手の最新動向",
+        "slug": "braves-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/braves-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T14:54:00Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [
+            116706,
+            114849,
+            119545,
+            518692,
+            116798
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rangers' 5 best homegrown Draft picks",
+        "summaryJa": "R.グリアー（TEX）の最新動向をMLB公式が詳報",
+        "slug": "rangers-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/rangers-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T14:50:00Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            115114,
+            122983,
+            435079,
+            407893,
+            121386
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mariners' 5 best homegrown Draft picks",
+        "summaryJa": "A.ロドリゲス（SEA）の最新動向をMLB公式が詳報",
+        "slug": "mariners-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/mariners-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T14:47:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            121347,
+            115135,
+            117480,
+            113096,
+            572122
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are Angels' top homegrown Draft picks",
+        "summaryJa": "M.トラウト（LAA）の最新動向をMLB公式が詳報",
+        "slug": "angels-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/angels-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T14:45:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [
+            545361,
+            114133,
+            121640,
+            113889,
+            450308
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 5 Draft picks in Astros history",
+        "summaryJa": "G.スプリンガ―（HOU）ら注目選手の最新動向",
+        "slug": "best-mlb-draft-picks-in-astros-history",
+        "url": "https://www.mlb.com/news/best-mlb-draft-picks-in-astros-history",
+        "contentDate": "2026-12-17T14:44:00Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [
+            543807,
+            621043,
+            400061,
+            204020,
+            110987
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news",
+            "mlb-draft"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The A's five best homegrown Draft picks",
+        "summaryJa": "R.ヘンダーソン（ATH）の最新動向をMLB公式が詳報",
+        "slug": "athletics-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/athletics-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T14:42:00Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [
+            115749,
+            116439,
+            111119,
+            110526,
+            118743
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Top 10 homegrown Red Sox Draft picks",
+        "summaryJa": "R.クレメンス（BOS）ら注目選手の最新動向",
+        "slug": "red-sox-best-homegrown-draft-picks",
+        "url": "https://www.mlb.com/news/red-sox-best-homegrown-draft-picks",
+        "contentDate": "2026-12-17T14:00:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            112388,
+            111153,
+            121140,
+            113936,
+            456030,
+            605141,
+            114182,
+            114596,
+            452657,
+            118040
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Dodger Stadium transforms into winter wonderland for morning of fun, giving",
         "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
         "slug": "dodgers-host-holiday-party-for-los-angeles-students",
@@ -786,23 +1641,6 @@
             "hall-of-fame-related",
             "apple-news",
             "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "women-s-pro-baseball-league-trophy-in-hall-of-fame",
-        "url": "https://www.mlb.com/news/women-s-pro-baseball-league-trophy-in-hall-of-fame",
-        "contentDate": "2026-12-14T23:27:43.934Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "women-in-baseball"
         ],
         "sourceScopes": [
             "MLB"
@@ -1815,7 +2653,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -5159,24 +5996,6 @@
         ]
     },
     {
-        "headline": "Pirates Insider: Age is just a number for this fantasy camper",
-        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
-        "slug": "pirates-insider-age-is-just-a-number-for-this-fantasy-camper",
-        "url": "https://www.mlb.com/news/pirates-insider-age-is-just-a-number-for-this-fantasy-camper",
-        "contentDate": "2026-12-07T01:55:53.696Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "pit-inside-the-pirates"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Hall of Fame welcomes world-class skippers Bochy, Baker on Contemporary Era ballot",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
@@ -5295,26 +6114,6 @@
         "taxonomy": [
             "apple-news",
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "These are all the cycles in Dodgers history",
-        "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
-        "slug": "cycles-in-dodgers-history",
-        "url": "https://www.mlb.com/news/cycles-in-dodgers-history",
-        "contentDate": "2026-12-05T17:37:47.997Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen",
-            "cycle"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5600,26 +6399,6 @@
         ]
     },
     {
-        "headline": "All 11 cycles in Mets history",
-        "summaryJa": "メッツの最新動向をMLB公式が詳報",
-        "slug": "every-mets-cycle-in-team-history",
-        "url": "https://www.mlb.com/news/every-mets-cycle-in-team-history",
-        "contentDate": "2026-12-04T19:09:52.859Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "cycle",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The Padres-Phillies game that ended at 4:40 a.m.",
         "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
         "slug": "remembering-padres-phillies-marathon-game-in-1993",
@@ -5722,27 +6501,6 @@
         ]
     },
     {
-        "headline": "Hatcher's 1986 NLCS homer a legendary part of Astros lore",
-        "summaryJa": "Billy Hatcher（HOU）、本塁打で存在感",
-        "slug": "billy-hatcher-remembers-huge-homer-in-1986-nlcs-game-6",
-        "url": "https://www.mlb.com/news/billy-hatcher-remembers-huge-homer-in-1986-nlcs-game-6",
-        "contentDate": "2026-12-04T01:39:29.544Z",
-        "teamIds": [
-            117
-        ],
-        "playerIds": [
-            115602
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Here is every cycle in Orioles history",
         "summaryJa": "C.マリンズ（BAL）の最新動向をMLB公式が詳報",
         "slug": "every-cycle-in-baltimore-orioles-history",
@@ -5770,46 +6528,6 @@
         ]
     },
     {
-        "headline": "Looking back on the 'Eighth Wonder of the World': The Astrodome",
-        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
-        "slug": "remembering-the-astrodome-houston-astros",
-        "url": "https://www.mlb.com/news/remembering-the-astrodome-houston-astros",
-        "contentDate": "2026-12-03T21:32:59.624Z",
-        "teamIds": [
-            117
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The deafening silence of Pujols' monster HR off Lidge in 2005",
-        "summaryJa": "A.プーホールズ（STL）、本塁打で存在感",
-        "slug": "albert-pujols-homer-brad-lidge-2005-nlcs",
-        "url": "https://www.mlb.com/news/albert-pujols-homer-brad-lidge-2005-nlcs",
-        "contentDate": "2026-12-03T19:02:00Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [
-            405395
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Cardinals Help Ensure Local Children Get Christmas Toys",
         "summaryJa": "カージナルスの最新動向をMLB公式が詳報",
         "slug": "cardinals-help-ensure-local-children-get-christmas-toys",
@@ -5822,34 +6540,6 @@
         "gamePks": [],
         "taxonomy": [
             "stl-magazine"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Here are top 10 moments in GABP history",
-        "summaryJa": "J.ブルース（CIN）ら注目選手の最新動向",
-        "slug": "great-american-ball-park-best-moments",
-        "url": "https://www.mlb.com/news/great-american-ball-park-best-moments",
-        "contentDate": "2026-12-02T20:22:00Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [
-            457803,
-            453943,
-            571697,
-            458015,
-            456701,
-            150472,
-            276055,
-            547179,
-            545333
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6065,24 +6755,6 @@
         ]
     },
     {
-        "headline": "Rays' all-time retired numbers",
-        "summaryJa": "レイズの最新動向をMLB公式が詳報",
-        "slug": "rays-retired-numbers-c300003912",
-        "url": "https://www.mlb.com/news/rays-retired-numbers-c300003912",
-        "contentDate": "2026-11-09T19:43:00Z",
-        "teamIds": [
-            139
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The best A's player to wear each number",
         "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
         "slug": "best-a-s-players-by-uniform-number",
@@ -6126,24 +6798,6 @@
         "contentDate": "2026-11-07T03:18:00Z",
         "teamIds": [
             137
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 biggest trades in White Sox history",
-        "summaryJa": "ホワイトソックスの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-white-sox-history-c301098140",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-white-sox-history-c301098140",
-        "contentDate": "2026-11-06T22:38:00Z",
-        "teamIds": [
-            145
         ],
         "playerIds": [],
         "gamePks": [],
@@ -6376,24 +7030,6 @@
         ]
     },
     {
-        "headline": "10 biggest trades in Rangers history",
-        "summaryJa": "レンジャーズの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-rangers-history-c300874418",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-rangers-history-c300874418",
-        "contentDate": "2026-11-06T06:15:00Z",
-        "teamIds": [
-            140
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best Rangers of all time, by jersey number",
         "summaryJa": "レンジャーズの最新動向をMLB公式が詳報",
         "slug": "best-rangers-players-by-uniform-number",
@@ -6448,25 +7084,6 @@
         ]
     },
     {
-        "headline": "The best Cubs to wear each uniform number",
-        "summaryJa": "カブスの最新動向をMLB公式が詳報",
-        "slug": "best-cubs-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-cubs-players-by-uniform-number",
-        "contentDate": "2026-11-05T18:33:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 10 moments in Progressive Field history",
         "summaryJa": "R.デービス（CLE）ら注目選手の最新動向",
         "slug": "progressive-field-best-moments",
@@ -6490,43 +7107,6 @@
         ],
         "gamePks": [],
         "taxonomy": [],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Best Guardians of all time, by uniform number",
-        "summaryJa": "ガーディアンズの最新動向をMLB公式が詳報",
-        "slug": "best-guardians-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-guardians-players-by-uniform-number",
-        "contentDate": "2026-11-05T17:52:00Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 10 moments in Citizens Bank Park history",
-        "summaryJa": "フィリーズら注目選手の最新動向",
-        "slug": "citizens-bank-park-best-moments",
-        "url": "https://www.mlb.com/news/citizens-bank-park-best-moments",
-        "contentDate": "2026-11-05T15:57:00Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
         "sourceScopes": [
             "球団公式"
         ]
@@ -6826,24 +7406,6 @@
         ]
     },
     {
-        "headline": "Best Pirates of all time, by uniform number",
-        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
-        "slug": "best-pirates-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-pirates-players-by-uniform-number",
-        "contentDate": "2026-11-02T19:12:00Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best Rays of all time, by jersey number",
         "summaryJa": "レイズの最新動向をMLB公式が詳報",
         "slug": "best-rays-players-by-uniform-number",
@@ -6970,26 +7532,6 @@
         ]
     },
     {
-        "headline": "Blue Jays' all-time retired numbers",
-        "summaryJa": "R.ハラデイ（TOR）の最新動向をMLB公式が詳報",
-        "slug": "blue-jays-retired-numbers-c300064072",
-        "url": "https://www.mlb.com/news/blue-jays-retired-numbers-c300064072",
-        "contentDate": "2026-02-16T17:46:00Z",
-        "teamIds": [
-            141
-        ],
-        "playerIds": [
-            136880
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "5 all-time best moments at Rogers Centre",
         "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
         "slug": "rogers-centre-best-moments",
@@ -7034,24 +7576,6 @@
         "contentDate": "2026-01-18T03:08:00Z",
         "teamIds": [
             109
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 biggest trades in Giants history",
-        "summaryJa": "ジャイアンツの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-giants-history-c301068502",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-giants-history-c301068502",
-        "contentDate": "2026-01-18T00:47:00Z",
-        "teamIds": [
-            137
         ],
         "playerIds": [],
         "gamePks": [],
@@ -7216,42 +7740,6 @@
         ]
     },
     {
-        "headline": "Twins' all-time retired numbers",
-        "summaryJa": "ツインズの最新動向をMLB公式が詳報",
-        "slug": "twins-all-time-retired-numbers-c300073066",
-        "url": "https://www.mlb.com/news/twins-all-time-retired-numbers-c300073066",
-        "contentDate": "2025-02-04T23:35:00Z",
-        "teamIds": [
-            142
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Fenway Park's biggest moments to date",
-        "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
-        "slug": "fenway-park-best-moments",
-        "url": "https://www.mlb.com/news/fenway-park-best-moments",
-        "contentDate": "2023-10-13T19:35:00Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Athletics' all-time retired numbers",
         "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
         "slug": "athletics-retired-numbers-c300537548",
@@ -7299,24 +7787,6 @@
         "playerIds": [
             110849
         ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players you forgot were Rockies",
-        "summaryJa": "ロッキーズの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-rockies-c303625728",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-rockies-c303625728",
-        "contentDate": "2021-12-02T01:20:00Z",
-        "teamIds": [
-            115
-        ],
-        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
@@ -7434,24 +7904,6 @@
         ]
     },
     {
-        "headline": "10 players who you forgot were Blue Jays",
-        "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-blue-jays-c303528662",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-blue-jays-c303528662",
-        "contentDate": "2021-12-01T22:07:00Z",
-        "teamIds": [
-            141
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "10 biggest trades in D-backs history",
         "summaryJa": "ダイヤモンドバックスの移籍・契約に関する最新情報",
         "slug": "10-biggest-trades-in-d-backs-history-c301410116",
@@ -7495,42 +7947,6 @@
         "contentDate": "2021-12-01T20:53:00Z",
         "teamIds": [
             140
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Rangers' all-time retired numbers",
-        "summaryJa": "レンジャーズの最新動向をMLB公式が詳報",
-        "slug": "texas-rangers-retired-numbers-c298147180",
-        "url": "https://www.mlb.com/news/texas-rangers-retired-numbers-c298147180",
-        "contentDate": "2021-12-01T20:52:00Z",
-        "teamIds": [
-            140
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players you forgot were A's",
-        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-athletics-c303623666",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-athletics-c303623666",
-        "contentDate": "2021-12-01T20:37:00Z",
-        "teamIds": [
-            133
         ],
         "playerIds": [],
         "gamePks": [],
@@ -7690,24 +8106,6 @@
         "summaryJa": "オリオールズの最新動向をMLB公式が詳報",
         "slug": "camden-yards-best-moments",
         "url": "https://www.mlb.com/news/camden-yards-best-moments",
-        "contentDate": "2021-12-01T16:36:00Z",
-        "teamIds": [
-            110
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players you forgot were Orioles",
-        "summaryJa": "オリオールズの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-orioles-c303629516",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-orioles-c303629516",
         "contentDate": "2021-12-01T16:36:00Z",
         "teamIds": [
             110
