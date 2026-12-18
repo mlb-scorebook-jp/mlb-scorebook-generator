@@ -2,6 +2,52 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Babe Ruth's 'Called Shot' is still debated today",
+        "summaryJa": "Babe Ruth（NYY）の最新動向をMLB公式が詳報",
+        "slug": "john-thorn-on-babe-ruth-called-shot",
+        "url": "https://www.mlb.com/news/john-thorn-on-babe-ruth-called-shot",
+        "contentDate": "2026-12-18T01:31:34.575Z",
+        "teamIds": [
+            147,
+            112
+        ],
+        "playerIds": [
+            121578
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "offbeat",
+            "history-related",
+            "history",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Mets' Kids Holiday Party features gifts, cheer and some familiar faces",
+        "summaryJa": "メッツの最新動向をMLB公式が詳報",
+        "slug": "mets-host-2026-kids-holiday-party",
+        "url": "https://www.mlb.com/news/mets-host-2026-kids-holiday-party",
+        "contentDate": "2026-12-18T00:26:14.202Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "community",
+            "holidays",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Astros postpone 2027 FanFest; Astros Caravan still planned",
         "summaryJa": "アストロズの最新動向をMLB公式が詳報",
         "slug": "2027-astros-fanfest-postponed",
@@ -1629,24 +1675,6 @@
         ]
     },
     {
-        "headline": "The 2027 HOF candidates were involved in HOW many no-hitters?!",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "2027-hall-of-fame-ballot-no-hitters",
-        "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-no-hitters",
-        "contentDate": "2026-12-15T03:00:09.199Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "hall-of-fame-related",
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Blyleven on hand for annual salute to veterans at Target Field",
         "summaryJa": "ツインズの最新動向をMLB公式が詳報",
         "slug": "bert-blyleven-twins-mac-v-salute-to-veterans",
@@ -1850,7 +1878,6 @@
             "offbeat"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -5501,26 +5528,6 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Groundbreaking exec Alderson a worthy Hall of Fame candidate",
-        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
-        "slug": "sandy-alderson-baseball-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case",
-        "contentDate": "2026-12-07T17:30:00Z",
-        "teamIds": [
-            133,
-            121,
-            135
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
