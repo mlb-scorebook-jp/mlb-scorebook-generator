@@ -2,6 +2,78 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "NFL legend Marv Levy has unique place in Cubs history with WS attendance feat",
+        "summaryJa": "カブスの最新動向をMLB公式が詳報",
+        "slug": "marv-levy-cubs-fandom-world-series-attendance",
+        "url": "https://www.mlb.com/news/marv-levy-cubs-fandom-world-series-attendance",
+        "contentDate": "2026-12-18T05:25:24.118Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Jocko Maxwell, the forgotten sports broadcasting great",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "jocko-maxwell-first-black-radio-sports-broadcaster",
+        "url": "https://www.mlb.com/news/jocko-maxwell-first-black-radio-sports-broadcaster",
+        "contentDate": "2026-12-18T05:03:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "negro-leagues",
+            "apple-news",
+            "black-history-month"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "15 Ty Cobb facts baseball fans should know",
+        "summaryJa": "T.カッブ（DET）の最新動向をMLB公式が詳報",
+        "slug": "ty-cobb-amazing-facts-and-stats",
+        "url": "https://www.mlb.com/news/ty-cobb-amazing-facts-and-stats",
+        "contentDate": "2026-12-18T05:01:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            112431
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Each team's rep(s) on the 2027 Hall of Fame ballot",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "2027-hall-of-fame-candidates-for-each-team",
+        "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-for-each-team",
+        "contentDate": "2026-12-18T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Babe Ruth's 'Called Shot' is still debated today",
         "summaryJa": "Babe Ruth（NYY）の最新動向をMLB公式が詳報",
         "slug": "john-thorn-on-babe-ruth-called-shot",
@@ -903,6 +975,22 @@
         ]
     },
     {
+        "headline": "The best baseball players born on Dec. 18",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-18",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-18",
+        "contentDate": "2026-12-17T13:08:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Dodger Stadium transforms into winter wonderland for morning of fun, giving",
         "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
         "slug": "dodgers-host-holiday-party-for-los-angeles-students",
@@ -1263,22 +1351,6 @@
         ]
     },
     {
-        "headline": "The best baseball players born on Dec. 17",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-17",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-17",
-        "contentDate": "2026-12-16T09:20:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Hodges, Green boast Dodgers' only 4-HR games",
         "summaryJa": "Gil Hodges（LAD）、本塁打で存在感",
         "slug": "dodgers-players-with-4-homer-games",
@@ -1335,7 +1407,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1476,7 +1547,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -2147,26 +2217,6 @@
         ]
     },
     {
-        "headline": "Mariano Rivera and Barry Bonds faced off one time. Here's what happened",
-        "summaryJa": "M.リベラの最新動向をMLB公式が詳報",
-        "slug": "mariano-rivera-vs-barry-bonds-one-career-matchup-june-8-2002",
-        "url": "https://www.mlb.com/news/mariano-rivera-vs-barry-bonds-one-career-matchup-june-8-2002",
-        "contentDate": "2026-12-14T15:23:32.808Z",
-        "teamIds": [],
-        "playerIds": [
-            121250,
-            111188
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Best first basemen in Astros history: McTaggart's take",
         "summaryJa": "J.バグウェル（HOU）の最新動向をMLB公式が詳報",
         "slug": "astros-all-time-first-basemen",
@@ -2656,7 +2706,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -6245,31 +6294,6 @@
         "playerIds": [
             425630,
             116615
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "From Fergie to Jake: Taking a look at the Cubs' 5 Cys",
-        "summaryJa": "J.アリエタ（CHC）を巡る注目点をMLB公式が分析",
-        "slug": "cubs-cy-young-award-winners",
-        "url": "https://www.mlb.com/news/cubs-cy-young-award-winners",
-        "contentDate": "2026-12-04T23:53:38.803Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [
-            453562,
-            118120,
-            122996,
-            123004,
-            116522
         ],
         "gamePks": [],
         "taxonomy": [
