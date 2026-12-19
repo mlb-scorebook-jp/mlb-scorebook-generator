@@ -2,7 +2,28 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
-        "headline": "10 top moments from Al Kaline's career",
+        "headline": "When Griffey hit the warehouse and stole the Derby show",
+        "summaryJa": "K.グリフィー Jr.（SEA）を巡る注目点をMLB公式が分析",
+        "slug": "ken-griffey-jr-1993-home-run-derby-warehouse",
+        "url": "https://www.mlb.com/news/ken-griffey-jr-1993-home-run-derby-warehouse",
+        "contentDate": "2026-12-19T16:44:01.964Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            115135
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The moments that helped carry Kaline to the Hall of Fame",
         "summaryJa": "A.ケイライン（DET）の最新動向をMLB公式が詳報",
         "slug": "al-kaline-top-moments",
         "url": "https://www.mlb.com/news/al-kaline-top-moments",
@@ -18,7 +39,8 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB"
+            "MLB",
+            "球団公式"
         ]
     },
     {
@@ -5653,26 +5675,6 @@
         ]
     },
     {
-        "headline": "The night that 'Harvey's better' chants rained down at Citi Field",
-        "summaryJa": "M.ハービー（NYM）、勝利を呼び込む活躍",
-        "slug": "matt-harvey-beats-stephen-strasburg-in-april-2013",
-        "url": "https://www.mlb.com/news/matt-harvey-beats-stephen-strasburg-in-april-2013",
-        "contentDate": "2026-12-07T21:32:56.558Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            518774
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Every Marlin to win Rookie of the Year honors",
         "summaryJa": "D.ウィリス（MIA）、勝利を呼び込む活躍",
         "slug": "marlins-rookie-of-the-year-award-winners",
@@ -6950,24 +6952,6 @@
         ]
     },
     {
-        "headline": "Tigers' all-time retired numbers",
-        "summaryJa": "タイガースの最新動向をMLB公式が詳報",
-        "slug": "tigers-retired-numbers-c299380966",
-        "url": "https://www.mlb.com/news/tigers-retired-numbers-c299380966",
-        "contentDate": "2026-11-20T21:21:00Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Braves' all-time retired numbers",
         "summaryJa": "ブレーブスの最新動向をMLB公式が詳報",
         "slug": "braves-retired-numbers-c300106638",
@@ -7938,6 +7922,26 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top moments of David Wright's stellar Mets career",
+        "summaryJa": "D.ライト（NYM）の最新動向をMLB公式が詳報",
+        "slug": "david-wright-top-moments",
+        "url": "https://www.mlb.com/news/david-wright-top-moments",
+        "contentDate": "2023-12-20T05:00:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            431151
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
