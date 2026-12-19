@@ -2,6 +2,58 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "10 top moments from Al Kaline's career",
+        "summaryJa": "A.ケイライン（DET）の最新動向をMLB公式が詳報",
+        "slug": "al-kaline-top-moments",
+        "url": "https://www.mlb.com/news/al-kaline-top-moments",
+        "contentDate": "2026-12-19T05:05:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            116822
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 19",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-19",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-19",
+        "contentDate": "2026-12-19T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "latin-baseball-hall-of-fame-inducts-five-new-members",
+        "url": "https://www.mlb.com/news/latin-baseball-hall-of-fame-inducts-five-new-members",
+        "contentDate": "2026-12-19T04:34:29.444Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Two Hall of Famers, two epic feats, one unforgettable day for Twins in '86",
         "summaryJa": "Bert Blyleven（MIN）、マウンドで好投",
         "slug": "bert-blyleven-3000-strikeouts-kirby-puckett-cycle-same-game",
@@ -1337,22 +1389,6 @@
         ]
     },
     {
-        "headline": "The best baseball players born on Dec. 18",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-18",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-18",
-        "contentDate": "2026-12-17T13:08:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Dodger Stadium transforms into winter wonderland for morning of fun, giving",
         "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
         "slug": "dodgers-host-holiday-party-for-los-angeles-students",
@@ -1600,7 +1636,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -3141,7 +3176,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
