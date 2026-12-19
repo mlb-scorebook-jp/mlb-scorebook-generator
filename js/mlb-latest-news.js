@@ -2,6 +2,47 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Every holiday season, the Racing Presidents don their ballet shoes",
+        "summaryJa": "ナショナルズの最新動向をMLB公式が詳報",
+        "slug": "nationals-racing-presidents-dance-in-the-nutcracker",
+        "url": "https://www.mlb.com/news/nationals-racing-presidents-dance-in-the-nutcracker",
+        "contentDate": "2026-12-19T20:31:05.332Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back at Webb's 'Maddux' from Cy-winning '06 season",
+        "summaryJa": "B.ウェブ（AZ）、マウンドで好投",
+        "slug": "brandon-webb-maddux-shutout-vs-cardinals",
+        "url": "https://www.mlb.com/news/brandon-webb-maddux-shutout-vs-cardinals",
+        "contentDate": "2026-12-19T17:20:47.999Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            425630
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "When Griffey hit the warehouse and stole the Derby show",
         "summaryJa": "K.グリフィー Jr.（SEA）を巡る注目点をMLB公式が分析",
         "slug": "ken-griffey-jr-1993-home-run-derby-warehouse",
@@ -19,6 +60,7 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -1427,7 +1469,6 @@
             "community"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1573,7 +1614,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1988,27 +2028,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Italy's Classic run is inspiring country's baseball future",
-        "summaryJa": "Alessandro Maestriの最新動向をMLB公式が詳報",
-        "slug": "team-italy-s-classic-run-makes-big-impact-back-home",
-        "url": "https://www.mlb.com/news/team-italy-s-classic-run-makes-big-impact-back-home",
-        "contentDate": "2026-12-15T17:40:45.866Z",
-        "teamIds": [
-            841
-        ],
-        "playerIds": [
-            493256
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "world-baseball-classic",
-            "mlb-international"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -6995,24 +7014,6 @@
         "contentDate": "2026-11-14T18:22:00Z",
         "teamIds": [
             137
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Nats' and Expos' all-time retired numbers",
-        "summaryJa": "ナショナルズの最新動向をMLB公式が詳報",
-        "slug": "nationals-and-expos-retired-numbers-c300042640",
-        "url": "https://www.mlb.com/news/nationals-and-expos-retired-numbers-c300042640",
-        "contentDate": "2026-11-12T19:48:00Z",
-        "teamIds": [
-            120
         ],
         "playerIds": [],
         "gamePks": [],
