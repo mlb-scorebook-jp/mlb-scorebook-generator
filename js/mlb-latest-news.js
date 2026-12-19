@@ -2,6 +2,105 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Two Hall of Famers, two epic feats, one unforgettable day for Twins in '86",
+        "summaryJa": "Bert Blyleven（MIN）、マウンドで好投",
+        "slug": "bert-blyleven-3000-strikeouts-kirby-puckett-cycle-same-game",
+        "url": "https://www.mlb.com/news/bert-blyleven-3000-strikeouts-kirby-puckett-cycle-same-game",
+        "contentDate": "2026-12-19T02:03:56.324Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [
+            111126,
+            120790
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "milestone",
+            "cycle",
+            "apple-news",
+            "history",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "MLB changing uniform policy for teams' local promotions",
+        "summaryJa": "MLBの最新情報、メジャー昇格・初出場に関する最新情報",
+        "slug": "mlb-uniforms-promotions",
+        "url": "https://www.mlb.com/news/mlb-uniforms-promotions",
+        "contentDate": "2026-12-18T23:56:43.741Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The Phillies wanted inside-the-park HRs ... and Monty's Angle delivered",
+        "summaryJa": "フィリーズ、本塁打で存在感",
+        "slug": "monty-s-angle-citizens-bank-park",
+        "url": "https://www.mlb.com/news/monty-s-angle-citizens-bank-park",
+        "contentDate": "2026-12-18T23:18:46.452Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Building the Marlins' all-time Venezuelan-born lineup",
+        "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
+        "slug": "marlins-all-time-venezuelan-born-lineup",
+        "url": "https://www.mlb.com/news/marlins-all-time-venezuelan-born-lineup",
+        "contentDate": "2026-12-18T22:42:05.622Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Inbox: How valuable is Bucs top prospect Hernandez?",
+        "summaryJa": "Seth Hernandezら注目選手の最新動向",
+        "slug": "pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more",
+        "url": "https://www.mlb.com/news/pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more",
+        "contentDate": "2026-12-18T19:19:00Z",
+        "teamIds": [],
+        "playerIds": [
+            815825
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "From Ruth to Cruz: 10 hitters who made life miserable for the Tigers",
         "summaryJa": "タイガースの最新動向をMLB公式が詳報",
         "slug": "greatest-hitters-against-tigers-in-history",
@@ -37,6 +136,7 @@
             "evergreen"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -98,6 +198,7 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -1374,7 +1475,6 @@
             "transactions"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1689,7 +1789,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1893,7 +1992,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1957,7 +2055,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -6665,26 +6762,6 @@
         ]
     },
     {
-        "headline": "Phils' best free-agent deal of all time? Pete Rose",
-        "summaryJa": "P.ローズ（PHI）の移籍・契約に関する最新情報",
-        "slug": "pete-rose-is-phillies-best-free-agent-signing-c214171022",
-        "url": "https://www.mlb.com/news/pete-rose-is-phillies-best-free-agent-signing-c214171022",
-        "contentDate": "2026-12-04T17:01:00Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            121454
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The 18th-inning swing that still holds special place in Astros history",
         "summaryJa": "C.バーク（HOU）、記録達成の最新情報",
         "slug": "remembering-chris-burke-homer-in-game-4-of-2005-nlds",
@@ -7277,24 +7354,6 @@
         ]
     },
     {
-        "headline": "These are the top moments in Target Field history",
-        "summaryJa": "ツインズの最新動向をMLB公式が詳報",
-        "slug": "target-field-best-moments",
-        "url": "https://www.mlb.com/news/target-field-best-moments",
-        "contentDate": "2026-11-05T19:40:00Z",
-        "teamIds": [
-            142
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best Twins players, by uniform number",
         "summaryJa": "ツインズの最新動向をMLB公式が詳報",
         "slug": "best-twins-players-by-uniform-number",
@@ -7338,24 +7397,6 @@
         "contentDate": "2026-11-05T02:58:00Z",
         "teamIds": [
             115
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players you forgot played for the Marlins",
-        "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-marlins-c303542720",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-marlins-c303542720",
-        "contentDate": "2026-11-04T21:32:00Z",
-        "teamIds": [
-            146
         ],
         "playerIds": [],
         "gamePks": [],
@@ -8184,24 +8225,6 @@
         "contentDate": "2021-12-01T18:30:00Z",
         "teamIds": [
             158
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 biggest trades in Twins history",
-        "summaryJa": "ツインズの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-twins-history-c301258968",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-twins-history-c301258968",
-        "contentDate": "2021-12-01T18:07:00Z",
-        "teamIds": [
-            142
         ],
         "playerIds": [],
         "gamePks": [],
