@@ -2,6 +2,30 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The best baseball players born on Dec. 20",
+        "summaryJa": "Branch Rickeyの最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-20",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-20",
+        "contentDate": "2026-12-20T05:05:00Z",
+        "teamIds": [],
+        "playerIds": [
+            121181,
+            115572,
+            431151,
+            112651,
+            448306,
+            114558,
+            118971
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "The best moments of Hall candidate Wright's career",
         "summaryJa": "D.ライト（NYM）の最新動向をMLB公式が詳報",
         "slug": "david-wright-top-moments",
@@ -16,6 +40,65 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "This is the story of Wrigley Field ... in California?",
+        "summaryJa": "カブスの最新動向をMLB公式が詳報",
+        "slug": "history-of-wrigley-field-in-los-angeles",
+        "url": "https://www.mlb.com/news/history-of-wrigley-field-in-los-angeles",
+        "contentDate": "2026-12-20T04:16:00Z",
+        "teamIds": [
+            112,
+            108
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The Top 10 records that define baseball",
+        "summaryJa": "MLBの最新情報、記録達成の最新情報",
+        "slug": "top-records-that-define-baseball",
+        "url": "https://www.mlb.com/news/top-records-that-define-baseball",
+        "contentDate": "2026-12-20T04:15:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Why Bobby Abreu has Hall of Fame credentials",
+        "summaryJa": "B.アブレイユ（PHI）を巡る注目点をMLB公式が分析",
+        "slug": "bobby-abreu-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/bobby-abreu-hall-of-fame-case",
+        "contentDate": "2026-12-20T04:12:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            110029
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
         ],
         "sourceScopes": [
             "MLB",
@@ -41,23 +124,8 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Australian Baseball League now available on MLB.TV",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
-        "contentDate": "2026-12-20T01:53:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -166,7 +234,7 @@
         ]
     },
     {
-        "headline": "The moments that helped carry Kaline to the Hall of Fame",
+        "headline": "10 top moments from Al Kaline's career",
         "summaryJa": "A.ケイライン（DET）の最新動向をMLB公式が詳報",
         "slug": "al-kaline-top-moments",
         "url": "https://www.mlb.com/news/al-kaline-top-moments",
@@ -182,24 +250,7 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 19",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-19",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-19",
-        "contentDate": "2026-12-19T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -613,24 +664,6 @@
             "apple-news",
             "black-history-month"
         ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "15 Ty Cobb facts baseball fans should know",
-        "summaryJa": "T.カッブ（DET）の最新動向をMLB公式が詳報",
-        "slug": "ty-cobb-amazing-facts-and-stats",
-        "url": "https://www.mlb.com/news/ty-cobb-amazing-facts-and-stats",
-        "contentDate": "2026-12-18T05:01:00Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [
-            112431
-        ],
-        "gamePks": [],
-        "taxonomy": [],
         "sourceScopes": [
             "MLB"
         ]
@@ -1800,7 +1833,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -7416,25 +7448,6 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Best Phillies player to wear each uni number",
-        "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
-        "slug": "best-phillies-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-phillies-players-by-uniform-number",
-        "contentDate": "2026-02-10T01:11:00Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
