@@ -4662,7 +4662,7 @@
                         "a",
                         "pregame-free-agent-signing",
                         signingText +
-                            ` ${formatJapaneseMlbTransferDate(signing.agreedDate)}合意`
+                            ` ${formatJapaneseMlbTransferDate(signing.agreedDate)}${signing.reported ? "合意報道" : "合意"}`
                     );
                     status.prepend(createFreeAgentTeamLogo(
                         { id: signing.teamId },

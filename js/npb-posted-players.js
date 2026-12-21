@@ -132,28 +132,6 @@
         ]),
         2026: Object.freeze([
             {
-                name: "織田 翔希",
-                formerTeam: "横浜高等学校",
-                formerTeamLogoUrl: "assets/npb-team-logos/yokohama-high-school.svg",
-                position: "RHP",
-                pitcherRole: "SP",
-                transferType: "prospect",
-                declaredDate: "2026-11-02",
-                meetings: [
-                    { date: "11/4", teamId: 140 },
-                    { date: "11/5", teamId: 143 },
-                    { date: "11/5", teamId: 121 },
-                    { date: "11/6", teamId: 141 },
-                    { date: "11/6", teamId: 138 },
-                    { date: "11/6", teamId: 147 },
-                    { date: "11/14", teamId: 119 },
-                    { date: "11/17", teamId: 133 },
-                    { date: "11/17", teamId: 117 }
-                ],
-                meetingStatusText: "と面談済み",
-                sourceUrl: "https://www.draft-kaigi.jp/highschool/high-draftnews/90525/"
-            },
-            {
                 name: "野上 龍哉",
                 formerTeam: "大阪産業大学準硬式野球部",
                 formerTeamLogoUrl: "assets/npb-team-logos/osaka-sangyo-university.svg",
@@ -221,6 +199,23 @@
                     years: 1,
                     tenThousands: 800,
                     url: "https://www.mlb.com/cubs/news/hiromi-itoh-deal-cubs"
+                }
+            },
+            {
+                name: "田口 麗斗",
+                playerId: 683803,
+                formerTeam: "東京ヤクルトスワローズ",
+                formerTeamLogoUrl: "assets/npb-team-logos/s.png",
+                position: "LHP",
+                transferType: "overseas-fa",
+                declaredDate: "2026-12-19",
+                sourceUrl: "https://news.livedoor.com/article/detail/33101434/",
+                signing: {
+                    teamId: 140,
+                    agreedDate: "2026-12-19",
+                    statusText: "とマイナー契約",
+                    reported: true,
+                    url: "https://news.livedoor.com/article/detail/33101434/"
                 }
             },
             {
