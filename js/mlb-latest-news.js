@@ -2,6 +2,22 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The best baseball players born on Dec. 21",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-21",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-21",
+        "contentDate": "2026-12-21T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Former players open up about mental health in MLB Network special",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "mlb-network-in-the-open-mental-health-special",
@@ -163,7 +179,7 @@
         ]
     },
     {
-        "headline": "The Top 10 records that define baseball",
+        "headline": "250 for 250: Top 10 records that define baseball",
         "summaryJa": "MLBの最新情報、記録達成の最新情報",
         "slug": "top-records-that-define-baseball",
         "url": "https://www.mlb.com/news/top-records-that-define-baseball",
@@ -823,7 +839,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
