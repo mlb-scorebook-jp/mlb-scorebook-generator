@@ -2,27 +2,124 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
-        "headline": "The best baseball players born on Dec. 20",
-        "summaryJa": "Branch Rickeyの最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-20",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-20",
-        "contentDate": "2026-12-20T05:05:00Z",
+        "headline": "Former players open up about mental health in MLB Network special",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-network-in-the-open-mental-health-special",
+        "url": "https://www.mlb.com/news/mlb-network-in-the-open-mental-health-special",
+        "contentDate": "2026-12-21T02:49:20.3Z",
         "teamIds": [],
-        "playerIds": [
-            121181,
-            115572,
-            431151,
-            112651,
-            448306,
-            114558,
-            118971
-        ],
+        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
-            "birthdays-related"
+            "apple-news"
         ],
         "sourceScopes": [
             "MLB"
+        ]
+    },
+    {
+        "headline": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
+        "summaryJa": "P.サンドバルら注目選手の最新動向",
+        "slug": "top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
+        "url": "https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
+        "contentDate": "2026-12-21T02:46:25.51Z",
+        "teamIds": [],
+        "playerIds": [
+            467055,
+            120485,
+            452657,
+            430935,
+            451584,
+            400284,
+            121347,
+            453192,
+            453562,
+            408061
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best second baseman in every team's history",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "best-all-time-second-baseman-for-every-mlb-team",
+        "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
+        "contentDate": "2026-12-21T02:45:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "250 for 250: Top 10 rivalries",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "top-rivalries-in-baseball-history",
+        "url": "https://www.mlb.com/news/top-rivalries-in-baseball-history",
+        "contentDate": "2026-12-21T02:45:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Walter Johnson's greatest game brought Washington its first title",
+        "summaryJa": "Walter Johnsonの最新動向をMLB公式が詳報",
+        "slug": "walter-johnson-on-the-best-game-of-his-career",
+        "url": "https://www.mlb.com/news/walter-johnson-on-the-best-game-of-his-career",
+        "contentDate": "2026-12-21T02:42:35.86Z",
+        "teamIds": [],
+        "playerIds": [
+            116635
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "history",
+            "history-related"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "2026 by the numbers: The Year in Prospects",
+        "summaryJa": "Andrew Fischerら注目選手の最新動向",
+        "slug": "mlb-pipeline-2026-by-the-numbers",
+        "url": "https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers",
+        "contentDate": "2026-12-20T23:55:00Z",
+        "teamIds": [],
+        "playerIds": [
+            702652,
+            701527
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
         ]
     },
     {
@@ -42,7 +139,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -770,7 +866,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -827,22 +922,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "MLB, MLBPA hold second meeting since lockout",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-mlbpa-hold-second-meeting-since-lockout",
-        "url": "https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout",
-        "contentDate": "2026-12-17T18:39:26.875Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1669,7 +1748,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1708,7 +1786,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -5494,33 +5571,6 @@
         ]
     },
     {
-        "headline": "A rare feat: The 9 players to hit for the cycle for Cleveland",
-        "summaryJa": "Earl Averill Sr.（CLE）の最新動向をMLB公式が詳報",
-        "slug": "every-cycle-in-cleveland-franchise-history",
-        "url": "https://www.mlb.com/news/every-cycle-in-cleveland-franchise-history",
-        "contentDate": "2026-12-08T21:52:17.678Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [
-            110396,
-            113411,
-            116161,
-            123313,
-            400098,
-            434658,
-            641343
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Reds Youth Academy community standout honored at World Series",
         "summaryJa": "レッズの最新動向をMLB公式が詳報",
         "slug": "da-nyiah-shamel-honored-at-world-series-reds-youth-academy",
@@ -5608,26 +5658,6 @@
         "taxonomy": [
             "apple-news",
             "mlb-top-prospects"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The day that Johan Santana tried to save the Mets' season",
-        "summaryJa": "J.サンタナ（NYM）、マウンドで好投",
-        "slug": "johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008",
-        "url": "https://www.mlb.com/news/johan-santana-keeps-mets-alive-with-three-hit-shutout-in-2008",
-        "contentDate": "2026-12-08T15:30:19.438Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            276371
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5749,24 +5779,6 @@
         ]
     },
     {
-        "headline": "Watch all-access MLBx: Mumbai, MLB's first live event in India",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
-        "url": "https://www.mlb.com/news/watch-mlb-head-to-india-for-first-time-in-mlbx-mumbai",
-        "contentDate": "2026-12-07T22:44:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "india",
-            "mlb-international",
-            "mlbx"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Every Marlin to win Rookie of the Year honors",
         "summaryJa": "D.ウィリス（MIA）、勝利を呼び込む活躍",
         "slug": "marlins-rookie-of-the-year-award-winners",
@@ -5876,30 +5888,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Dodgers' Top 5 catchers of all time",
-        "summaryJa": "Roy Campanella（LAD）ら注目選手の最新動向",
-        "slug": "dodgers-catchers-all-time-ranking",
-        "url": "https://www.mlb.com/news/dodgers-catchers-all-time-ranking",
-        "contentDate": "2026-12-07T19:11:00Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [
-            111915,
-            120536,
-            121919,
-            121456,
-            124656
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6087,28 +6075,6 @@
         ]
     },
     {
-        "headline": "Red Sox's Top 5 catchers: Browne's take",
-        "summaryJa": "Carlton Fisk（BOS）ら注目選手の最新動向",
-        "slug": "red-sox-catchers-five-all-time-best",
-        "url": "https://www.mlb.com/news/red-sox-catchers-five-all-time-best",
-        "contentDate": "2026-12-07T17:21:00Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [
-            114182,
-            123660,
-            114676
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Orioles' Top 5 catchers of all time",
         "summaryJa": "オリオールズら注目選手の最新動向",
         "slug": "orioles-catchers-five-all-time-best",
@@ -6157,31 +6123,6 @@
         "gamePks": [],
         "taxonomy": [
             "exclude-from-personalization"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Ranking the Phillies' top 5 catchers",
-        "summaryJa": "Darren Daulton（PHI）ら注目選手の最新動向",
-        "slug": "phillies-catchers-all-time-best",
-        "url": "https://www.mlb.com/news/phillies-catchers-all-time-best",
-        "contentDate": "2026-12-07T17:09:00Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            113074,
-            111221,
-            592663,
-            469518,
-            117759
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6261,24 +6202,6 @@
         ]
     },
     {
-        "headline": "Cleveland's top 5 catchers: MLB.com's take",
-        "summaryJa": "ガーディアンズら注目選手の最新動向",
-        "slug": "guardians-catchers-all-time-ranking",
-        "url": "https://www.mlb.com/news/guardians-catchers-all-time-ranking",
-        "contentDate": "2026-12-07T17:00:00Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "White Sox Top 5 catchers: Merkin's take",
         "summaryJa": "ホワイトソックスら注目選手の最新動向",
         "slug": "white-sox-catchers-all-time-ranking",
@@ -6286,24 +6209,6 @@
         "contentDate": "2026-12-07T17:00:00Z",
         "teamIds": [
             145
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The five best catchers in Pirates history",
-        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
-        "slug": "pirates-catchers-five-all-time-best",
-        "url": "https://www.mlb.com/news/pirates-catchers-five-all-time-best",
-        "contentDate": "2026-12-07T16:56:00Z",
-        "teamIds": [
-            134
         ],
         "playerIds": [],
         "gamePks": [],
@@ -6373,25 +6278,6 @@
         ]
     },
     {
-        "headline": "5 best catchers in Cubs history",
-        "summaryJa": "カブスの最新動向をMLB公式が詳報",
-        "slug": "cubs-best-catchers-history",
-        "url": "https://www.mlb.com/news/cubs-best-catchers-history",
-        "contentDate": "2026-12-07T16:35:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Legendary track record has Bochy set for just due in Cooperstown",
         "summaryJa": "ジャイアンツ、記録達成の最新情報",
         "slug": "bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
@@ -6412,7 +6298,7 @@
         ]
     },
     {
-        "headline": "Baker to be enshrined in Hall of Fame following one-of-a-kind baseball career",
+        "headline": "Former Reds manager Baker headed to Hall of Fame",
         "summaryJa": "D.ベイカー Jr.（HOU）の最新動向をMLB公式が詳報",
         "slug": "dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
         "url": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
@@ -6497,46 +6383,6 @@
         ]
     },
     {
-        "headline": "The best native Texans to play for the Rangers",
-        "summaryJa": "Nolan Ryan Jr.（TEX）の最新動向をMLB公式が詳報",
-        "slug": "rangers-best-players-from-texas",
-        "url": "https://www.mlb.com/news/rangers-best-players-from-texas",
-        "contentDate": "2026-12-06T16:57:59.601Z",
-        "teamIds": [
-            140
-        ],
-        "playerIds": [
-            121597,
-            115474
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Remembering Gehrig's special HOF election",
-        "summaryJa": "Lou Gehrig（NYY）の最新動向をMLB公式が詳報",
-        "slug": "lou-gehrig-hall-of-fame-special-election",
-        "url": "https://www.mlb.com/news/lou-gehrig-hall-of-fame-special-election",
-        "contentDate": "2026-12-05T21:55:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            114680
-        ],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top free-agent signings in Tigers history",
         "summaryJa": "タイガースの移籍・契約に関する最新情報",
         "slug": "tigers-all-time-best-free-agent-signings",
@@ -6591,50 +6437,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Here's every batting champion in Giants history",
-        "summaryJa": "Larry Doyle（SF）の最新動向をMLB公式が詳報",
-        "slug": "giants-all-time-batting-champions",
-        "url": "https://www.mlb.com/news/giants-all-time-batting-champions",
-        "contentDate": "2026-12-05T03:33:11.249Z",
-        "teamIds": [
-            137
-        ],
-        "playerIds": [
-            113531,
-            123203,
-            118495,
-            111188,
-            457763
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Here are the biggest comebacks in Phillies history",
-        "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
-        "slug": "biggest-comebacks-in-phillies-history",
-        "url": "https://www.mlb.com/news/biggest-comebacks-in-phillies-history",
-        "contentDate": "2026-12-05T02:58:54.778Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6709,45 +6511,6 @@
         "taxonomy": [
             "apple-news",
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Reds sign veteran shortstop Arcia to Minors deal with camp invite",
-        "summaryJa": "O.アーシア（CIN）の移籍・契約に関する最新情報",
-        "slug": "orlando-arcia-minor-league-deal-reds",
-        "url": "https://www.mlb.com/news/orlando-arcia-minor-league-deal-reds",
-        "contentDate": "2026-12-04T21:54:21.398Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [
-            606115
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Astros announce coaching staff under Ausmus for 2027",
-        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
-        "slug": "astros-coaching-staff-2027-season",
-        "url": "https://www.mlb.com/news/astros-coaching-staff-2027-season",
-        "contentDate": "2026-12-04T21:36:00Z",
-        "teamIds": [
-            117
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6855,24 +6618,6 @@
         ]
     },
     {
-        "headline": "Cardinals Help Ensure Local Children Get Christmas Toys",
-        "summaryJa": "カージナルスの最新動向をMLB公式が詳報",
-        "slug": "cardinals-help-ensure-local-children-get-christmas-toys",
-        "url": "https://www.mlb.com/news/featured/cardinals-help-ensure-local-children-get-christmas-toys",
-        "contentDate": "2026-12-03T17:44:27.8Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "stl-magazine"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
         "summaryJa": "MLBの最新情報、サヨナラ勝利の主役に",
         "slug": "daily-walkoff-trivia-about-your-favorite-team",
@@ -6898,42 +6643,6 @@
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Mariners' all-time retired numbers",
-        "summaryJa": "マリナーズの最新動向をMLB公式が詳報",
-        "slug": "mariners-retired-numbers-c299716006",
-        "url": "https://www.mlb.com/news/mariners-retired-numbers-c299716006",
-        "contentDate": "2026-11-14T19:09:00Z",
-        "teamIds": [
-            136
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Giants' all-time retired numbers",
-        "summaryJa": "ジャイアンツの最新動向をMLB公式が詳報",
-        "slug": "giants-retired-numbers-c300002862",
-        "url": "https://www.mlb.com/news/giants-retired-numbers-c300002862",
-        "contentDate": "2026-11-14T18:22:00Z",
-        "teamIds": [
-            137
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
         "sourceScopes": [
             "球団公式"
         ]
@@ -7029,24 +6738,6 @@
         ]
     },
     {
-        "headline": "The best White Sox to wear each number",
-        "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
-        "slug": "best-white-sox-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-white-sox-players-by-uniform-number",
-        "contentDate": "2026-11-06T21:42:00Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best Tigers of all time, by uniform number",
         "summaryJa": "タイガースの最新動向をMLB公式が詳報",
         "slug": "best-tigers-players-by-uniform-number",
@@ -7056,28 +6747,6 @@
             116
         ],
         "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Truist Park's biggest moments ... so far",
-        "summaryJa": "T.マツェック（ATL）の最新動向をMLB公式が詳報",
-        "slug": "truist-park-best-moments",
-        "url": "https://www.mlb.com/news/truist-park-best-moments",
-        "contentDate": "2026-11-06T18:58:00Z",
-        "teamIds": [
-            144
-        ],
-        "playerIds": [
-            554431,
-            518692,
-            660670
-        ],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
@@ -7100,42 +6769,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 5 moments in the history of The K",
-        "summaryJa": "ロイヤルズら注目選手の最新動向",
-        "slug": "kauffman-stadium-best-moments",
-        "url": "https://www.mlb.com/news/kauffman-stadium-best-moments",
-        "contentDate": "2026-11-06T17:12:00Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Best Royals to wear each uniform number",
-        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
-        "slug": "best-royals-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-royals-players-by-uniform-number",
-        "contentDate": "2026-11-06T17:06:00Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -7167,24 +6800,6 @@
         "contentDate": "2026-11-05T02:58:00Z",
         "teamIds": [
             115
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The best moments in loanDepot park history",
-        "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
-        "slug": "loandepot-park-best-moments",
-        "url": "https://www.mlb.com/news/loandepot-park-best-moments",
-        "contentDate": "2026-11-04T20:55:00Z",
-        "teamIds": [
-            146
         ],
         "playerIds": [],
         "gamePks": [],
@@ -7263,24 +6878,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Here are the top 5 moments in Trop history",
-        "summaryJa": "レイズら注目選手の最新動向",
-        "slug": "tropicana-field-best-moments",
-        "url": "https://www.mlb.com/news/tropicana-field-best-moments",
-        "contentDate": "2026-11-04T04:00:00Z",
-        "teamIds": [
-            139
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -7382,42 +6979,6 @@
         ]
     },
     {
-        "headline": "Top moments at Nationals Park",
-        "summaryJa": "ナショナルズの最新動向をMLB公式が詳報",
-        "slug": "nationals-park-best-moments",
-        "url": "https://www.mlb.com/news/nationals-park-best-moments",
-        "contentDate": "2026-10-27T16:14:00Z",
-        "teamIds": [
-            120
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The best Nats to wear each uniform number",
-        "summaryJa": "ナショナルズの最新動向をMLB公式が詳報",
-        "slug": "best-nationals-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-nationals-players-by-uniform-number",
-        "contentDate": "2026-10-27T14:23:00Z",
-        "teamIds": [
-            120
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Which franchise legend could be next to join Blue Jays' Hall of Excellence?",
         "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
         "slug": "blue-jays-legends-who-could-join-hall-of-excellence",
@@ -7430,24 +6991,6 @@
         "gamePks": [],
         "taxonomy": [
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "5 all-time best moments at Rogers Centre",
-        "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
-        "slug": "rogers-centre-best-moments",
-        "url": "https://www.mlb.com/news/rogers-centre-best-moments",
-        "contentDate": "2026-02-16T17:25:00Z",
-        "teamIds": [
-            141
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -7551,43 +7094,6 @@
         ]
     },
     {
-        "headline": "Straight A's: Check out the 10 best moments in Athletics history",
-        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
-        "slug": "top-moments-in-athletics-history",
-        "url": "https://www.mlb.com/news/top-moments-in-athletics-history",
-        "contentDate": "2025-12-21T18:41:19.536Z",
-        "teamIds": [
-            133
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 biggest trades in Angels history",
-        "summaryJa": "エンゼルスの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-angels-history-c301340070",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-angels-history-c301340070",
-        "contentDate": "2021-12-08T16:05:00Z",
-        "teamIds": [
-            108
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 10 moments of Johnny Bench's career",
         "summaryJa": "Johnny Bench（CIN）ら注目選手の最新動向",
         "slug": "johnny-bench-s-top-career-moments",
@@ -7615,42 +7121,6 @@
         "contentDate": "2021-12-02T01:12:00Z",
         "teamIds": [
             115
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 biggest trades in Rockies history",
-        "summaryJa": "ロッキーズの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-rockies-history-c300876360",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-rockies-history-c300876360",
-        "contentDate": "2021-12-02T00:57:00Z",
-        "teamIds": [
-            115
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players you forgot were once D-backs",
-        "summaryJa": "ダイヤモンドバックスの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-d-backs-c303687672",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-d-backs-c303687672",
-        "contentDate": "2021-12-01T22:33:00Z",
-        "teamIds": [
-            109
         ],
         "playerIds": [],
         "gamePks": [],
@@ -7698,24 +7168,6 @@
         ]
     },
     {
-        "headline": "Here's the list of SD retired numbers",
-        "summaryJa": "パドレスの最新動向をMLB公式が詳報",
-        "slug": "padres-retired-numbers-c300026552",
-        "url": "https://www.mlb.com/news/padres-retired-numbers-c300026552",
-        "contentDate": "2021-12-01T21:31:00Z",
-        "teamIds": [
-            135
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "10 biggest trades in Athletics history",
         "summaryJa": "アスレチックスの移籍・契約に関する最新情報",
         "slug": "10-biggest-trades-in-oakland-a-s-history-c301037472",
@@ -7752,24 +7204,6 @@
         ]
     },
     {
-        "headline": "Angels' all-time retired numbers",
-        "summaryJa": "エンゼルスの最新動向をMLB公式が詳報",
-        "slug": "angels-retired-numbers-c300081390",
-        "url": "https://www.mlb.com/news/angels-retired-numbers-c300081390",
-        "contentDate": "2021-12-01T20:29:00Z",
-        "teamIds": [
-            108
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Brewers' all-time retired numbers",
         "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
         "slug": "brewers-retired-numbers-c300318334",
@@ -7777,42 +7211,6 @@
         "contentDate": "2021-12-01T18:31:00Z",
         "teamIds": [
             158
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 players who you forgot played for Brewers",
-        "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
-        "slug": "10-players-you-forgot-were-brewers-c303524818",
-        "url": "https://www.mlb.com/news/10-players-you-forgot-were-brewers-c303524818",
-        "contentDate": "2021-12-01T18:30:00Z",
-        "teamIds": [
-            158
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The 10 most legendary moments at OPACY",
-        "summaryJa": "オリオールズの最新動向をMLB公式が詳報",
-        "slug": "camden-yards-best-moments",
-        "url": "https://www.mlb.com/news/camden-yards-best-moments",
-        "contentDate": "2021-12-01T16:36:00Z",
-        "teamIds": [
-            110
         ],
         "playerIds": [],
         "gamePks": [],
@@ -7843,29 +7241,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "10 biggest trades in Tigers history",
-        "summaryJa": "D.フィスター（DET）の移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-tigers-history-c301229734",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-tigers-history-c301229734",
-        "contentDate": "2019-03-28T16:59:00Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [
-            450729,
-            434158,
-            453286,
-            408234
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
