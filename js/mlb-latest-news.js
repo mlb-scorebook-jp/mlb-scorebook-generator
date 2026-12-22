@@ -2,6 +2,81 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "The best baseball players born on Dec. 22",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-22",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-22",
+        "contentDate": "2026-12-22T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "How Chicago's 'Take Me Out to the Ballgame' tradition has stood the test of time",
+        "summaryJa": "カブスを巡る注目点をMLB公式が分析",
+        "slug": "why-cubs-fans-sing-take-me-out-to-the-ballgame",
+        "url": "https://www.mlb.com/news/why-cubs-fans-sing-take-me-out-to-the-ballgame",
+        "contentDate": "2026-12-22T03:05:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "250 for 250: Top 10 bigger-than-sports moments",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "top-bigger-than-sports-moments-in-baseball-history",
+        "url": "https://www.mlb.com/news/top-bigger-than-sports-moments-in-baseball-history",
+        "contentDate": "2026-12-22T03:04:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "For a short time, these Hall of Fame ballot newcomers were among the best ever",
+        "summaryJa": "J.アリエタ（CHC）の最新動向をMLB公式が詳報",
+        "slug": "2027-hall-of-fame-ballot-jake-arrieta-and-wade-davis-historic-peaks",
+        "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-jake-arrieta-and-wade-davis-historic-peaks",
+        "contentDate": "2026-12-22T03:00:49.595Z",
+        "teamIds": [
+            112,
+            118
+        ],
+        "playerIds": [
+            453562,
+            451584
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Retired players talk post-playing transition during mental health panel",
         "summaryJa": "J.アレンシービアの最新動向をMLB公式が詳報",
         "slug": "j-p-arencibia-kevin-pillar-travis-snider-mental-health-panel",
@@ -22,7 +97,7 @@
         ]
     },
     {
-        "headline": "These 7 farm systems improved the most in 2026",
+        "headline": "7 farm systems that made the biggest strides in 2026",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "mlb-most-improved-farm-systems-2026",
         "url": "https://www.mlb.com/news/mlb-most-improved-farm-systems-2026",
@@ -779,22 +854,6 @@
         ]
     },
     {
-        "headline": "The best baseball players born on Dec. 21",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-21",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-21",
-        "contentDate": "2026-12-21T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Former players open up about mental health in MLB Network special",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "mlb-network-in-the-open-mental-health-special",
@@ -1080,7 +1139,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1323,7 +1381,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1503,25 +1560,7 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Each team's rep(s) on the 2027 Hall of Fame ballot",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "2027-hall-of-fame-candidates-for-each-team",
-        "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-for-each-team",
-        "contentDate": "2026-12-18T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -6867,26 +6906,6 @@
         ]
     },
     {
-        "headline": "The story of the seat that stands apart from the rest: The Buck O'Neil Legacy Seat",
-        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
-        "slug": "buck-o-neil-legacy-seat-history",
-        "url": "https://www.mlb.com/news/buck-o-neil-legacy-seat-history",
-        "contentDate": "2026-12-05T16:06:13.031Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "community",
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "9 moments that cemented Mathews' place in baseball history",
         "summaryJa": "Eddie Mathews（ATL）の最新動向をMLB公式が詳報",
         "slug": "eddie-mathews-greatest-career-moments",
@@ -7311,6 +7330,26 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "The Top 10 moments of Carlton's career",
+        "summaryJa": "Steve Carlton（PHI）ら注目選手の最新動向",
+        "slug": "steve-carlton-top-moments-of-career",
+        "url": "https://www.mlb.com/news/steve-carlton-top-moments-of-career",
+        "contentDate": "2023-12-22T05:00:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            112008
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
