@@ -2,6 +2,87 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "These 2026 Draft picks could break out in 2027",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "these-2026-draft-picks-could-break-out-in-2027",
+        "url": "https://www.mlb.com/news/these-2026-draft-picks-could-break-out-in-2027",
+        "contentDate": "2026-12-22T19:38:22.247Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A shortened career should not exclude Wright from HOF candidacy",
+        "summaryJa": "D.ライト（NYM）の最新動向をMLB公式が詳報",
+        "slug": "david-wright-is-a-legitimate-hall-of-fame-candidate",
+        "url": "https://www.mlb.com/news/david-wright-is-a-legitimate-hall-of-fame-candidate",
+        "contentDate": "2026-12-22T15:41:28.255Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            431151
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The story behind one of the unlikeliest 3-HR games in MLB history",
+        "summaryJa": "B.ミラー（BOS）、本塁打で存在感",
+        "slug": "bill-mueller-grand-slams-both-sides-of-the-plate-red-sox",
+        "url": "https://www.mlb.com/news/bill-mueller-grand-slams-both-sides-of-the-plate-red-sox",
+        "contentDate": "2026-12-22T14:39:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            119482
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The Top 10 moments of Carlton's career",
+        "summaryJa": "Steve Carlton（PHI）ら注目選手の最新動向",
+        "slug": "steve-carlton-top-moments-of-career",
+        "url": "https://www.mlb.com/news/steve-carlton-top-moments-of-career",
+        "contentDate": "2026-12-22T14:19:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            112008
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "The best baseball players born on Dec. 22",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "baseball-birthdays-for-december-22",
@@ -1117,7 +1198,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1520,7 +1600,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -6451,31 +6530,6 @@
         ]
     },
     {
-        "headline": "Rockies' Top 5 catchers: Harding's take",
-        "summaryJa": "Y.トレアルバ（COL）ら注目選手の最新動向",
-        "slug": "rockies-catchers-all-time-ranking",
-        "url": "https://www.mlb.com/news/rockies-catchers-all-time-ranking",
-        "contentDate": "2026-12-07T19:15:00Z",
-        "teamIds": [
-            115
-        ],
-        "playerIds": [
-            150275,
-            696100,
-            114833,
-            455104,
-            553869
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "D-backs' Top 5 catchers: Gilbert's take",
         "summaryJa": "ダイヤモンドバックスら注目選手の最新動向",
         "slug": "d-backs-catchers-all-time-best",
@@ -6745,25 +6799,6 @@
         ]
     },
     {
-        "headline": "The five best catchers in Reds history",
-        "summaryJa": "レッズら注目選手の最新動向",
-        "slug": "reds-catchers-all-time-ranking",
-        "url": "https://www.mlb.com/news/reds-catchers-all-time-ranking",
-        "contentDate": "2026-12-07T16:45:00Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Ranking the top 5 catchers in Braves history",
         "summaryJa": "ブレーブスら注目選手の最新動向",
         "slug": "braves-best-catchers-history",
@@ -6887,25 +6922,6 @@
         ]
     },
     {
-        "headline": "Top free-agent signings in Tigers history",
-        "summaryJa": "タイガースの移籍・契約に関する最新情報",
-        "slug": "tigers-all-time-best-free-agent-signings",
-        "url": "https://www.mlb.com/news/tigers-all-time-best-free-agent-signings",
-        "contentDate": "2026-12-05T20:48:11.47Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "9 moments that cemented Mathews' place in baseball history",
         "summaryJa": "Eddie Mathews（ATL）の最新動向をMLB公式が詳報",
         "slug": "eddie-mathews-greatest-career-moments",
@@ -6960,36 +6976,6 @@
         "playerIds": [
             425630,
             116615
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Local legends: 10 Angels greats who grew up in SoCal",
-        "summaryJa": "G.アンダーソン（LAA）の最新動向をMLB公式が詳報",
-        "slug": "best-angels-players-from-southern-california",
-        "url": "https://www.mlb.com/news/best-angels-players-from-southern-california",
-        "contentDate": "2026-12-04T23:42:29.364Z",
-        "teamIds": [
-            108
-        ],
-        "playerIds": [
-            110236,
-            113516,
-            450308,
-            115130,
-            120401,
-            136267,
-            113744,
-            113183,
-            118040,
-            150456
         ],
         "gamePks": [],
         "taxonomy": [
@@ -7195,28 +7181,6 @@
         ]
     },
     {
-        "headline": "Top 6 unforgettable moments at Petco Park",
-        "summaryJa": "T.ホフマン（SD）ら注目選手の最新動向",
-        "slug": "petco-park-best-moments",
-        "url": "https://www.mlb.com/news/petco-park-best-moments",
-        "contentDate": "2026-11-03T18:37:00Z",
-        "teamIds": [
-            135
-        ],
-        "playerIds": [
-            116034,
-            430945,
-            115270
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best Padres player to wear each uni number",
         "summaryJa": "パドレスの最新動向をMLB公式が詳報",
         "slug": "best-padres-player-by-uniform-number",
@@ -7324,44 +7288,6 @@
             408236,
             701538
         ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The Top 10 moments of Carlton's career",
-        "summaryJa": "Steve Carlton（PHI）ら注目選手の最新動向",
-        "slug": "steve-carlton-top-moments-of-career",
-        "url": "https://www.mlb.com/news/steve-carlton-top-moments-of-career",
-        "contentDate": "2023-12-22T05:00:00Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            112008
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "10 biggest trades in D-backs history",
-        "summaryJa": "ダイヤモンドバックスの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-d-backs-history-c301410116",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-d-backs-history-c301410116",
-        "contentDate": "2021-12-01T21:59:00Z",
-        "teamIds": [
-            109
-        ],
-        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
