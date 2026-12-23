@@ -2,11 +2,68 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "4 reasons why King Félix belongs in the Hall of Fame",
+        "summaryJa": "F.ヘルナンデス（SEA）を巡る注目点をMLB公式が分析",
+        "slug": "felix-hernandez-s-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/felix-hernandez-s-hall-of-fame-case",
+        "contentDate": "2026-12-23T05:07:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            433587
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 23",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-23",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-23",
+        "contentDate": "2026-12-23T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "These 10 prospects improved their stock the most in 2026",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "mlb-prospects-rising-stock-after-2026-season",
+        "url": "https://www.mlb.com/news/mlb-prospects-rising-stock-after-2026-season",
+        "contentDate": "2026-12-23T04:43:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news",
+            "podcast"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "These 2026 Draft picks could break out in 2027",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "these-2026-draft-picks-could-break-out-in-2027",
         "url": "https://www.mlb.com/news/these-2026-draft-picks-could-break-out-in-2027",
-        "contentDate": "2026-12-22T19:38:22.247Z",
+        "contentDate": "2026-12-23T04:38:00Z",
         "teamIds": [],
         "playerIds": [],
         "gamePks": [],
@@ -15,7 +72,50 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
+        ]
+    },
+    {
+        "headline": "We can thank Bing Crosby for recording Game 7 of the 1960 World Series",
+        "summaryJa": "Bill Mazeroski（PIT）、記録達成の最新情報",
+        "slug": "bing-crosby-1960-world-series-game-7",
+        "url": "https://www.mlb.com/news/bing-crosby-1960-world-series-game-7",
+        "contentDate": "2026-12-23T04:35:46.396Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            118497
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "offbeat",
+            "history",
+            "history-related",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "250 for 250: Top 10 in-stadium traditions",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "top-in-stadium-traditions-in-baseball-history",
+        "url": "https://www.mlb.com/news/top-in-stadium-traditions-in-baseball-history",
+        "contentDate": "2026-12-23T04:24:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -80,22 +180,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 22",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-22",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-22",
-        "contentDate": "2026-12-22T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1265,22 +1349,6 @@
         ]
     },
     {
-        "headline": "Pujols, Yadi, Magglio, Encarnación, Baerga inducted into Latin Baseball HOF",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "latin-baseball-hall-of-fame-inducts-five-new-members",
-        "url": "https://www.mlb.com/news/latin-baseball-hall-of-fame-inducts-five-new-members",
-        "contentDate": "2026-12-19T04:34:29.444Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Two Hall of Famers, two epic feats, one unforgettable day for Twins in '86",
         "summaryJa": "Bert Blyleven（MIN）、マウンドで好投",
         "slug": "bert-blyleven-3000-strikeouts-kirby-puckett-cycle-same-game",
@@ -1344,7 +1412,7 @@
         ]
     },
     {
-        "headline": "Inbox: How valuable is Bucs top prospect Hernandez?",
+        "headline": "Pipeline Inbox: Which 3 Twins prospects could break out in '27?",
         "summaryJa": "Seth Hernandezら注目選手の最新動向",
         "slug": "pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more",
         "url": "https://www.mlb.com/news/pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more",
@@ -1359,7 +1427,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1399,7 +1466,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1439,7 +1505,6 @@
             "music"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1521,7 +1586,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -5110,30 +5174,6 @@
         ]
     },
     {
-        "headline": "These Cards starred in their debut seasons",
-        "summaryJa": "A.プーホールズ（STL）、メジャー昇格・初出場に関する最新情報",
-        "slug": "cardinals-best-debut-seasons",
-        "url": "https://www.mlb.com/news/cardinals-best-debut-seasons",
-        "contentDate": "2026-12-10T18:19:00Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [
-            405395,
-            111495,
-            123004,
-            119602,
-            113744
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Milwaukee's best: Top Crew debut seasons",
         "summaryJa": "Rollie Fingers（MIL）、メジャー昇格・初出場に関する最新情報",
         "slug": "brewers-best-debut-seasons",
@@ -5777,26 +5817,6 @@
         ]
     },
     {
-        "headline": "Pirates Insider: Briles Family has deep ties to Fantasy Camp",
-        "summaryJa": "Nelson Briles（PIT）の最新動向をMLB公式が詳報",
-        "slug": "pirates-insider-briles-family-has-deep-ties-to-fantasy-camp",
-        "url": "https://www.mlb.com/news/pirates-insider-briles-family-has-deep-ties-to-fantasy-camp",
-        "contentDate": "2026-12-10T13:51:55.857Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [
-            111468
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "pit-inside-the-pirates"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best All-Star moments for Cubs players",
         "summaryJa": "Ernie Banks（CHC）の最新動向をMLB公式が詳報",
         "slug": "cubs-best-all-star-moments",
@@ -6126,26 +6146,6 @@
             "apple-news",
             "evergreen",
             "stolen-base"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Joe Espada returns to Yanks as senior director of baseball development",
-        "summaryJa": "J.エスパーダ（NYY）、復帰へ向けた最新状況",
-        "slug": "joe-espada-joins-yankees-senior-director-of-baseball-development",
-        "url": "https://www.mlb.com/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
-        "contentDate": "2026-12-09T16:28:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            440053
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6627,48 +6627,6 @@
         ]
     },
     {
-        "headline": "The top 5 catchers in Rays history",
-        "summaryJa": "D.ナバーロ（TB）ら注目選手の最新動向",
-        "slug": "rays-catchers-five-all-time-best",
-        "url": "https://www.mlb.com/news/rays-catchers-five-all-time-best",
-        "contentDate": "2026-12-07T17:22:00Z",
-        "teamIds": [
-            139
-        ],
-        "playerIds": [
-            425900,
-            572287,
-            114208,
-            150134,
-            467092
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Orioles' Top 5 catchers of all time",
-        "summaryJa": "オリオールズら注目選手の最新動向",
-        "slug": "orioles-catchers-five-all-time-best",
-        "url": "https://www.mlb.com/news/orioles-catchers-five-all-time-best",
-        "contentDate": "2026-12-07T17:20:00Z",
-        "teamIds": [
-            110
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "World champ Brewers again named Baseball America's Organization of the Year",
         "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
         "slug": "brewers-named-organization-of-the-year-by-baseball-america",
@@ -6922,27 +6880,6 @@
         ]
     },
     {
-        "headline": "9 moments that cemented Mathews' place in baseball history",
-        "summaryJa": "Eddie Mathews（ATL）の最新動向をMLB公式が詳報",
-        "slug": "eddie-mathews-greatest-career-moments",
-        "url": "https://www.mlb.com/news/eddie-mathews-greatest-career-moments",
-        "contentDate": "2026-12-05T04:30:41.332Z",
-        "teamIds": [
-            144
-        ],
-        "playerIds": [
-            118416
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Hawk Harrelson an unforgettable White Sox legend",
         "summaryJa": "Ken Harrelson（CWS）の最新動向をMLB公式が詳報",
         "slug": "ken-hawk-harrelson-a-white-sox-legend",
@@ -7144,25 +7081,6 @@
         ]
     },
     {
-        "headline": "10 biggest trades in Brewers history",
-        "summaryJa": "ブルワーズの移籍・契約に関する最新情報",
-        "slug": "10-biggest-trades-in-brewers-history-c301227048",
-        "url": "https://www.mlb.com/news/10-biggest-trades-in-brewers-history-c301227048",
-        "contentDate": "2026-11-04T05:56:00Z",
-        "teamIds": [
-            158
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best Crew player to wear each uni number",
         "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
         "slug": "best-brewers-players-by-uniform-number",
@@ -7243,24 +7161,6 @@
         "contentDate": "2026-01-14T20:00:00Z",
         "teamIds": [
             114
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 9 moments in T-Mobile Park history",
-        "summaryJa": "マリナーズら注目選手の最新動向",
-        "slug": "t-mobile-park-best-moments",
-        "url": "https://www.mlb.com/news/t-mobile-park-best-moments",
-        "contentDate": "2026-01-14T18:08:00Z",
-        "teamIds": [
-            136
         ],
         "playerIds": [],
         "gamePks": [],
