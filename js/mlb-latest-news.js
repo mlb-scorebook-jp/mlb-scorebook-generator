@@ -2,6 +2,118 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Reds hire Wittgren as assistant pitching coach",
+        "summaryJa": "N.ウィトグレン（CIN）の最新動向をMLB公式が詳報",
+        "slug": "nick-wittgren-hired-as-reds-assistant-pitching-coach",
+        "url": "https://www.mlb.com/news/nick-wittgren-hired-as-reds-assistant-pitching-coach",
+        "contentDate": "2026-12-23T21:45:54.805Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            621295
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These are the most popular Minor Leaguers in each state",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "most-popular-minor-league-players-in-each-state-2026",
+        "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
+        "contentDate": "2026-12-23T20:30:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Orioles announce new hires and promotions in baseball operations",
+        "summaryJa": "オリオールズ、メジャー昇格・初出場に関する最新情報",
+        "slug": "orioles-announce-new-hires-and-promotions-in-baseball-operations",
+        "url": "https://www.mlb.com/news/orioles-announce-new-hires-and-promotions-in-baseball-operations",
+        "contentDate": "2026-12-23T18:13:49.102Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Bobby Shantz, oldest living former MVP & WS champ, dies at 101",
+        "summaryJa": "Bobby Shantz（ATH）の最新動向をMLB公式が詳報",
+        "slug": "bobby-shantz-dies-at-101",
+        "url": "https://www.mlb.com/news/bobby-shantz-dies-at-101",
+        "contentDate": "2026-12-23T17:29:07.918Z",
+        "teamIds": [
+            133,
+            147
+        ],
+        "playerIds": [
+            122060
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "obituary",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "MLB response to Congressional inquiry regarding lockout",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlb-response-to-congressional-inquiry-regarding-lockout",
+        "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout",
+        "contentDate": "2026-12-23T17:04:30.033Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Renovation agreement to keep Phillies camp in Clearwater through 2047",
+        "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
+        "slug": "phillies-spring-training-clearwater-through-2047",
+        "url": "https://www.mlb.com/news/phillies-spring-training-clearwater-through-2047",
+        "contentDate": "2026-12-23T16:42:52.673Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "spring-training",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "4 reasons why King Félix belongs in the Hall of Fame",
         "summaryJa": "F.ヘルナンデス（SEA）を巡る注目点をMLB公式が分析",
         "slug": "felix-hernandez-s-hall-of-fame-case",
@@ -1221,7 +1333,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1263,7 +1374,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1324,7 +1434,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1587,25 +1696,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "These are the 9 weirdest stats, games and plays from the 2026 Minor League season",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "crooked-numbers-weirdest-moments-from-2026-minor-league-season",
-        "url": "https://www.mlb.com/news/crooked-numbers-weirdest-moments-from-2026-minor-league-season",
-        "contentDate": "2026-12-18T15:02:25.763Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-traveler",
-            "offbeat",
-            "minor-league-baseball",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -6069,27 +6159,6 @@
         ]
     },
     {
-        "headline": "Rowand laid it all on the line for 'The Catch' -- and captured Philly hearts",
-        "summaryJa": "A.ローワンド（PHI）の最新動向をMLB公式が詳報",
-        "slug": "aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
-        "url": "https://www.mlb.com/news/aaron-rowand-crashes-into-fence-to-make-catch-in-2006",
-        "contentDate": "2026-12-09T20:42:09.11Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            400023
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Looking back on Reds' trade that landed Tom Seaver from Mets",
         "summaryJa": "Tom Seaver（CIN）の移籍・契約に関する最新情報",
         "slug": "reds-trade-for-tom-seaver-from-mets-in-1977",
@@ -6795,8 +6864,8 @@
         ]
     },
     {
-        "headline": "Former Reds manager Baker headed to Hall of Fame",
-        "summaryJa": "D.ベイカー Jr.（HOU）の最新動向をMLB公式が詳報",
+        "headline": "Baker, who won long-awaited championship with Astros, earns HOF selection",
+        "summaryJa": "D.ベイカー Jr.（HOU）、勝利を呼び込む活躍",
         "slug": "dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
         "url": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
         "contentDate": "2026-12-07T03:13:59.166Z",
@@ -7016,24 +7085,6 @@
         "contentDate": "2026-11-10T04:26:00Z",
         "teamIds": [
             109
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The best A's player to wear each number",
-        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
-        "slug": "best-a-s-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-a-s-players-by-uniform-number",
-        "contentDate": "2026-11-08T03:46:00Z",
-        "teamIds": [
-            133
         ],
         "playerIds": [],
         "gamePks": [],
