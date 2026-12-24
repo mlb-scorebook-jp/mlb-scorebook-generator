@@ -2,6 +2,116 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "These are the most popular Minor Leaguers in each state",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "most-popular-minor-league-players-in-each-state-2026",
+        "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
+        "contentDate": "2026-12-24T05:04:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The at-bat that took 85 minutes",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "longest-at-bat-ever",
+        "url": "https://www.mlb.com/news/longest-at-bat-ever",
+        "contentDate": "2026-12-24T05:04:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Best baseball players born on Christmas Eve",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-christmas-eve-december-24",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-christmas-eve-december-24",
+        "contentDate": "2026-12-24T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
+        "summaryJa": "Jackie Robinson（LAD）の最新動向をMLB公式が詳報",
+        "slug": "clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
+        "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
+        "contentDate": "2026-12-24T04:33:00Z",
+        "teamIds": [
+            119,
+            134
+        ],
+        "playerIds": [
+            121314,
+            112391
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The All-Holiday team of your dreams",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-players-with-holiday-names",
+        "url": "https://www.mlb.com/news/baseball-players-with-holiday-names",
+        "contentDate": "2026-12-24T02:27:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "4 reasons Buehrle deserves to be in Hall of Fame",
+        "summaryJa": "M.バーリー（CWS）の最新動向をMLB公式が詳報",
+        "slug": "mark-buehrle-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/mark-buehrle-hall-of-fame-case",
+        "contentDate": "2026-12-24T02:22:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            279824
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Reds hire Wittgren as assistant pitching coach",
         "summaryJa": "N.ウィトグレン（CIN）の最新動向をMLB公式が詳報",
         "slug": "nick-wittgren-hired-as-reds-assistant-pitching-coach",
@@ -20,23 +130,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "These are the most popular Minor Leaguers in each state",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "most-popular-minor-league-players-in-each-state-2026",
-        "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
-        "contentDate": "2026-12-23T20:30:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "mlb-top-prospects",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -133,22 +226,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 23",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-23",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-23",
-        "contentDate": "2026-12-23T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1256,43 +1333,6 @@
         ]
     },
     {
-        "headline": "This is the story of Wrigley Field ... in California?",
-        "summaryJa": "カブスの最新動向をMLB公式が詳報",
-        "slug": "history-of-wrigley-field-in-los-angeles",
-        "url": "https://www.mlb.com/news/history-of-wrigley-field-in-los-angeles",
-        "contentDate": "2026-12-20T04:16:00Z",
-        "teamIds": [
-            112,
-            108
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "50-stories-50-states"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "250 for 250: Top 10 records that define baseball",
-        "summaryJa": "MLBの最新情報、記録達成の最新情報",
-        "slug": "top-records-that-define-baseball",
-        "url": "https://www.mlb.com/news/top-records-that-define-baseball",
-        "contentDate": "2026-12-20T04:15:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Why Bobby Abreu has Hall of Fame credentials",
         "summaryJa": "B.アブレイユ（PHI）を巡る注目点をMLB公式が分析",
         "slug": "bobby-abreu-hall-of-fame-case",
@@ -1310,7 +1350,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1352,7 +1391,6 @@
             "baseball-traveler"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -6943,28 +6981,6 @@
             "evergreen",
             "apple-news",
             "cycle"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Hawk Harrelson an unforgettable White Sox legend",
-        "summaryJa": "Ken Harrelson（CWS）の最新動向をMLB公式が詳報",
-        "slug": "ken-hawk-harrelson-a-white-sox-legend",
-        "url": "https://www.mlb.com/news/ken-hawk-harrelson-a-white-sox-legend",
-        "contentDate": "2026-12-05T02:25:02.522Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [
-            115503
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "broadcasters",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
