@@ -2,6 +2,628 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Reds sign 3 pitchers to Minor League deals",
+        "summaryJa": "A.チェイフィン（CIN）の移籍・契約に関する最新情報",
+        "slug": "reds-sign-pitchers-to-minor-league-contracts",
+        "url": "https://www.mlb.com/news/reds-sign-pitchers-to-minor-league-contracts",
+        "contentDate": "2026-12-24T20:34:30.625Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [
+            605177,
+            663465
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Blue Jays no-hitter history",
+        "summaryJa": "Dave Stieb（TOR）の最新動向をMLB公式が詳報",
+        "slug": "blue-jays-no-hitters",
+        "url": "https://www.mlb.com/news/blue-jays-no-hitters",
+        "contentDate": "2026-12-24T17:00:00Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [
+            122791
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Giants no-hitter history",
+        "summaryJa": "ジャイアンツの最新動向をMLB公式が詳報",
+        "slug": "giants-no-hitters",
+        "url": "https://www.mlb.com/news/giants-no-hitters",
+        "contentDate": "2026-12-24T16:53:00Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings",
+            "no-hitter"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Padres' no-hitters and close calls",
+        "summaryJa": "パドレスの最新動向をMLB公式が詳報",
+        "slug": "padres-no-hitter-history",
+        "url": "https://www.mlb.com/news/padres-no-hitter-history",
+        "contentDate": "2026-12-24T16:48:00Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Nationals no-hitter history",
+        "summaryJa": "ナショナルズの最新動向をMLB公式が詳報",
+        "slug": "nationals-no-hitters",
+        "url": "https://www.mlb.com/news/nationals-no-hitters",
+        "contentDate": "2026-12-24T16:45:00Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Phillies no-hitter history",
+        "summaryJa": "フィリーズの最新動向をMLB公式が詳報",
+        "slug": "phillies-no-hitters",
+        "url": "https://www.mlb.com/news/phillies-no-hitters",
+        "contentDate": "2026-12-24T16:45:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back on the Dodgers' no-hitters",
+        "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
+        "slug": "dodgers-no-hitter-history",
+        "url": "https://www.mlb.com/news/dodgers-no-hitter-history",
+        "contentDate": "2026-12-24T16:41:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back at Rockies' no-hitter history",
+        "summaryJa": "ロッキーズの最新動向をMLB公式が詳報",
+        "slug": "rockies-no-hitters",
+        "url": "https://www.mlb.com/news/rockies-no-hitters",
+        "contentDate": "2026-12-24T16:37:00Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Big Unit, Jackson, Gilbert united by D-backs no-nos",
+        "summaryJa": "ダイヤモンドバックスの最新動向をMLB公式が詳報",
+        "slug": "randy-johnson-edwin-jackson-d-backs-no-hitter-c271431894",
+        "url": "https://www.mlb.com/news/randy-johnson-edwin-jackson-d-backs-no-hitter-c271431894",
+        "contentDate": "2026-12-24T16:33:00Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rangers no-hitter history",
+        "summaryJa": "レンジャーズの最新動向をMLB公式が詳報",
+        "slug": "rangers-no-hitters-c272590230",
+        "url": "https://www.mlb.com/news/rangers-no-hitters-c272590230",
+        "contentDate": "2026-12-24T16:21:00Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Every MLB team's most recent no-hitter",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "every-mlb-team-s-last-no-hitter-c276325568",
+        "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
+        "contentDate": "2026-12-24T16:18:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rare-feat",
+            "evergreen",
+            "no-hitter",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Revisit every Astros no-hitter",
+        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
+        "slug": "astros-no-hitters",
+        "url": "https://www.mlb.com/news/astros-no-hitters",
+        "contentDate": "2026-12-24T16:18:00Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Breaking down Mariners' 6 no-hitters",
+        "summaryJa": "マリナーズの最新動向をMLB公式が詳報",
+        "slug": "mariners-no-hitters-c275895528",
+        "url": "https://www.mlb.com/news/mariners-no-hitters-c275895528",
+        "contentDate": "2026-12-24T16:16:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Angels no-hitter history",
+        "summaryJa": "エンゼルスの最新動向をMLB公式が詳報",
+        "slug": "angels-no-hitters",
+        "url": "https://www.mlb.com/news/angels-no-hitters",
+        "contentDate": "2026-12-24T16:08:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back at every A's no-hitter",
+        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
+        "slug": "a-s-no-hitters-c273338994",
+        "url": "https://www.mlb.com/news/a-s-no-hitters-c273338994",
+        "contentDate": "2026-12-24T16:01:00Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mets' all-time no-hitter history",
+        "summaryJa": "J.サンタナ（NYM）の最新動向をMLB公式が詳報",
+        "slug": "mets-no-hitter-history",
+        "url": "https://www.mlb.com/news/mets-no-hitter-history",
+        "contentDate": "2026-12-24T15:45:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            276371
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "no-hitter",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back at the Braves' all-time no-hitters",
+        "summaryJa": "ブレーブスの最新動向をMLB公式が詳報",
+        "slug": "braves-no-hitter-history",
+        "url": "https://www.mlb.com/news/braves-no-hitter-history",
+        "contentDate": "2026-12-24T15:30:00Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "no-hitter"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back at all 6 Marlins no-hitters",
+        "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
+        "slug": "marlins-no-hitters",
+        "url": "https://www.mlb.com/news/marlins-no-hitters",
+        "contentDate": "2026-12-24T15:30:00Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rays no-hitter history",
+        "summaryJa": "M.ガーザ（TB）の最新動向をMLB公式が詳報",
+        "slug": "rays-no-hitters",
+        "url": "https://www.mlb.com/news/rays-no-hitters",
+        "contentDate": "2026-12-24T15:15:00Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [
+            490063
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Brewers' no-hitter history",
+        "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
+        "slug": "milwaukee-brewers-no-hitter-history-c279737892",
+        "url": "https://www.mlb.com/news/milwaukee-brewers-no-hitter-history-c279737892",
+        "contentDate": "2026-12-24T15:10:00Z",
+        "teamIds": [
+            158
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Looking back on the Cubs' no-hitters",
+        "summaryJa": "カブスの最新動向をMLB公式が詳報",
+        "slug": "chicago-cubs-no-hitter-history-c279871426",
+        "url": "https://www.mlb.com/news/chicago-cubs-no-hitter-history-c279871426",
+        "contentDate": "2026-12-24T15:05:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings",
+            "no-hitter"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "All 9 no-hitters in Cardinals history",
+        "summaryJa": "カージナルスの最新動向をMLB公式が詳報",
+        "slug": "cardinals-no-hitters",
+        "url": "https://www.mlb.com/news/cardinals-no-hitters",
+        "contentDate": "2026-12-24T15:05:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Every Orioles no-hitter in history",
+        "summaryJa": "オリオールズの最新動向をMLB公式が詳報",
+        "slug": "orioles-no-hitter-history",
+        "url": "https://www.mlb.com/news/orioles-no-hitter-history",
+        "contentDate": "2026-12-24T15:00:00Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "headline-breakout",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Recapping every Red Sox no-hitter in history",
+        "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
+        "slug": "red-sox-no-hitters",
+        "url": "https://www.mlb.com/news/red-sox-no-hitters",
+        "contentDate": "2026-12-24T15:00:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Reds no-hitter history",
+        "summaryJa": "レッズの最新動向をMLB公式が詳報",
+        "slug": "reds-no-hitters",
+        "url": "https://www.mlb.com/news/reds-no-hitters",
+        "contentDate": "2026-12-24T14:45:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Pirates no-hitter history",
+        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
+        "slug": "pirates-no-hitters",
+        "url": "https://www.mlb.com/news/pirates-no-hitters",
+        "contentDate": "2026-12-24T14:45:00Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Every Yankees no-hitter in history",
+        "summaryJa": "ヤンキースの最新動向をMLB公式が詳報",
+        "slug": "yankees-no-hitters",
+        "url": "https://www.mlb.com/news/yankees-no-hitters",
+        "contentDate": "2026-12-24T14:45:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "headline-breakout",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Royals no-hitter history",
+        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
+        "slug": "royals-no-hitters",
+        "url": "https://www.mlb.com/news/royals-no-hitters",
+        "contentDate": "2026-12-24T14:35:00Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Tigers no-hitter history",
+        "summaryJa": "タイガースの最新動向をMLB公式が詳報",
+        "slug": "tigers-no-hitters",
+        "url": "https://www.mlb.com/news/tigers-no-hitters",
+        "contentDate": "2026-12-24T14:30:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "headline-breakout",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Guardians no-hitter history",
+        "summaryJa": "ガーディアンズの最新動向をMLB公式が詳報",
+        "slug": "guardians-no-hitters",
+        "url": "https://www.mlb.com/news/guardians-no-hitters",
+        "contentDate": "2026-12-24T14:25:00Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Twins no-hitter history",
+        "summaryJa": "ツインズの最新動向をMLB公式が詳報",
+        "slug": "twins-no-hitters",
+        "url": "https://www.mlb.com/news/twins-no-hitters",
+        "contentDate": "2026-12-24T14:25:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "White Sox no-hitter history",
+        "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
+        "slug": "white-sox-no-hitters",
+        "url": "https://www.mlb.com/news/white-sox-no-hitters",
+        "contentDate": "2026-12-24T14:25:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "These are the most popular Minor Leaguers in each state",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "most-popular-minor-league-players-in-each-state-2026",
@@ -201,6 +823,24 @@
         "taxonomy": [
             "spring-training",
             "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "How mom’s cancer battle has inspired Pirates prospect Andruw Giles",
+        "summaryJa": "パイレーツら注目選手の最新動向",
+        "slug": "how-mom-s-cancer-battle-has-inspired-pirates-prospect-andruw-giles",
+        "url": "https://www.mlb.com/news/how-mom-s-cancer-battle-has-inspired-pirates-prospect-andruw-giles",
+        "contentDate": "2026-12-23T16:28:18.856Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "pit-inside-the-pirates"
         ],
         "sourceScopes": [
             "球団公式"
@@ -1254,23 +1894,6 @@
         ]
     },
     {
-        "headline": "250 for 250: Top 10 rivalries",
-        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
-        "slug": "top-rivalries-in-baseball-history",
-        "url": "https://www.mlb.com/news/top-rivalries-in-baseball-history",
-        "contentDate": "2026-12-21T02:45:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Walter Johnson's greatest game brought Washington its first title",
         "summaryJa": "Walter Johnsonの最新動向をMLB公式が詳報",
         "slug": "walter-johnson-on-the-best-game-of-his-career",
@@ -1287,7 +1910,6 @@
             "history-related"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -4747,24 +5369,6 @@
         ]
     },
     {
-        "headline": "Cardinals announce baseball operations staffing additions and promotions",
-        "summaryJa": "カージナルス、メジャー昇格・初出場に関する最新情報",
-        "slug": "cardinals-announce-baseball-operations-staffing-additions-and-promotions",
-        "url": "https://www.mlb.com/news/cardinals-announce-baseball-operations-staffing-additions-and-promotions",
-        "contentDate": "2026-12-11T21:33:14.299Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Rays' 'Week of Giving' concludes with gifts for elementary school teachers",
         "summaryJa": "レイズの最新動向をMLB公式が詳報",
         "slug": "rays-end-week-of-giving-with-elementary-school-trip",
@@ -5355,30 +5959,6 @@
         ]
     },
     {
-        "headline": "The Top 5 debut seasons in Pirates history",
-        "summaryJa": "H.ワグナー（PIT）、メジャー昇格・初出場に関する最新情報",
-        "slug": "pirates-best-debut-seasons",
-        "url": "https://www.mlb.com/news/pirates-best-debut-seasons",
-        "contentDate": "2026-12-10T18:17:00Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [
-            123784,
-            124319,
-            114789,
-            124364,
-            114989
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 5 debut seasons in Reds history",
         "summaryJa": "Frank Robinson（CIN）、メジャー昇格・初出場に関する最新情報",
         "slug": "reds-best-debut-seasons",
@@ -5873,30 +6453,6 @@
         ]
     },
     {
-        "headline": "Top 5 debut seasons in Yankees history",
-        "summaryJa": "Babe Ruth（NYY）、メジャー昇格・初出場に関する最新情報",
-        "slug": "yankees-best-debut-seasons",
-        "url": "https://www.mlb.com/news/yankees-best-debut-seasons",
-        "contentDate": "2026-12-10T14:24:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            121578,
-            116439,
-            113376,
-            116334,
-            118287
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Launch point: Best debut seasons for Astros",
         "summaryJa": "R.クレメンス（HOU）、メジャー昇格・初出場に関する最新情報",
         "slug": "astros-best-debut-seasons",
@@ -6017,25 +6573,6 @@
         ]
     },
     {
-        "headline": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
-        "summaryJa": "レッドソックス、メジャー昇格・初出場に関する最新情報",
-        "slug": "billy-rohr-red-sox-dies",
-        "url": "https://www.mlb.com/news/billy-rohr-red-sox-dies",
-        "contentDate": "2026-12-10T01:19:00Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "obituary",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
         "summaryJa": "M.ノール（CLE）の移籍・契約に関する最新情報",
         "slug": "guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
@@ -6136,26 +6673,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "McClendon’s base-stealing ejection an epic part of Pirates lore",
-        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
-        "slug": "lloyd-mcclendon-ejected-took-first-base-bag-with-him-in-2001",
-        "url": "https://www.mlb.com/news/lloyd-mcclendon-ejected-took-first-base-bag-with-him-in-2001",
-        "contentDate": "2026-12-09T22:49:30.149Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen",
-            "ejection"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6445,25 +6962,6 @@
         ]
     },
     {
-        "headline": "Flying bags, ump bumps, midgame naps: The Reds' wildest ejections",
-        "summaryJa": "レッズの最新動向をMLB公式が詳報",
-        "slug": "reds-most-memorable-ejections",
-        "url": "https://www.mlb.com/news/reds-most-memorable-ejections",
-        "contentDate": "2026-12-08T19:41:06.216Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Scott Miller posthumously honored with BBWAA Career Excellence Award",
         "summaryJa": "MLBの最新情報、勝利を呼び込む活躍",
         "slug": "scott-miller-wins-bbwaa-career-excellence-award",
@@ -6494,28 +6992,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "11 moments that got Moose to Cooperstown",
-        "summaryJa": "M.ムッシーナ（NYY）の最新動向をMLB公式が詳報",
-        "slug": "mike-mussina-s-top-moments-c303002702",
-        "url": "https://www.mlb.com/news/mike-mussina-s-top-moments-c303002702",
-        "contentDate": "2026-12-08T13:46:00Z",
-        "teamIds": [
-            147,
-            110
-        ],
-        "playerIds": [
-            119608
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6572,47 +7048,6 @@
         "taxonomy": [
             "apple-news",
             "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Rays kick off 'Week of Giving' by building playhouses for Habitat for Humanity homeowners",
-        "summaryJa": "レイズの最新動向をMLB公式が詳報",
-        "slug": "rays-habitat-for-humanity-annual-week-of-giving",
-        "url": "https://www.mlb.com/news/rays-habitat-for-humanity-annual-week-of-giving",
-        "contentDate": "2026-12-07T23:19:02.751Z",
-        "teamIds": [
-            139
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Inside the Rockies' history drafting ... quarterbacks?",
-        "summaryJa": "T.ヘルトン（COL）の最新動向をMLB公式が詳報",
-        "slug": "quarterbacks-drafted-by-rockies",
-        "url": "https://www.mlb.com/news/quarterbacks-drafted-by-rockies",
-        "contentDate": "2026-12-07T19:43:47.593Z",
-        "teamIds": [
-            115
-        ],
-        "playerIds": [
-            115732,
-            592621,
-            452234
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6752,43 +7187,6 @@
         ]
     },
     {
-        "headline": "5 best catchers in Marlins history",
-        "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
-        "slug": "marlins-catchers-all-time-best",
-        "url": "https://www.mlb.com/news/marlins-catchers-all-time-best",
-        "contentDate": "2026-12-07T17:04:00Z",
-        "teamIds": [
-            146
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Tigers' Top 5 catchers: Beck's take",
-        "summaryJa": "タイガースら注目選手の最新動向",
-        "slug": "tigers-catchers-five-all-time-best",
-        "url": "https://www.mlb.com/news/tigers-catchers-five-all-time-best",
-        "contentDate": "2026-12-07T17:02:00Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The top 5 catchers in Royals history",
         "summaryJa": "ロイヤルズら注目選手の最新動向",
         "slug": "royals-catchers-all-time-ranking",
@@ -6796,24 +7194,6 @@
         "contentDate": "2026-12-07T17:02:00Z",
         "teamIds": [
             118
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Who are the Twins' top 5 catchers in franchise history?",
-        "summaryJa": "ツインズら注目選手の最新動向",
-        "slug": "twins-catchers-five-all-time-best",
-        "url": "https://www.mlb.com/news/twins-catchers-five-all-time-best",
-        "contentDate": "2026-12-07T17:01:00Z",
-        "teamIds": [
-            142
         ],
         "playerIds": [],
         "gamePks": [],
@@ -6902,30 +7282,6 @@
         ]
     },
     {
-        "headline": "Baker, who won long-awaited championship with Astros, earns HOF selection",
-        "summaryJa": "D.ベイカー Jr.（HOU）、勝利を呼び込む活躍",
-        "slug": "dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
-        "url": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
-        "contentDate": "2026-12-07T03:13:59.166Z",
-        "teamIds": [
-            117,
-            120,
-            137,
-            112
-        ],
-        "playerIds": [
-            110481
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-hall-of-fame",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Four-time World Series champ Bochy earns spot in Cooperstown",
         "summaryJa": "ジャイアンツの最新動向をMLB公式が詳報",
         "slug": "bruce-bochy-elected-to-national-baseball-hall-of-fame",
@@ -6964,29 +7320,6 @@
         ]
     },
     {
-        "headline": "On one glorious day, the Angels got a slam, a cycle and 21 runs",
-        "summaryJa": "J.ダバノン（LAA）、勝利を呼び込む活躍",
-        "slug": "angels-win-21-6-in-2004-jeff-davanon-cycle-jose-molina-grand-slam",
-        "url": "https://www.mlb.com/news/angels-win-21-6-in-2004-jeff-davanon-cycle-jose-molina-grand-slam",
-        "contentDate": "2026-12-06T21:07:00Z",
-        "teamIds": [
-            108
-        ],
-        "playerIds": [
-            237800,
-            150040
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news",
-            "cycle"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Here is every Cy Young Award winner in D-backs history",
         "summaryJa": "B.ウェブ（AZ）の最新動向をMLB公式が詳報",
         "slug": "cy-young-award-winners-in-d-backs-history",
@@ -6999,43 +7332,6 @@
             425630,
             116615
         ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "'Holy Toledo!' These are the best broadcasters in A’s history",
-        "summaryJa": "アスレチックスの最新動向をMLB公式が詳報",
-        "slug": "top-broadcasters-athletics-history",
-        "url": "https://www.mlb.com/news/top-broadcasters-athletics-history",
-        "contentDate": "2026-12-04T20:54:14.498Z",
-        "teamIds": [
-            133
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Why Gaston, greatest manager in Blue Jays history, is worthy of HOF",
-        "summaryJa": "ブルージェイズを巡る注目点をMLB公式が分析",
-        "slug": "cito-gaston-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/cito-gaston-hall-of-fame-case",
-        "contentDate": "2026-12-04T20:37:37.615Z",
-        "teamIds": [
-            141
-        ],
-        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "apple-news",
@@ -7112,24 +7408,6 @@
         ]
     },
     {
-        "headline": "Best Mariners to wear each uniform number",
-        "summaryJa": "マリナーズの最新動向をMLB公式が詳報",
-        "slug": "best-mariners-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-mariners-players-by-uniform-number",
-        "contentDate": "2026-11-06T22:00:00Z",
-        "teamIds": [
-            136
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Here are our top 5 moments in American Family Field history",
         "summaryJa": "ブルワーズら注目選手の最新動向",
         "slug": "miller-park-american-family-field-top-moments",
@@ -7148,43 +7426,6 @@
         ]
     },
     {
-        "headline": "Best Crew player to wear each uni number",
-        "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
-        "slug": "best-brewers-players-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-brewers-players-by-uniform-number",
-        "contentDate": "2026-11-03T22:35:00Z",
-        "teamIds": [
-            158
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Best Padres player to wear each uni number",
-        "summaryJa": "パドレスの最新動向をMLB公式が詳報",
-        "slug": "best-padres-player-by-uniform-number",
-        "url": "https://www.mlb.com/news/best-padres-player-by-uniform-number",
-        "contentDate": "2026-11-03T17:30:00Z",
-        "teamIds": [
-            135
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Which franchise legend could be next to join Blue Jays' Hall of Excellence?",
         "summaryJa": "ブルージェイズの最新動向をMLB公式が詳報",
         "slug": "blue-jays-legends-who-could-join-hall-of-excellence",
@@ -7197,24 +7438,6 @@
         "gamePks": [],
         "taxonomy": [
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The 6 best moments in Chase Field history",
-        "summaryJa": "ダイヤモンドバックスの最新動向をMLB公式が詳報",
-        "slug": "chase-field-best-moments",
-        "url": "https://www.mlb.com/news/chase-field-best-moments",
-        "contentDate": "2026-01-18T03:08:00Z",
-        "teamIds": [
-            109
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
