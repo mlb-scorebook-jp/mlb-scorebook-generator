@@ -2,6 +2,99 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Rickey: The ultimate Christmas gift",
+        "summaryJa": "R.ヘンダーソンの最新動向をMLB公式が詳報",
+        "slug": "rickey-henderson-ultimate-christmas-gift",
+        "url": "https://www.mlb.com/news/rickey-henderson-ultimate-christmas-gift",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [
+            115749
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Christmas",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-on-christmas-december-25",
+        "url": "https://www.mlb.com/news/baseball-birthdays-on-christmas-december-25",
+        "contentDate": "2026-12-25T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Christy Mathewson in pictures",
+        "summaryJa": "Christy Mathewsonの最新動向をMLB公式が詳報",
+        "slug": "christy-mathewson-in-pictures",
+        "url": "https://www.mlb.com/news/christy-mathewson-in-pictures",
+        "contentDate": "2026-12-25T04:01:00Z",
+        "teamIds": [],
+        "playerIds": [
+            118422
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "history",
+            "history-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Here's one stat from each farm system that caught our eye in 2026",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "best-prospect-stat-from-each-mlb-farm-system-2026",
+        "url": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
+        "contentDate": "2026-12-25T04:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "minor-league-baseball",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
+        "summaryJa": "Jackie Robinson（LAD）の最新動向をMLB公式が詳報",
+        "slug": "clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
+        "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
+        "contentDate": "2026-12-25T00:03:00Z",
+        "teamIds": [
+            119,
+            134
+        ],
+        "playerIds": [
+            121314,
+            112391
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Reds sign 3 pitchers to Minor League deals",
         "summaryJa": "A.チェイフィン（CIN）の移籍・契約に関する最新情報",
         "slug": "reds-sign-pitchers-to-minor-league-contracts",
@@ -674,29 +767,6 @@
         ]
     },
     {
-        "headline": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
-        "summaryJa": "Jackie Robinson（LAD）の最新動向をMLB公式が詳報",
-        "slug": "clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-        "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-        "contentDate": "2026-12-24T04:33:00Z",
-        "teamIds": [
-            119,
-            134
-        ],
-        "playerIds": [
-            121314,
-            112391
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "50-stories-50-states"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "The All-Holiday team of your dreams",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "baseball-players-with-holiday-names",
@@ -1068,26 +1138,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Retired players talk post-playing transition during mental health panel",
-        "summaryJa": "J.アレンシービアの最新動向をMLB公式が詳報",
-        "slug": "j-p-arencibia-kevin-pillar-travis-snider-mental-health-panel",
-        "url": "https://www.mlb.com/news/j-p-arencibia-kevin-pillar-travis-snider-mental-health-panel",
-        "contentDate": "2026-12-21T22:14:28.311Z",
-        "teamIds": [],
-        "playerIds": [
-            450317,
-            607680,
-            501983
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1784,22 +1834,6 @@
         ]
     },
     {
-        "headline": "The best second baseman in every team's history",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "best-all-time-second-baseman-for-every-mlb-team",
-        "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
-        "contentDate": "2026-12-21T15:51:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "City Park Project offers vast improvements for Pirates fans, Bradenton area",
         "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
         "slug": "city-park-project-offers-vast-improvements-for-pirates-fans-bradenton-area",
@@ -1848,22 +1882,6 @@
         ]
     },
     {
-        "headline": "Former players open up about mental health in MLB Network special",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-network-in-the-open-mental-health-special",
-        "url": "https://www.mlb.com/news/mlb-network-in-the-open-mental-health-special",
-        "contentDate": "2026-12-21T02:49:20.3Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
         "summaryJa": "P.サンドバルら注目選手の最新動向",
         "slug": "top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
@@ -1889,7 +1907,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1930,7 +1947,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -7484,6 +7500,20 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Best gift each team has ever received",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "best-gift-for-every-mlb-team",
+        "url": "https://www.mlb.com/news/best-gift-for-every-mlb-team",
+        "contentDate": "2023-12-25T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
