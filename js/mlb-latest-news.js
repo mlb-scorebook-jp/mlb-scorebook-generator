@@ -57,25 +57,6 @@
         ]
     },
     {
-        "headline": "Every MLB team's most recent no-hitter",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "every-mlb-team-s-last-no-hitter-c276325568",
-        "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
-        "contentDate": "2026-12-26T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rare-feat",
-            "evergreen",
-            "no-hitter",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "The best baseball players born on Dec. 26",
         "summaryJa": "Ozzie Smith（STL）の最新動向をMLB公式が詳報",
         "slug": "baseball-birthdays-for-december-26",
@@ -106,6 +87,25 @@
         ]
     },
     {
+        "headline": "Every MLB team's most recent no-hitter",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "every-mlb-team-s-last-no-hitter-c276325568",
+        "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rare-feat",
+            "evergreen",
+            "no-hitter",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "10 moments that defined Carlton Fisk's career",
         "summaryJa": "Carlton Fisk（BOS）の最新動向をMLB公式が詳報",
         "slug": "carlton-fisk-greatest-moments",
@@ -123,7 +123,8 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB"
+            "MLB",
+            "球団公式"
         ]
     },
     {
@@ -5504,22 +5505,6 @@
         ]
     },
     {
-        "headline": "Cards release statement on 2027 Cardinals Caravan",
-        "summaryJa": "カージナルスの最新動向をMLB公式が詳報",
-        "slug": "cardinals-cancel-2027-cardinals-caravan",
-        "url": "https://www.mlb.com/news/cardinals-cancel-2027-cardinals-caravan",
-        "contentDate": "2026-12-11T20:39:38.79Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "All of the Hall of Famers who played for the Braves -- including the Babe",
         "summaryJa": "ブレーブスの最新動向をMLB公式が詳報",
         "slug": "hall-of-famers-who-have-played-for-the-braves",
@@ -6456,30 +6441,6 @@
         ]
     },
     {
-        "headline": "Boston's finest: Best Sox debut seasons",
-        "summaryJa": "Ted Williams（BOS）、メジャー昇格・初出場に関する最新情報",
-        "slug": "red-sox-best-debut-seasons",
-        "url": "https://www.mlb.com/news/red-sox-best-debut-seasons",
-        "contentDate": "2026-12-10T14:26:00Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [
-            124341,
-            118040,
-            114596,
-            121811,
-            502110
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Launch point: Best debut seasons for Astros",
         "summaryJa": "R.クレメンス（HOU）、メジャー昇格・初出場に関する最新情報",
         "slug": "astros-best-debut-seasons",
@@ -7050,24 +7011,6 @@
         ]
     },
     {
-        "headline": "White Sox Top 5 catchers: Merkin's take",
-        "summaryJa": "ホワイトソックスら注目選手の最新動向",
-        "slug": "white-sox-catchers-all-time-ranking",
-        "url": "https://www.mlb.com/news/white-sox-catchers-all-time-ranking",
-        "contentDate": "2026-12-07T17:00:00Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The Brewers' top five catchers",
         "summaryJa": "J.ルクロイ（MIL）ら注目選手の最新動向",
         "slug": "brewers-catchers-all-time-ranking",
@@ -7198,7 +7141,8 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB"
+            "MLB",
+            "球団公式"
         ]
     },
     {
