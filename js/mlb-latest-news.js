@@ -2,6 +2,164 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "One cool stat for every player on HOF ballot",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "hall-of-fame-nominees-fun-facts-and-statistics",
+        "url": "https://www.mlb.com/news/hall-of-fame-nominees-fun-facts-and-statistics",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Let the inspirational Jim Abbott explain 'what my little hand has taught me'",
+        "summaryJa": "J.アボット（NYY）を巡る注目点をMLB公式が分析",
+        "slug": "jim-abbott-looks-back-at-inspirational-career",
+        "url": "https://www.mlb.com/news/jim-abbott-looks-back-at-inspirational-career",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [
+            147,
+            108
+        ],
+        "playerIds": [
+            110009
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "50-stories-50-states",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The 'Curse of the Bambino,' explained",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "curse-of-the-bambino",
+        "url": "https://www.mlb.com/news/curse-of-the-bambino",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Every MLB team's most recent no-hitter",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "every-mlb-team-s-last-no-hitter-c276325568",
+        "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rare-feat",
+            "evergreen",
+            "no-hitter",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 26",
+        "summaryJa": "Ozzie Smith（STL）の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-26",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-26",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [
+            138,
+            135,
+            111,
+            145,
+            147,
+            114,
+            137
+        ],
+        "playerIds": [
+            122439,
+            114182,
+            112180,
+            119121
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "10 moments that defined Carlton Fisk's career",
+        "summaryJa": "Carlton Fisk（BOS）の最新動向をMLB公式が詳報",
+        "slug": "carlton-fisk-greatest-moments",
+        "url": "https://www.mlb.com/news/carlton-fisk-greatest-moments",
+        "contentDate": "2026-12-26T05:00:00Z",
+        "teamIds": [
+            111,
+            145
+        ],
+        "playerIds": [
+            114182
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "250 for 250: Top 10 bloopers",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "best-bloopers-in-baseball-history",
+        "url": "https://www.mlb.com/news/best-bloopers-in-baseball-history",
+        "contentDate": "2026-12-26T04:22:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Baseball wives share keys to business success at MLBPAA summit",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlbpaa-annual-summit-panel-working-baseball-wives",
+        "url": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
+        "contentDate": "2026-12-26T00:05:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Marlins bring holiday cheer to South Florida families",
         "summaryJa": "マーリンズの最新動向をMLB公式が詳報",
         "slug": "marlins-neighbors-4-neighbors-holiday-gift-delivery-2026",
@@ -17,6 +175,7 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -340,25 +499,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Every MLB team's most recent no-hitter",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "every-mlb-team-s-last-no-hitter-c276325568",
-        "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
-        "contentDate": "2026-12-24T16:18:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rare-feat",
-            "evergreen",
-            "no-hitter",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1054,23 +1194,6 @@
         ]
     },
     {
-        "headline": "250 for 250: Top 10 in-stadium traditions",
-        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
-        "slug": "top-in-stadium-traditions-in-baseball-history",
-        "url": "https://www.mlb.com/news/top-in-stadium-traditions-in-baseball-history",
-        "contentDate": "2026-12-23T04:24:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rankings",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "A shortened career should not exclude Wright from HOF candidacy",
         "summaryJa": "D.ライト（NYM）の最新動向をMLB公式が詳報",
         "slug": "david-wright-is-a-legitimate-hall-of-fame-candidate",
@@ -1088,7 +1211,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1109,7 +1231,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1130,44 +1251,7 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "How Chicago's 'Take Me Out to the Ballgame' tradition has stood the test of time",
-        "summaryJa": "カブスを巡る注目点をMLB公式が分析",
-        "slug": "why-cubs-fans-sing-take-me-out-to-the-ballgame",
-        "url": "https://www.mlb.com/news/why-cubs-fans-sing-take-me-out-to-the-ballgame",
-        "contentDate": "2026-12-22T03:05:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "50-stories-50-states"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "250 for 250: Top 10 bigger-than-sports moments",
-        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
-        "slug": "top-bigger-than-sports-moments-in-baseball-history",
-        "url": "https://www.mlb.com/news/top-bigger-than-sports-moments-in-baseball-history",
-        "contentDate": "2026-12-22T03:04:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -1189,12 +1273,11 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
     {
-        "headline": "7 farm systems that made the biggest strides in 2026",
+        "headline": "Angels boast one of game's most improved farm systems",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "mlb-most-improved-farm-systems-2026",
         "url": "https://www.mlb.com/news/mlb-most-improved-farm-systems-2026",
@@ -1207,7 +1290,6 @@
             "mlb-top-prospects"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1918,20 +2000,6 @@
         "taxonomy": [],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Wonder what Ebbets Field would look like today? Here’s one take",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday",
-        "url": "https://www.mlb.com/news/mlb-and-marvel-bring-ebbets-field-to-life-in-avengers-doomsday",
-        "contentDate": "2026-12-21T14:57:16.18Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -7111,6 +7179,26 @@
         "taxonomy": [],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Wizardry: Ozzie Smith's top 10 career moments",
+        "summaryJa": "Ozzie Smith（STL）ら注目選手の最新動向",
+        "slug": "ozzie-smith-top-moments",
+        "url": "https://www.mlb.com/news/ozzie-smith-top-moments",
+        "contentDate": "2026-11-20T19:00:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [
+            122439
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
