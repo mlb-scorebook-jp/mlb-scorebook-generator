@@ -2,6 +2,39 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Marlins prospect Montero passes away in motorcycle accident",
+        "summaryJa": "マーリンズら注目選手の最新動向",
+        "slug": "marlins-prospect-pedro-montero-dies",
+        "url": "https://www.mlb.com/news/marlins-prospect-pedro-montero-dies",
+        "contentDate": "2026-12-27T21:56:31.665Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are the breakout prospects of the year -- one for each team",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "one-breakout-prospect-from-each-mlb-club-2026",
+        "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
+        "contentDate": "2026-12-27T20:38:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-top-prospects",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "They own baseball's longest winning streak. The story doesn't end there",
         "summaryJa": "MLBの最新情報、記録達成の最新情報",
         "slug": "salt-lake-city-trappers-winning-streak-record",
@@ -4168,45 +4201,6 @@
         ]
     },
     {
-        "headline": "Philly phone tag: Rose passes Musial in '81, then chats up Reagan",
-        "summaryJa": "P.ローズ（PHI）、記録達成の最新情報",
-        "slug": "when-pete-rose-set-nl-hits-record",
-        "url": "https://www.mlb.com/news/when-pete-rose-set-nl-hits-record",
-        "contentDate": "2026-12-14T21:19:15.08Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            121454
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Pirates Insider: Blown hamstring offers fascinating perspective on injuries",
-        "summaryJa": "パイレーツの負傷状況をMLB公式が詳報",
-        "slug": "pirates-insider-blown-hamstring-offers-fascinating-perspective-on-injuries",
-        "url": "https://www.mlb.com/news/pirates-insider-blown-hamstring-offers-fascinating-perspective-on-injuries",
-        "contentDate": "2026-12-14T20:49:30.565Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "pit-inside-the-pirates"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Every Pirates player to earn NL MVP Award",
         "summaryJa": "P.ウェイナー（PIT）、勝利を呼び込む活躍",
         "slug": "pirates-players-to-win-mvp-award",
@@ -4228,27 +4222,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
-        "summaryJa": "M.カーペンター（STL）の最新動向をMLB公式が詳報",
-        "slug": "matt-carpenter-salsa-hot-streak-cardinals",
-        "url": "https://www.mlb.com/news/matt-carpenter-salsa-hot-streak-cardinals",
-        "contentDate": "2026-12-14T19:35:28.463Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [
-            572761
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5898,66 +5871,6 @@
         ]
     },
     {
-        "headline": "Ethan Wilson honored with Fishel Award for PR excellence",
-        "summaryJa": "メッツの最新動向をMLB公式が詳報",
-        "slug": "ethan-wilson-receives-fishel-award",
-        "url": "https://www.mlb.com/news/ethan-wilson-receives-fishel-award",
-        "contentDate": "2026-12-10T22:51:08.586Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Mariners' Top 5 catchers",
-        "summaryJa": "マリナーズら注目選手の最新動向",
-        "slug": "mariners-catchers-all-time-rankings",
-        "url": "https://www.mlb.com/news/mariners-catchers-all-time-rankings",
-        "contentDate": "2026-12-10T22:50:00Z",
-        "teamIds": [
-            136
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "A roster for the ages: The stories behind the Twins' statues",
-        "summaryJa": "J.マウアー（MIN）の最新動向をMLB公式が詳報",
-        "slug": "minnesota-twins-target-field-statues",
-        "url": "https://www.mlb.com/news/minnesota-twins-target-field-statues",
-        "contentDate": "2026-12-10T19:59:17.558Z",
-        "teamIds": [
-            142
-        ],
-        "playerIds": [
-            408045,
-            116946,
-            116243,
-            119980,
-            120790,
-            117051,
-            111986
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Free baseball: The longest games in O's history",
         "summaryJa": "オリオールズの最新動向をMLB公式が詳報",
         "slug": "longest-games-in-orioles-history",
@@ -6009,35 +5922,6 @@
             282332,
             115979,
             461334
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "These five debuts were best in Cubs history",
-        "summaryJa": "Ed Reulbach（CHC）、メジャー昇格・初出場に関する最新情報",
-        "slug": "cubs-best-debut-seasons",
-        "url": "https://www.mlb.com/news/cubs-best-debut-seasons",
-        "contentDate": "2026-12-10T18:18:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [
-            121087,
-            116156,
-            592178,
-            113151,
-            122996,
-            134268,
-            119374,
-            124412,
-            123535,
-            120128
         ],
         "gamePks": [],
         "taxonomy": [
@@ -6107,24 +5991,6 @@
             457706,
             805808
         ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The best debut seasons in Royals history",
-        "summaryJa": "ロイヤルズ、メジャー昇格・初出場に関する最新情報",
-        "slug": "royals-best-debut-seasons",
-        "url": "https://www.mlb.com/news/royals-best-debut-seasons",
-        "contentDate": "2026-12-10T17:54:00Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
@@ -6560,49 +6426,6 @@
         ]
     },
     {
-        "headline": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
-        "summaryJa": "M.ノール（CLE）の移籍・契約に関する最新情報",
-        "slug": "guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
-        "url": "https://www.mlb.com/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
-        "contentDate": "2026-12-10T00:09:37.548Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [
-            681077,
-            814193
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "mlb-top-prospects",
-            "transactions",
-            "minor-league-baseball"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "One and done: 5 best years from players who were LA Dodgers for a single season",
-        "summaryJa": "ドジャースの最新動向をMLB公式が詳報",
-        "slug": "best-seasons-by-players-who-played-one-season-with-los-angeles-dodgers",
-        "url": "https://www.mlb.com/news/best-seasons-by-players-who-played-one-season-with-los-angeles-dodgers",
-        "contentDate": "2026-12-09T23:55:33.951Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Rockies take RHP Messinger, 3 others in Minors phase of Rule 5 Draft",
         "summaryJa": "Zach Messinger（COL）の最新動向をMLB公式が詳報",
         "slug": "rockies-select-zach-messinger-in-minor-league-rule-5-draft",
@@ -6659,24 +6482,6 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "When baseball stayed: Remembering the Florida Marlins' debut",
-        "summaryJa": "マーリンズ、メジャー昇格・初出場に関する最新情報",
-        "slug": "remembering-the-marlins-first-game",
-        "url": "https://www.mlb.com/news/remembering-the-marlins-first-game",
-        "contentDate": "2026-12-09T22:13:47.02Z",
-        "teamIds": [
-            146
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
             "apple-news"
         ],
         "sourceScopes": [
@@ -6741,28 +6546,6 @@
         ]
     },
     {
-        "headline": "Remembering Soriano's historic 40-40 season with the Nats",
-        "summaryJa": "A.ソリアーノ（WSH）の最新動向をMLB公式が詳報",
-        "slug": "alfonso-soriano-nationals-40-40-season-2006",
-        "url": "https://www.mlb.com/news/alfonso-soriano-nationals-40-40-season-2006",
-        "contentDate": "2026-12-09T18:05:46.435Z",
-        "teamIds": [
-            120
-        ],
-        "playerIds": [
-            150093
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen",
-            "stolen-base"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Where will 2026's Top 10 Draft picks start next season? Experts weigh in",
         "summaryJa": "Roch Cholowskyの移籍・契約に関する最新情報",
         "slug": "potential-opening-day-assignments-2026-draft-picks",
@@ -6786,46 +6569,6 @@
             "apple-news",
             "mlb-top-prospects",
             "mlb-draft"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Crawford's greatest feat of speed: A mind-boggling 6 steals in 1 game",
-        "summaryJa": "C.クロフォード（TB）の最新動向をMLB公式が詳報",
-        "slug": "carl-crawford-steals-six-bases-in-one-game",
-        "url": "https://www.mlb.com/news/carl-crawford-steals-six-bases-in-one-game",
-        "contentDate": "2026-12-09T13:51:59.38Z",
-        "teamIds": [
-            139
-        ],
-        "playerIds": [
-            408307
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Cue the dramatics: Remembering the best walk-off HRs in Rockies history",
-        "summaryJa": "ロッキーズ、サヨナラ勝利の主役に",
-        "slug": "best-walk-off-home-runs-in-rockies-history",
-        "url": "https://www.mlb.com/news/best-walk-off-home-runs-in-rockies-history",
-        "contentDate": "2026-12-09T02:27:24.331Z",
-        "teamIds": [
-            115
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6892,67 +6635,11 @@
         ]
     },
     {
-        "headline": "What will it take to get Delgado to Cooperstown?",
-        "summaryJa": "C.デルガード（TOR）の最新動向をMLB公式が詳報",
-        "slug": "carlos-delgado-case-for-hall-of-fame",
-        "url": "https://www.mlb.com/news/carlos-delgado-case-for-hall-of-fame",
-        "contentDate": "2026-12-08T22:46:16.65Z",
-        "teamIds": [
-            141
-        ],
-        "playerIds": [
-            113232
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Reds Youth Academy community standout honored at World Series",
-        "summaryJa": "レッズの最新動向をMLB公式が詳報",
-        "slug": "da-nyiah-shamel-honored-at-world-series-reds-youth-academy",
-        "url": "https://www.mlb.com/news/da-nyiah-shamel-honored-at-world-series-reds-youth-academy",
-        "contentDate": "2026-12-08T21:29:16.091Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "community"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Scott Miller posthumously honored with BBWAA Career Excellence Award",
         "summaryJa": "MLBの最新情報、勝利を呼び込む活躍",
         "slug": "scott-miller-wins-bbwaa-career-excellence-award",
         "url": "https://www.mlb.com/news/scott-miller-wins-bbwaa-career-excellence-award",
         "contentDate": "2026-12-08T18:34:31.854Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Warriors coach Kerr shouts out Baker, Bochy for HOF nods",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "steve-kerr-congratulates-dusty-baker-bruce-bochy-on-hall-of-fame-selection",
-        "url": "https://www.mlb.com/news/steve-kerr-congratulates-dusty-baker-bruce-bochy-on-hall-of-fame-selection",
-        "contentDate": "2026-12-08T02:26:28.372Z",
         "teamIds": [],
         "playerIds": [],
         "gamePks": [],
@@ -7022,24 +6709,6 @@
         ]
     },
     {
-        "headline": "World champ Brewers again named Baseball America's Organization of the Year",
-        "summaryJa": "ブルワーズの最新動向をMLB公式が詳報",
-        "slug": "brewers-named-organization-of-the-year-by-baseball-america",
-        "url": "https://www.mlb.com/news/brewers-named-organization-of-the-year-by-baseball-america",
-        "contentDate": "2026-12-07T17:18:08.847Z",
-        "teamIds": [
-            158
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The Brewers' top five catchers",
         "summaryJa": "J.ルクロイ（MIL）ら注目選手の最新動向",
         "slug": "brewers-catchers-all-time-ranking",
@@ -7061,26 +6730,6 @@
         ]
     },
     {
-        "headline": "Legendary track record has Bochy set for just due in Cooperstown",
-        "summaryJa": "ジャイアンツ、記録達成の最新情報",
-        "slug": "bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
-        "url": "https://www.mlb.com/news/bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
-        "contentDate": "2026-12-07T15:05:16.207Z",
-        "teamIds": [
-            137,
-            140,
-            135
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Four-time World Series champ Bochy earns spot in Cooperstown",
         "summaryJa": "ジャイアンツの最新動向をMLB公式が詳報",
         "slug": "bruce-bochy-elected-to-national-baseball-hall-of-fame",
@@ -7096,28 +6745,6 @@
         "taxonomy": [
             "apple-news",
             "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Here is every Cy Young Award winner in D-backs history",
-        "summaryJa": "B.ウェブ（AZ）の最新動向をMLB公式が詳報",
-        "slug": "cy-young-award-winners-in-d-backs-history",
-        "url": "https://www.mlb.com/news/cy-young-award-winners-in-d-backs-history",
-        "contentDate": "2026-12-05T00:28:52.663Z",
-        "teamIds": [
-            109
-        ],
-        "playerIds": [
-            425630,
-            116615
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
