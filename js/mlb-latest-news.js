@@ -2,6 +2,114 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "They own baseball's longest winning streak. The story doesn't end there",
+        "summaryJa": "MLBの最新情報、記録達成の最新情報",
+        "slug": "salt-lake-city-trappers-winning-streak-record",
+        "url": "https://www.mlb.com/news/featured/salt-lake-city-trappers-winning-streak-record",
+        "contentDate": "2026-12-27T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "long-form",
+            "offbeat"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "5 reasons Dustin Pedroia belongs in the Hall of Fame",
+        "summaryJa": "D.ペドロイア（BOS）の最新動向をMLB公式が詳報",
+        "slug": "dustin-pedroia-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
+        "contentDate": "2026-12-27T05:00:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            456030
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The New Mexico gas station owner who once was home run king",
+        "summaryJa": "MLBの最新情報、本塁打で存在感",
+        "slug": "joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
+        "url": "https://www.mlb.com/news/joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
+        "contentDate": "2026-12-27T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "history",
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The little-known legend of Spottswood Poles",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "the-story-of-spottswood-poles",
+        "url": "https://www.mlb.com/news/the-story-of-spottswood-poles",
+        "contentDate": "2026-12-27T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Hamels' 10 most memorable moments",
+        "summaryJa": "C.ハメルズ（PHI）の最新動向をMLB公式が詳報",
+        "slug": "cole-hamels-top-career-moments",
+        "url": "https://www.mlb.com/news/cole-hamels-top-career-moments",
+        "contentDate": "2026-12-27T05:00:00Z",
+        "teamIds": [
+            143,
+            140,
+            112
+        ],
+        "playerIds": [
+            430935
+        ],
+        "gamePks": [],
+        "taxonomy": [],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 27",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-27",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-27",
+        "contentDate": "2026-12-27T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "One cool stat for every player on HOF ballot",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "hall-of-fame-nominees-fun-facts-and-statistics",
@@ -51,36 +159,6 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 26",
-        "summaryJa": "Ozzie Smith（STL）の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-26",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-26",
-        "contentDate": "2026-12-26T05:00:00Z",
-        "teamIds": [
-            138,
-            135,
-            111,
-            145,
-            147,
-            114,
-            137
-        ],
-        "playerIds": [
-            122439,
-            114182,
-            112180,
-            119121
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "birthdays-related"
         ],
         "sourceScopes": [
             "MLB"
@@ -228,22 +306,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Christmas",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-on-christmas-december-25",
-        "url": "https://www.mlb.com/news/baseball-birthdays-on-christmas-december-25",
-        "contentDate": "2026-12-25T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -945,22 +1007,6 @@
         ]
     },
     {
-        "headline": "Best baseball players born on Christmas Eve",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-christmas-eve-december-24",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-christmas-eve-december-24",
-        "contentDate": "2026-12-24T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "The All-Holiday team of your dreams",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "baseball-players-with-holiday-names",
@@ -1014,7 +1060,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1128,7 +1173,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1165,7 +1209,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -4186,20 +4229,6 @@
             "evergreen",
             "apple-news"
         ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Community heroes honored at annual Phillies Charities, Inc. holiday reception",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
-        "url": "https://www.mlb.com/news/featured/community-heroes-honored-at-annual-phillies-charities-inc-holiday-reception",
-        "contentDate": "2026-12-14T20:31:26.927Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
         "sourceScopes": [
             "球団公式"
         ]
