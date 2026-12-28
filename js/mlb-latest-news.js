@@ -2,6 +2,254 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Here are the best 3B in history, team by team",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "best-all-time-third-baseman-for-every-mlb-team",
+        "url": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
+        "contentDate": "2026-12-28T15:23:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Orioles' Top 5 third basemen of all time",
+        "summaryJa": "Brooks Robinson（BAL）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-orioles-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-orioles-history",
+        "contentDate": "2026-12-28T14:38:00Z",
+        "teamIds": [
+            110
+        ],
+        "playerIds": [
+            121301,
+            592518,
+            206551,
+            113183,
+            110682
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Yankees' Top 5 third basemen: Hoch's take",
+        "summaryJa": "S.ブローシャス（NYY）ら注目選手の最新動向",
+        "slug": "yankees-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/yankees-all-time-best-third-basemen",
+        "contentDate": "2026-12-28T14:38:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            111515,
+            111319,
+            119720,
+            121347
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Best Astros third basemen: McTaggart's take",
+        "summaryJa": "A.ブレグマン（HOU）の最新動向をMLB公式が詳報",
+        "slug": "best-third-basemen-in-astros-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-astros-history",
+        "contentDate": "2026-12-28T14:36:00Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [
+            608324,
+            111908,
+            120874,
+            348563,
+            114625
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Angels' Top 5 third basemen: Bollinger's take",
+        "summaryJa": "C.フィギンズ（LAA）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-angels-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-angels-history",
+        "contentDate": "2026-12-28T14:35:00Z",
+        "teamIds": [
+            108
+        ],
+        "playerIds": [
+            408210,
+            136267,
+            113183,
+            116225,
+            117488
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Mariners' Top 5 third basemen",
+        "summaryJa": "K.シーガー（SEA）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-mariners-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-mariners-history",
+        "contentDate": "2026-12-28T14:35:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            572122,
+            134181,
+            111116,
+            120755,
+            110816
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 third basemen in Mets history",
+        "summaryJa": "D.ライト（NYM）ら注目選手の最新動向",
+        "slug": "mets-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/mets-all-time-best-third-basemen",
+        "contentDate": "2026-12-28T14:33:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            431151,
+            116593,
+            123697,
+            114632,
+            111511
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Giants’ Top 5 third basemen: Guardado's take",
+        "summaryJa": "M.ウィリアムズ（SF）ら注目選手の最新動向",
+        "slug": "giants-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/giants-all-time-best-third-basemen",
+        "contentDate": "2026-12-28T14:31:00Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            124326,
+            113312,
+            123285,
+            117793,
+            115554
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "D-backs’ Top 5 third basemen: Gilbert's take",
+        "summaryJa": "J.ラム（AZ）ら注目選手の最新動向",
+        "slug": "d-backs-all-time-top-third-basemen",
+        "url": "https://www.mlb.com/news/d-backs-all-time-top-third-basemen",
+        "contentDate": "2026-12-28T14:30:00Z",
+        "teamIds": [
+            109
+        ],
+        "playerIds": [
+            571875,
+            500871,
+            429710,
+            124326,
+            448602
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Pirates' Top 5 third basemen of all time",
+        "summaryJa": "Pie Traynor（PIT）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-pirates-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-pirates-history",
+        "contentDate": "2026-12-28T14:22:00Z",
+        "teamIds": [
+            134
+        ],
+        "playerIds": [
+            123446,
+            117582,
+            115686,
+            118127,
+            111199
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "salt-lake-city-trappers-player-kidney-transplant-from-batboy",
+        "url": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
+        "contentDate": "2026-12-28T05:46:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-network",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "There will only ever be one Bill 'Spaceman' Lee",
         "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
         "slug": "bill-lee-s-long-strange-career",
@@ -50,23 +298,6 @@
         "taxonomy": [
             "history",
             "history-related",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "salt-lake-city-trappers-player-kidney-transplant-from-batboy",
-        "url": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
-        "contentDate": "2026-12-28T03:48:20.769Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "mlb-network",
             "apple-news"
         ],
         "sourceScopes": [
@@ -4032,24 +4263,6 @@
         ]
     },
     {
-        "headline": "After coordinating giant gifting event, this young Pirates fan wants more",
-        "summaryJa": "パイレーツの最新動向をMLB公式が詳報",
-        "slug": "after-coordinating-giant-gifting-event-this-young-pirates-fan-wants-more",
-        "url": "https://www.mlb.com/news/after-coordinating-giant-gifting-event-this-young-pirates-fan-wants-more",
-        "contentDate": "2026-12-15T21:31:08.189Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "pit-inside-the-pirates"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Rays take big steps toward ballpark groundbreaking",
         "summaryJa": "レイズの最新動向をMLB公式が詳報",
         "slug": "rays-take-steps-toward-breaking-ground-on-new-stadium",
@@ -4345,25 +4558,6 @@
         "taxonomy": [
             "evergreen",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "His curveball was a perfect pitch. Now he's going for perfect pitch on 'The Voice'",
-        "summaryJa": "A.ウェインライトの最新動向をMLB公式が詳報",
-        "slug": "adam-wainwright-the-voice-celebrity-contestant",
-        "url": "https://www.mlb.com/news/adam-wainwright-the-voice-celebrity-contestant",
-        "contentDate": "2026-12-14T16:34:51.206Z",
-        "teamIds": [],
-        "playerIds": [
-            425794
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "offbeat"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5147,24 +5341,6 @@
         ]
     },
     {
-        "headline": "Yankee Stadium becomes Bronx North Pole during annual Winter Wonderland event",
-        "summaryJa": "ヤンキース、記録達成の最新情報",
-        "slug": "yankees-host-17th-annual-winter-wonderland-event",
-        "url": "https://www.mlb.com/news/yankees-host-17th-annual-winter-wonderland-event",
-        "contentDate": "2026-12-12T16:46:42.647Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best moment of Bell's career? A life-changing $1 million grand slam",
         "summaryJa": "J.ベル（AZ）、メジャー昇格・初出場に関する最新情報",
         "slug": "jay-bell-grand-slam-helps-fan-win-contest-promotion",
@@ -5179,25 +5355,6 @@
         "gamePks": [],
         "taxonomy": [
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Looking back on the Royals' annual Salute to the Negro Leagues",
-        "summaryJa": "ロイヤルズの最新動向をMLB公式が詳報",
-        "slug": "history-of-royals-salute-to-negro-leagues",
-        "url": "https://www.mlb.com/news/history-of-royals-salute-to-negro-leagues",
-        "contentDate": "2026-12-12T15:08:51.698Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "negro-leagues"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5558,25 +5715,6 @@
         ]
     },
     {
-        "headline": "How Rocky Colavito somehow became the most popular athlete in South Dakota",
-        "summaryJa": "Rocky Colavitoを巡る注目点をMLB公式が分析",
-        "slug": "why-is-rocky-colavito-most-searched-player-in-south-dakota",
-        "url": "https://www.mlb.com/news/why-is-rocky-colavito-most-searched-player-in-south-dakota",
-        "contentDate": "2026-12-11T20:21:10.612Z",
-        "teamIds": [],
-        "playerIds": [
-            112455
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "offbeat"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Why Jon Lester is a deserving Hall of Fame candidate",
         "summaryJa": "J.レスターを巡る注目点をMLB公式が分析",
         "slug": "why-jon-lester-should-make-the-hall-of-fame",
@@ -5659,27 +5797,6 @@
         ]
     },
     {
-        "headline": "Big Mo prefaced Papi when he capped monster rally with walk-off slam",
-        "summaryJa": "M.ボーン（BOS）、サヨナラ勝利の主役に",
-        "slug": "mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener",
-        "url": "https://www.mlb.com/news/mo-vaughn-hits-walk-off-grand-slam-in-red-sox-1998-home-opener",
-        "contentDate": "2026-12-11T18:33:35.016Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [
-            123678
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Leo Cardenas, 5-time All-Star and Reds Hall of Famer, dies at 87",
         "summaryJa": "Leo Cardenas（CIN）の最新動向をMLB公式が詳報",
         "slug": "leo-cardenas-reds-hall-of-famer-dies",
@@ -5736,27 +5853,6 @@
         "taxonomy": [
             "apple-news",
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Remembering Asdrúbal Cabrera's bat flip -- and season-defining home run",
-        "summaryJa": "A.カブレーラ（NYM）、サヨナラ勝利の主役に",
-        "slug": "asdrubal-cabrera-hits-walk-off-home-run-with-iconic-bat-flip",
-        "url": "https://www.mlb.com/news/asdrubal-cabrera-hits-walk-off-home-run-with-iconic-bat-flip",
-        "contentDate": "2026-12-11T15:58:54.681Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [
-            452678
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6188,30 +6284,6 @@
         ]
     },
     {
-        "headline": "The top 5 debut seasons in Marlins history",
-        "summaryJa": "J.フェルナンデス（MIA）、メジャー昇格・初出場に関する最新情報",
-        "slug": "marlins-best-debut-seasons",
-        "url": "https://www.mlb.com/news/marlins-best-debut-seasons",
-        "contentDate": "2026-12-10T16:05:00Z",
-        "teamIds": [
-            146
-        ],
-        "playerIds": [
-            605228,
-            111554,
-            121358,
-            543829,
-            434670
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 5 debut seasons in Braves history",
         "summaryJa": "G.マダックス（ATL）、メジャー昇格・初出場に関する最新情報",
         "slug": "braves-best-debut-seasons",
@@ -6277,30 +6349,6 @@
         ]
     },
     {
-        "headline": "The Top 5 debut seasons in A's history",
-        "summaryJa": "F.トーマス（ATH）、メジャー昇格・初出場に関する最新情報",
-        "slug": "athletics-best-debut-seasons",
-        "url": "https://www.mlb.com/news/athletics-best-debut-seasons",
-        "contentDate": "2026-12-10T14:47:00Z",
-        "teamIds": [
-            133
-        ],
-        "playerIds": [
-            123245,
-            123767,
-            118743,
-            501981,
-            121386
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 5 debut seasons in Blue Jays history",
         "summaryJa": "J.ドナルドソン（TOR）、メジャー昇格・初出場に関する最新情報",
         "slug": "blue-jays-best-debut-seasons",
@@ -6315,30 +6363,6 @@
             124164,
             119236,
             110183
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 5 debut seasons in Orioles history",
-        "summaryJa": "Frank Robinson（BAL）、メジャー昇格・初出場に関する最新情報",
-        "slug": "orioles-best-debut-seasons",
-        "url": "https://www.mlb.com/news/orioles-best-debut-seasons",
-        "contentDate": "2026-12-10T14:31:00Z",
-        "teamIds": [
-            110
-        ],
-        "playerIds": [
-            121311,
-            123173,
-            112915,
-            119579,
-            624413
         ],
         "gamePks": [],
         "taxonomy": [
@@ -6415,27 +6439,6 @@
         ]
     },
     {
-        "headline": "Top moments of José Abreu's White Sox career",
-        "summaryJa": "J.アブレイユ（CWS）の最新動向をMLB公式が詳報",
-        "slug": "top-moments-of-jose-abreu-s-white-sox-career",
-        "url": "https://www.mlb.com/news/top-moments-of-jose-abreu-s-white-sox-career",
-        "contentDate": "2026-12-10T03:26:07.262Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [
-            547989
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "A's take familiar face in Pérez in Minors phase of Rule 5 Draft",
         "summaryJa": "C.ペレス（ATH）の最新動向をMLB公式が詳報",
         "slug": "athletics-select-carlos-perez-in-minor-league-rule-5-draft",
@@ -6499,27 +6502,6 @@
         ]
     },
     {
-        "headline": "Remembering when Frank Tanana FIRST threw 13 scoreless innings",
-        "summaryJa": "Frank Tanana（LAA）、マウンドで好投",
-        "slug": "frank-tanana-throws-13-scoreless-innings-1975",
-        "url": "https://www.mlb.com/news/frank-tanana-throws-13-scoreless-innings-1975",
-        "contentDate": "2026-12-09T23:11:00Z",
-        "teamIds": [
-            108
-        ],
-        "playerIds": [
-            123084
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Complete results of the 2026 Rule 5 Draft",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "2026-rule-5-draft-minor-league-phase",
@@ -6558,54 +6540,6 @@
         ]
     },
     {
-        "headline": "Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner",
-        "summaryJa": "カブスの最新動向をMLB公式が詳報",
-        "slug": "jack-quinlan-named-2027-ford-c-frick-award-winner",
-        "url": "https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner",
-        "contentDate": "2026-12-09T18:35:00Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "baseball-hall-of-fame",
-            "award"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Where will 2026's Top 10 Draft picks start next season? Experts weigh in",
-        "summaryJa": "Roch Cholowskyの移籍・契約に関する最新情報",
-        "slug": "potential-opening-day-assignments-2026-draft-picks",
-        "url": "https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks",
-        "contentDate": "2026-12-09T15:37:34.291Z",
-        "teamIds": [],
-        "playerIds": [
-            800604,
-            815690,
-            822518,
-            814176,
-            815156,
-            805799,
-            806039,
-            806088,
-            815628,
-            835727
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "mlb-top-prospects",
-            "mlb-draft"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Bochy's return to manage Rangers helped him earn unanimous HOF election",
         "summaryJa": "B.ボーチー（TEX）、復帰へ向けた最新状況",
         "slug": "bruce-bochy-on-managing-rangers-after-hall-of-fame-election",
@@ -6620,45 +6554,6 @@
         "gamePks": [],
         "taxonomy": [
             "baseball-hall-of-fame",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "17 years later, Granderson trade is still paying off for Tigers",
-        "summaryJa": "C.グランダーソン（DET）の移籍・契約に関する最新情報",
-        "slug": "how-curtis-granderson-trade-tree-impacted-tigers",
-        "url": "https://www.mlb.com/news/how-curtis-granderson-trade-tree-impacted-tigers",
-        "contentDate": "2026-12-09T00:19:40.587Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [
-            434158
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Infamous tombstone graphic gave Astros fuel for epic run to pennant in '05",
-        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
-        "slug": "2005-astros-remember-houston-chronicle-tombstone-graphic",
-        "url": "https://www.mlb.com/news/2005-astros-remember-houston-chronicle-tombstone-graphic",
-        "contentDate": "2026-12-08T23:38:04.847Z",
-        "teamIds": [
-            117
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
             "apple-news"
         ],
         "sourceScopes": [
@@ -6722,45 +6617,6 @@
         ]
     },
     {
-        "headline": "D-backs' Top 5 catchers: Gilbert's take",
-        "summaryJa": "ダイヤモンドバックスら注目選手の最新動向",
-        "slug": "d-backs-catchers-all-time-best",
-        "url": "https://www.mlb.com/news/d-backs-catchers-all-time-best",
-        "contentDate": "2026-12-07T19:07:00Z",
-        "teamIds": [
-            109
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "The Brewers' top five catchers",
-        "summaryJa": "J.ルクロイ（MIL）ら注目選手の最新動向",
-        "slug": "brewers-catchers-all-time-ranking",
-        "url": "https://www.mlb.com/news/brewers-catchers-all-time-ranking",
-        "contentDate": "2026-12-07T16:50:00Z",
-        "teamIds": [
-            158
-        ],
-        "playerIds": [
-            518960
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Four-time World Series champ Bochy earns spot in Cooperstown",
         "summaryJa": "ジャイアンツの最新動向をMLB公式が詳報",
         "slug": "bruce-bochy-elected-to-national-baseball-hall-of-fame",
@@ -6776,6 +6632,48 @@
         "taxonomy": [
             "apple-news",
             "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Cardinals' Top 5 third basemen: Our take",
+        "summaryJa": "カージナルスら注目選手の最新動向",
+        "slug": "best-third-basemen-in-cardinals-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-cardinals-history",
+        "contentDate": "2026-12-02T23:37:00Z",
+        "teamIds": [
+            138
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Cubs' Top 5 third basemen: Bastian's take",
+        "summaryJa": "Ron Santo（CHC）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-cubs-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-cubs-history",
+        "contentDate": "2026-12-02T18:37:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [
+            121697,
+            592178,
+            115283,
+            133380,
+            122729
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -6833,19 +6731,316 @@
         ]
     },
     {
-        "headline": "Here are the best 3B in history, team by team",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "best-all-time-third-baseman-for-every-mlb-team",
-        "url": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
-        "contentDate": "2026-11-16T05:31:00Z",
-        "teamIds": [],
+        "headline": "Rangers' Top 5 third basemen",
+        "summaryJa": "A.ベルトレイ（TEX）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-rangers-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-rangers-history",
+        "contentDate": "2026-11-17T00:39:00Z",
+        "teamIds": [
+            140
+        ],
+        "playerIds": [
+            134181,
+            111668,
+            408213,
+            120194,
+            110815
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "White Sox Top 5 third basemen: Merkin's take",
+        "summaryJa": "ホワイトソックスら注目選手の最新動向",
+        "slug": "white-sox-third-baseman-all-time-ranking",
+        "url": "https://www.mlb.com/news/white-sox-third-baseman-all-time-ranking",
+        "contentDate": "2026-11-16T20:09:00Z",
+        "teamIds": [
+            145
+        ],
         "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB"
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rockies' Top 5 third basemen: Harding's take",
+        "summaryJa": "N.アレナド（COL）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-rockies-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-rockies-history",
+        "contentDate": "2026-11-16T05:28:00Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [
+            571448,
+            112106,
+            425548,
+            112297,
+            641857
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Tigers’ Top 5 third basemen: Beck’s take",
+        "summaryJa": "George Kell（DET）ら注目選手の最新動向",
+        "slug": "tigers-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/tigers-all-time-best-third-basemen",
+        "contentDate": "2026-11-16T03:00:00Z",
+        "teamIds": [
+            116
+        ],
+        "playerIds": [
+            116913,
+            114465,
+            111220,
+            276346,
+            120522
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Braves' Top 5 third basemen: Bowman's take",
+        "summaryJa": "C.ジョーンズ（ATL）ら注目選手の最新動向",
+        "slug": "braves-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/braves-all-time-best-third-basemen",
+        "contentDate": "2026-11-15T23:49:00Z",
+        "teamIds": [
+            144
+        ],
+        "playerIds": [
+            116706,
+            118416,
+            113813,
+            120381,
+            116154
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Blue Jays’ Top 5 third basemen: Matheson’s take",
+        "summaryJa": "J.ドナルドソン（TOR）ら注目選手の最新動向",
+        "slug": "blue-jays-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/blue-jays-all-time-best-third-basemen",
+        "contentDate": "2026-11-15T21:18:00Z",
+        "teamIds": [
+            141
+        ],
+        "playerIds": [
+            518626,
+            119506,
+            115209,
+            121409,
+            400134
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Rays’ Top 5 third basemen: MLB.com's take",
+        "summaryJa": "E.ロンゴリア（TB）ら注目選手の最新動向",
+        "slug": "rays-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/rays-all-time-best-third-basemen",
+        "contentDate": "2026-11-15T19:00:00Z",
+        "teamIds": [
+            139
+        ],
+        "playerIds": [
+            446334,
+            333492,
+            111153,
+            421064,
+            622110
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Nats' Top 5 third basemen: Camerato's take",
+        "summaryJa": "R.ジマーマン（WSH）ら注目選手の最新動向",
+        "slug": "nationals-expos-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/nationals-expos-all-time-best-third-basemen",
+        "contentDate": "2026-11-15T15:08:00Z",
+        "teamIds": [
+            120
+        ],
+        "playerIds": [
+            475582,
+            543685,
+            123865,
+            110451,
+            120249
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 third basemen in Royals history",
+        "summaryJa": "G.ブレット（KC）ら注目選手の最新動向",
+        "slug": "royals-all-time-best-third-basemen",
+        "url": "https://www.mlb.com/news/royals-all-time-best-third-basemen",
+        "contentDate": "2026-11-14T20:38:00Z",
+        "teamIds": [
+            118
+        ],
+        "playerIds": [
+            111437,
+            519058,
+            114508,
+            121983,
+            120922
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "A's Top 5 third basemen",
+        "summaryJa": "アスレチックスら注目選手の最新動向",
+        "slug": "best-third-basemen-in-a-s-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-a-s-history",
+        "contentDate": "2026-11-14T18:34:00Z",
+        "teamIds": [
+            133
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The top 5 third basemen in Dodgers history",
+        "summaryJa": "Ron Cey（LAD）ら注目選手の最新動向",
+        "slug": "dodgers-all-time-top-third-basemen",
+        "url": "https://www.mlb.com/news/dodgers-all-time-top-third-basemen",
+        "contentDate": "2026-11-14T18:06:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            112162,
+            457759,
+            134181,
+            114810,
+            117542
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Red Sox's Top 5 third basemen: Browne's take",
+        "summaryJa": "W.ボッグス（BOS）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-red-sox-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-red-sox-history",
+        "contentDate": "2026-11-14T17:59:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [
+            111153,
+            112511,
+            118223,
+            114617,
+            136780
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Twins' Top 5 third basemen of all time",
+        "summaryJa": "ツインズら注目選手の最新動向",
+        "slug": "twins-third-baseman-all-time-ranking",
+        "url": "https://www.mlb.com/news/twins-third-baseman-all-time-ranking",
+        "contentDate": "2026-11-14T14:26:00Z",
+        "teamIds": [
+            142
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Brewers’ Top 5 third basemen: McCalvy's take",
+        "summaryJa": "ブルワーズら注目選手の最新動向",
+        "slug": "brewers-third-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/brewers-third-basemen-all-time-ranking",
+        "contentDate": "2026-11-11T01:18:00Z",
+        "teamIds": [
+            158
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
         ]
     },
     {
@@ -6858,6 +7053,110 @@
             158
         ],
         "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Phillies' Top 5 third basemen: Zolecki's take",
+        "summaryJa": "Mike Schmidt（PHI）ら注目選手の最新動向",
+        "slug": "best-third-basemen-in-phillies-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-phillies-history",
+        "contentDate": "2026-11-10T22:58:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            121836,
+            110157,
+            121409,
+            116741,
+            135784
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Marlins' Top 5 third basemen",
+        "summaryJa": "マーリンズら注目選手の最新動向",
+        "slug": "best-third-basemen-in-marlins-history",
+        "url": "https://www.mlb.com/news/best-third-basemen-in-marlins-history",
+        "contentDate": "2026-11-10T22:34:00Z",
+        "teamIds": [
+            146
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Guardians' Top 5 third basemen: MLB.com's take",
+        "summaryJa": "ガーディアンズら注目選手の最新動向",
+        "slug": "guardians-third-baseman-all-time-ranking",
+        "url": "https://www.mlb.com/news/guardians-third-baseman-all-time-ranking",
+        "contentDate": "2026-11-10T03:01:00Z",
+        "teamIds": [
+            114
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Reds’ Top 5 third basemen: Sheldon's take",
+        "summaryJa": "レッズら注目選手の最新動向",
+        "slug": "reds-third-basemen-all-time-ranking",
+        "url": "https://www.mlb.com/news/reds-third-basemen-all-time-ranking",
+        "contentDate": "2026-11-10T01:27:00Z",
+        "teamIds": [
+            113
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Padres' Top 5 third basemen: Cassavell's take",
+        "summaryJa": "K.カミニティ（SD）ら注目選手の最新動向",
+        "slug": "padres-all-time-top-third-basemen",
+        "url": "https://www.mlb.com/news/padres-all-time-top-third-basemen",
+        "contentDate": "2026-11-03T18:31:00Z",
+        "teamIds": [
+            135
+        ],
+        "playerIds": [
+            111908,
+            122111,
+            119732,
+            119720,
+            452104
+        ],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
