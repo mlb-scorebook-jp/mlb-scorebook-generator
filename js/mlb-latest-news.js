@@ -2,6 +2,98 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "There will only ever be one Bill 'Spaceman' Lee",
+        "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
+        "slug": "bill-lee-s-long-strange-career",
+        "url": "https://www.mlb.com/news/bill-lee-s-long-strange-career",
+        "contentDate": "2026-12-28T05:19:00Z",
+        "teamIds": [
+            111
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "history"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 28",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-28",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-28",
+        "contentDate": "2026-12-28T05:13:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Honus Wagner played on an integrated team in his first pro season",
+        "summaryJa": "H.ワグナーの最新動向をMLB公式が詳報",
+        "slug": "honus-wagner-minor-leagues-integration",
+        "url": "https://www.mlb.com/news/honus-wagner-minor-leagues-integration",
+        "contentDate": "2026-12-28T03:52:16.052Z",
+        "teamIds": [],
+        "playerIds": [
+            123784
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "history",
+            "history-related",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "salt-lake-city-trappers-player-kidney-transplant-from-batboy",
+        "url": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
+        "contentDate": "2026-12-28T03:48:20.769Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "mlb-network",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Here’s what makes Jimmy Rollins a Hall of Famer",
+        "summaryJa": "J.ロリンズの最新動向をMLB公式が詳報",
+        "slug": "jimmy-rollins-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/jimmy-rollins-hall-of-fame-case",
+        "contentDate": "2026-12-28T03:25:00Z",
+        "teamIds": [],
+        "playerIds": [
+            276519
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Marlins prospect Montero passes away in motorcycle accident",
         "summaryJa": "マーリンズら注目選手の最新動向",
         "slug": "marlins-prospect-pedro-montero-dies",
@@ -31,6 +123,7 @@
             "apple-news"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -124,22 +217,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 27",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-27",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-27",
-        "contentDate": "2026-12-27T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -420,7 +497,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1023,23 +1099,6 @@
         ]
     },
     {
-        "headline": "The at-bat that took 85 minutes",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "longest-at-bat-ever",
-        "url": "https://www.mlb.com/news/longest-at-bat-ever",
-        "contentDate": "2026-12-24T05:04:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "offbeat",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "The All-Holiday team of your dreams",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "baseball-players-with-holiday-names",
@@ -1072,7 +1131,6 @@
         "gamePks": [],
         "taxonomy": [],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1133,7 +1191,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1224,7 +1281,6 @@
             "podcast"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1266,7 +1322,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -4483,30 +4538,6 @@
         ]
     },
     {
-        "headline": "Phillies’ Top 5 first basemen",
-        "summaryJa": "R.ハワード（PHI）ら注目選手の最新動向",
-        "slug": "phillies-all-time-best-first-basemen",
-        "url": "https://www.mlb.com/news/phillies-all-time-best-first-basemen",
-        "contentDate": "2026-12-14T15:44:00Z",
-        "teamIds": [
-            143
-        ],
-        "playerIds": [
-            429667,
-            123272,
-            121454,
-            117339
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The top 5 first basemen in Nats-Expos history",
         "summaryJa": "A.ガララーガ（WSH）ら注目選手の最新動向",
         "slug": "nationals-expos-first-basemen-all-time-best",
@@ -6799,6 +6830,22 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Here are the best 3B in history, team by team",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "best-all-time-third-baseman-for-every-mlb-team",
+        "url": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
+        "contentDate": "2026-11-16T05:31:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
