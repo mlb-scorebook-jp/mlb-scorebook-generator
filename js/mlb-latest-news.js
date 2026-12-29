@@ -2,6 +2,25 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Here are the 12 top moments from the 2026 Minor League season",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "12-top-moments-from-2026-milb-season",
+        "url": "https://www.mlb.com/news/12-top-moments-from-2026-milb-season",
+        "contentDate": "2026-12-28T20:51:33.908Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "apple-news",
+            "minor-league-baseball",
+            "baseball-traveler"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Here are the best 3B in history, team by team",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "best-all-time-third-baseman-for-every-mlb-team",
@@ -612,7 +631,6 @@
         "gamePks": [],
         "taxonomy": [],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
