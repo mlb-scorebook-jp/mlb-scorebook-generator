@@ -2,7 +2,98 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
-        "headline": "Here are the 12 top moments from the 2026 Minor League season",
+        "headline": "Acta, Espada, others give coaching advice at MLBPAA summit",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "mlbpaa-summit-includes-coaching-playbook-panel",
+        "url": "https://www.mlb.com/news/mlbpaa-summit-includes-coaching-playbook-panel",
+        "contentDate": "2026-12-29T05:00:05.211Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "33 innings. 8 hours. 3 fires. 1 call to the cops. The epic saga of baseball's longest game",
+        "summaryJa": "W.ボッグスの最新動向をMLB公式が詳報",
+        "slug": "the-longest-professional-baseball-game-ever-played",
+        "url": "https://www.mlb.com/news/the-longest-professional-baseball-game-ever-played",
+        "contentDate": "2026-12-29T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [
+            111153,
+            121222
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen",
+            "offbeat"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "6 reasons David Wright belongs in the Hall",
+        "summaryJa": "D.ライト（NYM）の最新動向をMLB公式が詳報",
+        "slug": "david-wright-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/david-wright-hall-of-fame-case",
+        "contentDate": "2026-12-29T05:00:00Z",
+        "teamIds": [
+            121
+        ],
+        "playerIds": [
+            431151
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "250 for 250: Top 10 batting stances",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "top-batting-stances-in-baseball-history",
+        "url": "https://www.mlb.com/news/top-batting-stances-in-baseball-history",
+        "contentDate": "2026-12-29T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 29",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-29",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-29",
+        "contentDate": "2026-12-29T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The 12 top moments from the 2026 Minor League season",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "12-top-moments-from-2026-milb-season",
         "url": "https://www.mlb.com/news/12-top-moments-from-2026-milb-season",
@@ -288,22 +379,6 @@
         ]
     },
     {
-        "headline": "The best baseball players born on Dec. 28",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-28",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-28",
-        "contentDate": "2026-12-28T05:13:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Honus Wagner played on an integrated team in his first pro season",
         "summaryJa": "H.ワグナーの最新動向をMLB公式が詳報",
         "slug": "honus-wagner-minor-leagues-integration",
@@ -525,25 +600,6 @@
         ]
     },
     {
-        "headline": "Every MLB team's most recent no-hitter",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "every-mlb-team-s-last-no-hitter-c276325568",
-        "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
-        "contentDate": "2026-12-26T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "rare-feat",
-            "evergreen",
-            "no-hitter",
-            "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "10 moments that defined Carlton Fisk's career",
         "summaryJa": "Carlton Fisk（BOS）の最新動向をMLB公式が詳報",
         "slug": "carlton-fisk-greatest-moments",
@@ -561,7 +617,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -700,29 +755,6 @@
             "mlb-top-prospects",
             "minor-league-baseball",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
-        "summaryJa": "Jackie Robinson（LAD）の最新動向をMLB公式が詳報",
-        "slug": "clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-        "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-        "contentDate": "2026-12-25T00:03:00Z",
-        "teamIds": [
-            119,
-            134
-        ],
-        "playerIds": [
-            121314,
-            112391
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "50-stories-50-states"
         ],
         "sourceScopes": [
             "MLB"
@@ -6744,7 +6776,6 @@
             "evergreen"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
