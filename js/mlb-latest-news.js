@@ -2,6 +2,46 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "20 exciting prospects set for professional debuts in 2027",
+        "summaryJa": "K.アンダーソン、メジャー昇格・初出場に関する最新情報",
+        "slug": "top-prospects-set-for-minor-league-debuts-in-2027",
+        "url": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
+        "contentDate": "2026-12-29T20:00:08.805Z",
+        "teamIds": [],
+        "playerIds": [
+            807739,
+            815825,
+            701364,
+            828098,
+            815814,
+            829162,
+            804817,
+            803285,
+            828084,
+            702593,
+            828173,
+            815832,
+            815819,
+            815843,
+            828255,
+            804981,
+            702539,
+            826209,
+            803723,
+            828262
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects",
+            "minor-league-baseball"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Acta, Espada, others give coaching advice at MLBPAA summit",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "mlbpaa-summit-includes-coaching-playbook-panel",
@@ -1374,24 +1414,6 @@
         "taxonomy": [
             "mlb-top-prospects",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The All-Holiday team of your dreams",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-players-with-holiday-names",
-        "url": "https://www.mlb.com/news/baseball-players-with-holiday-names",
-        "contentDate": "2026-12-24T02:27:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "offbeat",
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "MLB"
@@ -4519,33 +4541,6 @@
         ]
     },
     {
-        "headline": "Every Pirates player to earn NL MVP Award",
-        "summaryJa": "P.ウェイナー（PIT）、勝利を呼び込む活躍",
-        "slug": "pirates-players-to-win-mvp-award",
-        "url": "https://www.mlb.com/news/pirates-players-to-win-mvp-award",
-        "contentDate": "2026-12-14T20:49:11.074Z",
-        "teamIds": [
-            134
-        ],
-        "playerIds": [
-            123905,
-            115176,
-            112391,
-            120225,
-            122685,
-            111188,
-            457705
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 5 Athletics players born outside the United States",
         "summaryJa": "Bert Campaneris（ATH）ら注目選手の最新動向",
         "slug": "athletics-top-internationally-born-players",
@@ -5161,25 +5156,6 @@
         ]
     },
     {
-        "headline": "Yankees acquire Minor Leaguers Estévez and Trevizo",
-        "summaryJa": "ヤンキースの移籍・契約に関する最新情報",
-        "slug": "yankees-acquire-minor-leaguers-evan-estevez-and-jose-trevizo",
-        "url": "https://www.mlb.com/news/yankees-acquire-minor-leaguers-evan-estevez-and-jose-trevizo",
-        "contentDate": "2026-12-14T04:01:45.276Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "transactions",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
         "summaryJa": "Tom Candiottiの最新動向をMLB公式が詳報",
         "slug": "tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
@@ -5264,24 +5240,6 @@
             116539,
             592450
         ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Reliving the Royals' walk-off win in inaugural game",
-        "summaryJa": "ロイヤルズ、サヨナラ勝利の主役に",
-        "slug": "royals-win-first-game-in-franchise-history",
-        "url": "https://www.mlb.com/news/royals-win-first-game-in-franchise-history",
-        "contentDate": "2026-12-13T18:36:56.989Z",
-        "teamIds": [
-            118
-        ],
-        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
@@ -5765,25 +5723,6 @@
         ]
     },
     {
-        "headline": "Why Jon Lester is a deserving Hall of Fame candidate",
-        "summaryJa": "J.レスターを巡る注目点をMLB公式が分析",
-        "slug": "why-jon-lester-should-make-the-hall-of-fame",
-        "url": "https://www.mlb.com/news/why-jon-lester-should-make-the-hall-of-fame",
-        "contentDate": "2026-12-11T20:15:50.07Z",
-        "teamIds": [],
-        "playerIds": [
-            452657
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Every Rockies player to win multiple Gold Gloves",
         "summaryJa": "L.ウォーカー（COL）、勝利を呼び込む活躍",
         "slug": "rockies-multi-time-gold-glove-award-winners",
@@ -6177,50 +6116,6 @@
         ]
     },
     {
-        "headline": "The best debut seasons in White Sox history",
-        "summaryJa": "ホワイトソックス、メジャー昇格・初出場に関する最新情報",
-        "slug": "white-sox-best-debut-seasons",
-        "url": "https://www.mlb.com/news/white-sox-best-debut-seasons",
-        "contentDate": "2026-12-10T17:47:00Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 5 debut seasons in Cleveland history",
-        "summaryJa": "A.ミラー（CLE）、メジャー昇格・初出場に関する最新情報",
-        "slug": "guardians-best-debut-seasons",
-        "url": "https://www.mlb.com/news/guardians-best-debut-seasons",
-        "contentDate": "2026-12-10T17:45:00Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [
-            453192,
-            120438,
-            121923,
-            123474,
-            121461,
-            112210,
-            110184,
-            112180,
-            112455
-        ],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 5 debut seasons with D-backs",
         "summaryJa": "R.ジョンソン（AZ）、メジャー昇格・初出場に関する最新情報",
         "slug": "d-backs-best-debut-seasons",
@@ -6263,30 +6158,6 @@
         ]
     },
     {
-        "headline": "Rockin' from the start -- best debut seasons",
-        "summaryJa": "T.ストーリー（COL）、メジャー昇格・初出場に関する最新情報",
-        "slug": "rockies-best-debut-seasons",
-        "url": "https://www.mlb.com/news/rockies-best-debut-seasons",
-        "contentDate": "2026-12-10T16:36:00Z",
-        "teamIds": [
-            115
-        ],
-        "playerIds": [
-            596115,
-            123833,
-            114526,
-            453064,
-            407298
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Welcome to DC: Top debut seasons for Nats",
         "summaryJa": "M.シャーザー（WSH）、メジャー昇格・初出場に関する最新情報",
         "slug": "nationals-best-season-debuts",
@@ -6299,79 +6170,6 @@
             453286,
             665742,
             547180
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Jackie atop list of best debut seasons with the Dodgers",
-        "summaryJa": "Jackie Robinson（LAD）、メジャー昇格・初出場に関する最新情報",
-        "slug": "greatest-debut-seasons-with-the-dodgers",
-        "url": "https://www.mlb.com/news/greatest-debut-seasons-with-the-dodgers",
-        "contentDate": "2026-12-10T16:09:00Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [
-            121314,
-            660271,
-            123619,
-            119733,
-            114752
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 5 debut seasons in Braves history",
-        "summaryJa": "G.マダックス（ATL）、メジャー昇格・初出場に関する最新情報",
-        "slug": "braves-best-debut-seasons",
-        "url": "https://www.mlb.com/news/braves-best-debut-seasons",
-        "contentDate": "2026-12-10T15:44:00Z",
-        "teamIds": [
-            144
-        ],
-        "playerIds": [
-            118120,
-            116156,
-            110904,
-            136770,
-            660670
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 5 debut seasons in Rangers history",
-        "summaryJa": "J.ハミルトン（TEX）、メジャー昇格・初出場に関する最新情報",
-        "slug": "rangers-best-debut-seasons",
-        "url": "https://www.mlb.com/news/rangers-best-debut-seasons",
-        "contentDate": "2026-12-10T15:20:00Z",
-        "teamIds": [
-            140
-        ],
-        "playerIds": [
-            285078,
-            121597,
-            121347,
-            116522,
-            134181
         ],
         "gamePks": [],
         "taxonomy": [
@@ -6483,27 +6281,6 @@
         "gamePks": [],
         "taxonomy": [
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "A's take familiar face in Pérez in Minors phase of Rule 5 Draft",
-        "summaryJa": "C.ペレス（ATH）の最新動向をMLB公式が詳報",
-        "slug": "athletics-select-carlos-perez-in-minor-league-rule-5-draft",
-        "url": "https://www.mlb.com/news/athletics-select-carlos-perez-in-minor-league-rule-5-draft",
-        "contentDate": "2026-12-10T01:24:25.91Z",
-        "teamIds": [
-            133
-        ],
-        "playerIds": [
-            542208
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "mlb-top-prospects"
         ],
         "sourceScopes": [
             "球団公式"
