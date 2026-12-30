@@ -2,6 +2,53 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "White Sox name Nick Otte director of pitching",
+        "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
+        "slug": "nick-otte-named-white-sox-director-of-pitching",
+        "url": "https://www.mlb.com/news/nick-otte-named-white-sox-director-of-pitching",
+        "contentDate": "2026-12-30T22:32:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These 10 prospects are one tool away",
+        "summaryJa": "Justin Lebronら注目選手の最新動向",
+        "slug": "potential-breakout-prospects-missing-one-tool",
+        "url": "https://www.mlb.com/news/potential-breakout-prospects-missing-one-tool",
+        "contentDate": "2026-12-30T20:30:00Z",
+        "teamIds": [],
+        "playerIds": [
+            807311,
+            701689,
+            836659,
+            702556,
+            825891,
+            806965,
+            821507,
+            830855,
+            702258,
+            834404
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "mlb-top-prospects"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "20 exciting prospects set for professional debuts in 2027",
         "summaryJa": "K.アンダーソン、メジャー昇格・初出場に関する最新情報",
         "slug": "top-prospects-set-for-minor-league-debuts-in-2027",
@@ -789,7 +836,6 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -4836,31 +4882,6 @@
         ]
     },
     {
-        "headline": "Marlins' Top 5 first basemen",
-        "summaryJa": "J.コーナイン（MIA）ら注目選手の最新動向",
-        "slug": "marlins-all-time-best-first-basemen",
-        "url": "https://www.mlb.com/news/marlins-all-time-best-first-basemen",
-        "contentDate": "2026-12-14T15:26:00Z",
-        "teamIds": [
-            146
-        ],
-        "playerIds": [
-            112559,
-            571506,
-            117601,
-            113232,
-            459991
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Best first basemen in Astros history: McTaggart's take",
         "summaryJa": "J.バグウェル（HOU）の最新動向をMLB公式が詳報",
         "slug": "astros-all-time-first-basemen",
@@ -5071,24 +5092,6 @@
         ]
     },
     {
-        "headline": "The top 5 first basemen in Cardinals history",
-        "summaryJa": "カージナルスら注目選手の最新動向",
-        "slug": "cardinals-first-baseman-all-time-ranking",
-        "url": "https://www.mlb.com/news/cardinals-first-baseman-all-time-ranking",
-        "contentDate": "2026-12-14T14:18:00Z",
-        "teamIds": [
-            138
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 5 Cubs first basemen in history",
         "summaryJa": "カブスら注目選手の最新動向",
         "slug": "cubs-first-baseman-all-time-ranking",
@@ -5114,24 +5117,6 @@
         "contentDate": "2026-12-14T14:17:00Z",
         "teamIds": [
             141
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 5 Pirates first basemen in history",
-        "summaryJa": "パイレーツら注目選手の最新動向",
-        "slug": "pirates-first-baseman-all-time-ranking",
-        "url": "https://www.mlb.com/news/pirates-first-baseman-all-time-ranking",
-        "contentDate": "2026-12-14T14:15:00Z",
-        "teamIds": [
-            134
         ],
         "playerIds": [],
         "gamePks": [],
@@ -5317,29 +5302,6 @@
         ]
     },
     {
-        "headline": "How I missed White Sox perfection -- twice",
-        "summaryJa": "M.バーリー（CWS）を巡る注目点をMLB公式が分析",
-        "slug": "scott-merkin-missed-mark-buehrle-philip-humber-perfect-games",
-        "url": "https://www.mlb.com/news/scott-merkin-missed-mark-buehrle-philip-humber-perfect-games",
-        "contentDate": "2026-12-12T23:58:37.305Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [
-            279824,
-            458950
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "perfect-game",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Reliving Fred Lynn's monster night in the Motor City",
         "summaryJa": "Fred Lynn（BOS）、本塁打で存在感",
         "slug": "fred-lynn-3-homer-10-rbi-game-in-detroit",
@@ -5452,25 +5414,6 @@
         "playerIds": [
             115135
         ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "From legends to presidents, Jacobs Field opened with a spectacle",
-        "summaryJa": "ガーディアンズの最新動向をMLB公式が詳報",
-        "slug": "jacobs-progressive-field-first-game",
-        "url": "https://www.mlb.com/news/jacobs-progressive-field-first-game",
-        "contentDate": "2026-12-12T02:27:14.302Z",
-        "teamIds": [
-            114
-        ],
-        "playerIds": [],
         "gamePks": [],
         "taxonomy": [
             "apple-news",
@@ -5951,25 +5894,6 @@
         ]
     },
     {
-        "headline": "Free baseball: The longest games in O's history",
-        "summaryJa": "オリオールズの最新動向をMLB公式が詳報",
-        "slug": "longest-games-in-orioles-history",
-        "url": "https://www.mlb.com/news/longest-games-in-orioles-history",
-        "contentDate": "2026-12-10T19:04:03.752Z",
-        "teamIds": [
-            110
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "A history of the Rangers' home ballparks",
         "summaryJa": "レンジャーズの最新動向をMLB公式が詳報",
         "slug": "rangers-ballpark-history",
@@ -6185,24 +6109,6 @@
         ]
     },
     {
-        "headline": "Top 5 debut seasons in Rays history",
-        "summaryJa": "レイズ、メジャー昇格・初出場に関する最新情報",
-        "slug": "rays-best-debut-seasons",
-        "url": "https://www.mlb.com/news/rays-best-debut-seasons",
-        "contentDate": "2026-12-10T14:29:00Z",
-        "teamIds": [
-            139
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Launch point: Best debut seasons for Astros",
         "summaryJa": "R.クレメンス（HOU）、メジャー昇格・初出場に関する最新情報",
         "slug": "astros-best-debut-seasons",
@@ -6304,27 +6210,6 @@
         "taxonomy": [
             "apple-news",
             "mlb-top-prospects"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Looking back on Reds' trade that landed Tom Seaver from Mets",
-        "summaryJa": "Tom Seaver（CIN）の移籍・契約に関する最新情報",
-        "slug": "reds-trade-for-tom-seaver-from-mets-in-1977",
-        "url": "https://www.mlb.com/news/reds-trade-for-tom-seaver-from-mets-in-1977",
-        "contentDate": "2026-12-09T20:26:21.691Z",
-        "teamIds": [
-            113
-        ],
-        "playerIds": [
-            121961
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
