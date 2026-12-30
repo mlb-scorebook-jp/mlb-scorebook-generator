@@ -6,7 +6,7 @@
         "summaryJa": "K.アンダーソン、メジャー昇格・初出場に関する最新情報",
         "slug": "top-prospects-set-for-minor-league-debuts-in-2027",
         "url": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
-        "contentDate": "2026-12-29T20:00:08.805Z",
+        "contentDate": "2026-12-30T05:12:00Z",
         "teamIds": [],
         "playerIds": [
             807739,
@@ -39,6 +39,102 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
+        ]
+    },
+    {
+        "headline": "More than 60 years later, Vin's Koufax call is still perfect",
+        "summaryJa": "Sandy Koufax（LAD）の最新動向をMLB公式が詳報",
+        "slug": "vin-scully-call-of-sandy-koufax-perfect-game-60-years-later",
+        "url": "https://www.mlb.com/news/vin-scully-call-of-sandy-koufax-perfect-game-60-years-later",
+        "contentDate": "2026-12-30T05:01:00Z",
+        "teamIds": [
+            119
+        ],
+        "playerIds": [
+            117277
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "perfect-game",
+            "vin-scully",
+            "history-related",
+            "history"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "250 for 250: Top 10 perfectos and no-nos",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "top-perfect-games-and-no-hitters-in-mlb-history",
+        "url": "https://www.mlb.com/news/top-perfect-games-and-no-hitters-in-mlb-history",
+        "contentDate": "2026-12-30T05:01:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Dec. 30",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-december-30",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-30",
+        "contentDate": "2026-12-30T05:01:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Hall of Famer or not, Mark Buehrle was extraordinary",
+        "summaryJa": "M.バーリーの最新動向をMLB公式が詳報",
+        "slug": "mark-buehrle-durability-hall-of-fame-ballot",
+        "url": "https://www.mlb.com/news/mark-buehrle-durability-hall-of-fame-ballot",
+        "contentDate": "2026-12-30T05:00:22.359Z",
+        "teamIds": [],
+        "playerIds": [
+            279824
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "How to wake up your team during a losing streak? Try sleeping in the dugout",
+        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
+        "slug": "vermont-expos-general-manager-slept-in-dugout-during-losing-streak",
+        "url": "https://www.mlb.com/news/vermont-expos-general-manager-slept-in-dugout-during-losing-streak",
+        "contentDate": "2026-12-30T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "50-stories-50-states",
+            "apple-news",
+            "offbeat"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -111,22 +207,6 @@
         "taxonomy": [
             "apple-news",
             "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 29",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-29",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-29",
-        "contentDate": "2026-12-29T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
         ],
         "sourceScopes": [
             "MLB"
@@ -763,44 +843,6 @@
         ]
     },
     {
-        "headline": "Christy Mathewson in pictures",
-        "summaryJa": "Christy Mathewsonの最新動向をMLB公式が詳報",
-        "slug": "christy-mathewson-in-pictures",
-        "url": "https://www.mlb.com/news/christy-mathewson-in-pictures",
-        "contentDate": "2026-12-25T04:01:00Z",
-        "teamIds": [],
-        "playerIds": [
-            118422
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "history",
-            "history-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Here's one stat from each farm system that caught our eye in 2026",
-        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
-        "slug": "best-prospect-stat-from-each-mlb-farm-system-2026",
-        "url": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
-        "contentDate": "2026-12-25T04:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "mlb-top-prospects",
-            "minor-league-baseball",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Reds sign 3 pitchers to Minor League deals",
         "summaryJa": "A.チェイフィン（CIN）の移籍・契約に関する最新情報",
         "slug": "reds-sign-pitchers-to-minor-league-contracts",
@@ -1403,23 +1445,6 @@
         ]
     },
     {
-        "headline": "These are the most popular Minor Leaguers in each state",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "most-popular-minor-league-players-in-each-state-2026",
-        "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
-        "contentDate": "2026-12-24T05:04:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "mlb-top-prospects",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "4 reasons Buehrle deserves to be in Hall of Fame",
         "summaryJa": "M.バーリー（CWS）の最新動向をMLB公式が詳報",
         "slug": "mark-buehrle-hall-of-fame-case",
@@ -1495,20 +1520,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "MLB response to Congressional inquiry regarding lockout",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlb-response-to-congressional-inquiry-regarding-lockout",
-        "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout",
-        "contentDate": "2026-12-23T17:04:30.033Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -5869,27 +5880,6 @@
         ]
     },
     {
-        "headline": "TA's top moments: 6 highlights from the career of a Sox catalyst",
-        "summaryJa": "T.アンダーソン（CWS）の最新動向をMLB公式が詳報",
-        "slug": "tim-anderson-s-biggest-moments-with-white-sox",
-        "url": "https://www.mlb.com/news/tim-anderson-s-biggest-moments-with-white-sox",
-        "contentDate": "2026-12-11T15:22:33.44Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [
-            641313
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Top 5 debut seasons in Mariners history",
         "summaryJa": "F.ヘルナンデス（SEA）、メジャー昇格・初出場に関する最新情報",
         "slug": "mariners-best-debut-seasons",
@@ -5955,32 +5945,6 @@
         "taxonomy": [
             "apple-news",
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "O Captain! The 5 players to earn the title for Dodgers",
-        "summaryJa": "Pee Wee Reese（LAD）の最新動向をMLB公式が詳報",
-        "slug": "dodgers-team-captain-history",
-        "url": "https://www.mlb.com/news/dodgers-team-captain-history",
-        "contentDate": "2026-12-10T23:07:46.293Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [
-            121010,
-            122488,
-            124371,
-            113146,
-            117912
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "history",
-            "evergreen",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
