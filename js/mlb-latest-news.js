@@ -2,6 +2,144 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Remembering those the baseball world lost in 2026",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "notable-2026-baseball-deaths",
+        "url": "https://www.mlb.com/news/notable-2026-baseball-deaths",
+        "contentDate": "2026-12-31T04:59:30.973Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Read my lips: Is this when pitchers began covering their mouths with their gloves?",
+        "summaryJa": "Will Clark（SF）の最新動向をMLB公式が詳報",
+        "slug": "origin-of-pitchers-covering-mouths-with-glove",
+        "url": "https://www.mlb.com/news/origin-of-pitchers-covering-mouths-with-glove",
+        "contentDate": "2026-12-31T03:46:45.282Z",
+        "teamIds": [
+            137,
+            112
+        ],
+        "playerIds": [
+            112345,
+            118120
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Why Andy Pettitte deserves to be a Hall of Famer",
+        "summaryJa": "A.ペティット（NYY）を巡る注目点をMLB公式が分析",
+        "slug": "andy-pettitte-baseball-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/andy-pettitte-baseball-hall-of-fame-case",
+        "contentDate": "2026-12-31T03:16:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            120485
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "The making of Tim Lincecum, the whirling dervish out of Washington",
+        "summaryJa": "T.リンスカム（SF）の最新動向をMLB公式が詳報",
+        "slug": "tim-lincecum-got-his-pitching-start-at-washington",
+        "url": "https://www.mlb.com/news/tim-lincecum-got-his-pitching-start-at-washington",
+        "contentDate": "2026-12-31T00:05:00Z",
+        "teamIds": [
+            137
+        ],
+        "playerIds": [
+            453311
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "For CC, Pettitte is already a Hall of Famer",
+        "summaryJa": "C.サバシア（NYY）の最新動向をMLB公式が詳報",
+        "slug": "andy-pettitte-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/andy-pettitte-hall-of-fame-case",
+        "contentDate": "2026-12-31T00:01:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            282332,
+            120485
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "250 for 250: Top 10 in-stadium traditions",
+        "summaryJa": "MLBの最新情報ら注目選手の最新動向",
+        "slug": "top-in-stadium-traditions-in-baseball-history",
+        "url": "https://www.mlb.com/news/top-in-stadium-traditions-in-baseball-history",
+        "contentDate": "2026-12-30T23:59:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "rankings",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "25 of the best baseball movies ever",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "best-baseball-movies-of-all-time-c301609142",
+        "url": "https://www.mlb.com/news/best-baseball-movies-of-all-time-c301609142",
+        "contentDate": "2026-12-30T23:58:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "White Sox name Nick Otte director of pitching",
         "summaryJa": "ホワイトソックスの最新動向をMLB公式が詳報",
         "slug": "nick-otte-named-white-sox-director-of-pitching",
@@ -125,22 +263,6 @@
         "taxonomy": [
             "apple-news",
             "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The best baseball players born on Dec. 30",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-december-30",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-30",
-        "contentDate": "2026-12-30T05:01:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
         ],
         "sourceScopes": [
             "MLB"
@@ -546,26 +668,6 @@
         ]
     },
     {
-        "headline": "Honus Wagner played on an integrated team in his first pro season",
-        "summaryJa": "H.ワグナーの最新動向をMLB公式が詳報",
-        "slug": "honus-wagner-minor-leagues-integration",
-        "url": "https://www.mlb.com/news/honus-wagner-minor-leagues-integration",
-        "contentDate": "2026-12-28T03:52:16.052Z",
-        "teamIds": [],
-        "playerIds": [
-            123784
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "history",
-            "history-related",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Here’s what makes Jimmy Rollins a Hall of Famer",
         "summaryJa": "J.ロリンズの最新動向をMLB公式が詳報",
         "slug": "jimmy-rollins-hall-of-fame-case",
@@ -707,7 +809,6 @@
         "gamePks": [],
         "taxonomy": [],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -723,44 +824,6 @@
         "taxonomy": [
             "baseball-hall-of-fame",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Let the inspirational Jim Abbott explain 'what my little hand has taught me'",
-        "summaryJa": "J.アボット（NYY）を巡る注目点をMLB公式が分析",
-        "slug": "jim-abbott-looks-back-at-inspirational-career",
-        "url": "https://www.mlb.com/news/jim-abbott-looks-back-at-inspirational-career",
-        "contentDate": "2026-12-26T05:00:00Z",
-        "teamIds": [
-            147,
-            108
-        ],
-        "playerIds": [
-            110009
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "50-stories-50-states",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The 'Curse of the Bambino,' explained",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "curse-of-the-bambino",
-        "url": "https://www.mlb.com/news/curse-of-the-bambino",
-        "contentDate": "2026-12-26T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "MLB"
@@ -799,22 +862,6 @@
         "taxonomy": [
             "apple-news",
             "rankings"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Baseball wives share keys to business success at MLBPAA summit",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlbpaa-annual-summit-panel-working-baseball-wives",
-        "url": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
-        "contentDate": "2026-12-26T00:05:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
         ],
         "sourceScopes": [
             "MLB"
@@ -884,7 +931,6 @@
         "gamePks": [],
         "taxonomy": [],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -2624,6 +2670,22 @@
         ],
         "sourceScopes": [
             "球団公式"
+        ]
+    },
+    {
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+        "contentDate": "2026-12-20T01:53:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -5152,28 +5214,6 @@
         ]
     },
     {
-        "headline": "The knuckleballer who helped make Billy Crystal's '61*' a cinematic masterpiece",
-        "summaryJa": "Tom Candiottiの最新動向をMLB公式が詳報",
-        "slug": "tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
-        "url": "https://www.mlb.com/news/tom-candiotti-and-his-knuckleball-in-billy-crystal-movie-61",
-        "contentDate": "2026-12-14T03:51:39.649Z",
-        "teamIds": [],
-        "playerIds": [
-            111954,
-            118258,
-            118287,
-            124261,
-            537739
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "10 moments that defined Biggio's career",
         "summaryJa": "アストロズの最新動向をMLB公式が詳報",
         "slug": "craig-biggio-s-top-moments",
@@ -5202,39 +5242,6 @@
         ],
         "playerIds": [
             114739
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "A look back at all 16 captains in Yankees franchise history",
-        "summaryJa": "Clark Griffith（NYY）の最新動向をMLB公式が詳報",
-        "slug": "remembering-every-captain-yankees-history",
-        "url": "https://www.mlb.com/news/remembering-every-captain-yankees-history",
-        "contentDate": "2026-12-13T18:50:23.229Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            115150,
-            116891,
-            112216,
-            112183,
-            120344,
-            121578,
-            114680,
-            119531,
-            119720,
-            120927,
-            115228,
-            118443,
-            116539,
-            592450
         ],
         "gamePks": [],
         "taxonomy": [
@@ -5342,24 +5349,6 @@
         ]
     },
     {
-        "headline": "A multiyear deal for a 47-year-old?!",
-        "summaryJa": "メッツの移籍・契約に関する最新情報",
-        "slug": "julio-franco-signs-with-mets",
-        "url": "https://www.mlb.com/news/julio-franco-signs-with-mets",
-        "contentDate": "2026-12-12T05:00:00Z",
-        "teamIds": [
-            121
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "offbeat"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "10 things to know about Warren Spahn's career",
         "summaryJa": "Warren Spahn（ATL）の最新動向をMLB公式が詳報",
         "slug": "what-to-know-about-warren-spahn",
@@ -5375,28 +5364,6 @@
         "taxonomy": [
             "apple-news",
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "4 HRs, 17 bases for Hodges in one of Dodgers' best offensive games",
-        "summaryJa": "Gil Hodges（LAD）、本塁打で存在感",
-        "slug": "gil-hodges-4-homer-game-august-31-1950",
-        "url": "https://www.mlb.com/news/gil-hodges-4-homer-game-august-31-1950",
-        "contentDate": "2026-12-12T03:42:32.188Z",
-        "teamIds": [
-            119
-        ],
-        "playerIds": [
-            116008
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "history",
-            "evergreen",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5439,29 +5406,6 @@
         "taxonomy": [
             "evergreen",
             "history",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Ryan's fourth no-hitter put him in exclusive company with his childhood hero",
-        "summaryJa": "Nolan Ryan Jr.（LAA）の最新動向をMLB公式が詳報",
-        "slug": "nolan-ryan-fourth-no-hitter",
-        "url": "https://www.mlb.com/news/nolan-ryan-fourth-no-hitter",
-        "contentDate": "2026-12-12T00:32:42.495Z",
-        "teamIds": [
-            108
-        ],
-        "playerIds": [
-            121597
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "no-hitter",
-            "history",
-            "evergreen",
             "apple-news"
         ],
         "sourceScopes": [
@@ -5651,26 +5595,6 @@
         "taxonomy": [
             "community",
             "apple-news"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "All of the Hall of Famers who played for the Braves -- including the Babe",
-        "summaryJa": "ブレーブスの最新動向をMLB公式が詳報",
-        "slug": "hall-of-famers-who-have-played-for-the-braves",
-        "url": "https://www.mlb.com/news/hall-of-famers-who-have-played-for-the-braves",
-        "contentDate": "2026-12-11T20:32:44.549Z",
-        "teamIds": [
-            144
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame",
-            "evergreen"
         ],
         "sourceScopes": [
             "球団公式"
@@ -5969,32 +5893,6 @@
             142
         ],
         "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Top 5 debut seasons in Tigers history",
-        "summaryJa": "Mark Fidrych（DET）、メジャー昇格・初出場に関する最新情報",
-        "slug": "tigers-best-debut-seasons",
-        "url": "https://www.mlb.com/news/tigers-best-debut-seasons",
-        "contentDate": "2026-12-10T17:56:00Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [
-            114102,
-            115822,
-            121358,
-            451491,
-            408234,
-            457706,
-            805808
-        ],
         "gamePks": [],
         "taxonomy": [
             "evergreen"
