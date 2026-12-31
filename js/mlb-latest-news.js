@@ -2,6 +2,53 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "White Sox all-time roster by best season",
+        "summaryJa": "Carlton Fisk（CWS）の最新動向をMLB公式が詳報",
+        "slug": "white-sox-all-time-single-season-team",
+        "url": "https://www.mlb.com/news/white-sox-all-time-single-season-team",
+        "contentDate": "2026-12-31T14:04:00Z",
+        "teamIds": [
+            145
+        ],
+        "playerIds": [
+            114182,
+            110157,
+            112506,
+            110297,
+            123697,
+            123245,
+            110839,
+            119450,
+            120044,
+            123230
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "These Cubs greats make 1-year dream team",
+        "summaryJa": "カブスの最新動向をMLB公式が詳報",
+        "slug": "cubs-all-time-single-season-team",
+        "url": "https://www.mlb.com/news/cubs-all-time-single-season-team",
+        "contentDate": "2026-12-31T14:02:00Z",
+        "teamIds": [
+            112
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Remembering those the baseball world lost in 2026",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "notable-2026-baseball-deaths",
@@ -59,6 +106,7 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
+            "MLB",
             "球団公式"
         ]
     },
@@ -82,27 +130,6 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "For CC, Pettitte is already a Hall of Famer",
-        "summaryJa": "C.サバシア（NYY）の最新動向をMLB公式が詳報",
-        "slug": "andy-pettitte-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/andy-pettitte-hall-of-fame-case",
-        "contentDate": "2026-12-31T00:01:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            282332,
-            120485
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -5118,24 +5145,6 @@
         ]
     },
     {
-        "headline": "Top 5 White Sox first basemen in history",
-        "summaryJa": "ホワイトソックスら注目選手の最新動向",
-        "slug": "best-first-basemen-in-white-sox-history",
-        "url": "https://www.mlb.com/news/best-first-basemen-in-white-sox-history",
-        "contentDate": "2026-12-14T14:24:00Z",
-        "teamIds": [
-            145
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
         "headline": "Orioles' Top 5 first basemen of all time",
         "summaryJa": "オリオールズら注目選手の最新動向",
         "slug": "best-first-basemen-in-orioles-history",
@@ -5720,27 +5729,6 @@
         "taxonomy": [
             "apple-news",
             "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Wood is remembered for his 20-K game. But his final MLB strikeout was unforgettable",
-        "summaryJa": "K.ウッド（CHC）、マウンドで好投",
-        "slug": "kerry-wood-final-mlb-strikeout-on-may-18-2012",
-        "url": "https://www.mlb.com/news/kerry-wood-final-mlb-strikeout-on-may-18-2012",
-        "contentDate": "2026-12-11T15:35:54.419Z",
-        "teamIds": [
-            112
-        ],
-        "playerIds": [
-            134268
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen",
-            "apple-news"
         ],
         "sourceScopes": [
             "球団公式"
