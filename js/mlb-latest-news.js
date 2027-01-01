@@ -2,6 +2,85 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Best baseball players born on New Year's",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-january-1",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-january-1",
+        "contentDate": "2027-01-01T05:00:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
+        "summaryJa": "MLBの最新情報、マウンドで好投",
+        "slug": "north-dakota-25-inning-scoreless-tie",
+        "url": "https://www.mlb.com/news/north-dakota-25-inning-scoreless-tie",
+        "contentDate": "2027-01-01T02:52:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "5 reasons Utley belongs in the Hall of Fame",
+        "summaryJa": "C.アトリー（PHI）の最新動向をMLB公式が詳報",
+        "slug": "chase-utley-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/chase-utley-hall-of-fame-case",
+        "contentDate": "2027-01-01T02:52:00Z",
+        "teamIds": [
+            143
+        ],
+        "playerIds": [
+            400284
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "How the Tigers won the 1907 AL pennant, in Ty Cobb's words",
+        "summaryJa": "T.カッブ（DET）、勝利を呼び込む活躍",
+        "slug": "ty-cobb-remembers-tigers-winning-1907-pennant",
+        "url": "https://www.mlb.com/news/ty-cobb-remembers-tigers-winning-1907-pennant",
+        "contentDate": "2027-01-01T02:51:45.455Z",
+        "teamIds": [
+            116,
+            133
+        ],
+        "playerIds": [
+            112431
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "history",
+            "history-related",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
         "headline": "10 prospect storylines to watch in 2027",
         "summaryJa": "MLBの最新情報ら注目選手の最新動向",
         "slug": "pipeline-podcast-10-prospect-storylines-in-2027",
@@ -1308,25 +1387,6 @@
         ]
     },
     {
-        "headline": "There will only ever be one Bill 'Spaceman' Lee",
-        "summaryJa": "レッドソックスの最新動向をMLB公式が詳報",
-        "slug": "bill-lee-s-long-strange-career",
-        "url": "https://www.mlb.com/news/bill-lee-s-long-strange-career",
-        "contentDate": "2026-12-28T05:19:00Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "offbeat",
-            "history"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Here’s what makes Jimmy Rollins a Hall of Famer",
         "summaryJa": "J.ロリンズの最新動向をMLB公式が詳報",
         "slug": "jimmy-rollins-hall-of-fame-case",
@@ -1394,59 +1454,6 @@
             "long-form",
             "offbeat"
         ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "5 reasons Dustin Pedroia belongs in the Hall of Fame",
-        "summaryJa": "D.ペドロイア（BOS）の最新動向をMLB公式が詳報",
-        "slug": "dustin-pedroia-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/dustin-pedroia-hall-of-fame-case",
-        "contentDate": "2026-12-27T05:00:00Z",
-        "teamIds": [
-            111
-        ],
-        "playerIds": [
-            456030
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The New Mexico gas station owner who once was home run king",
-        "summaryJa": "MLBの最新情報、本塁打で存在感",
-        "slug": "joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
-        "url": "https://www.mlb.com/news/joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
-        "contentDate": "2026-12-27T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "offbeat",
-            "history",
-            "apple-news",
-            "50-stories-50-states"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "The little-known legend of Spottswood Poles",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "the-story-of-spottswood-poles",
-        "url": "https://www.mlb.com/news/the-story-of-spottswood-poles",
-        "contentDate": "2026-12-27T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [],
         "sourceScopes": [
             "MLB"
         ]
@@ -5864,28 +5871,6 @@
         "taxonomy": [
             "apple-news",
             "obituary"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Exploring the ripple effects of blockbuster that brought Miggy to Detroit",
-        "summaryJa": "M.カブレーラ（DET）の移籍・契約に関する最新情報",
-        "slug": "miguel-cabrera-trade-lasting-impact-tigers-mlb",
-        "url": "https://www.mlb.com/news/miguel-cabrera-trade-lasting-impact-tigers-mlb",
-        "contentDate": "2026-12-11T18:15:48.038Z",
-        "teamIds": [
-            116
-        ],
-        "playerIds": [
-            408234
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "evergreen",
-            "trade-tree"
         ],
         "sourceScopes": [
             "球団公式"
