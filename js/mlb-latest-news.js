@@ -2,6 +2,24 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Houston's all-time single-season team",
+        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
+        "slug": "astros-all-time-single-season-team",
+        "url": "https://www.mlb.com/news/astros-all-time-single-season-team",
+        "contentDate": "2027-01-01T21:01:00Z",
+        "teamIds": [
+            117
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen"
+        ],
+        "sourceScopes": [
+            "球団公式"
+        ]
+    },
+    {
         "headline": "Best baseball players born on New Year's",
         "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
         "slug": "baseball-birthdays-for-january-1",
@@ -12,23 +30,6 @@
         "gamePks": [],
         "taxonomy": [
             "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
-        "summaryJa": "MLBの最新情報、マウンドで好投",
-        "slug": "north-dakota-25-inning-scoreless-tie",
-        "url": "https://www.mlb.com/news/north-dakota-25-inning-scoreless-tie",
-        "contentDate": "2027-01-01T02:52:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "50-stories-50-states"
         ],
         "sourceScopes": [
             "MLB"
@@ -54,6 +55,23 @@
         "sourceScopes": [
             "MLB",
             "球団公式"
+        ]
+    },
+    {
+        "headline": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
+        "summaryJa": "MLBの最新情報、マウンドで好投",
+        "slug": "north-dakota-25-inning-scoreless-tie",
+        "url": "https://www.mlb.com/news/north-dakota-25-inning-scoreless-tie",
+        "contentDate": "2027-01-01T02:52:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
         ]
     },
     {
@@ -491,24 +509,6 @@
         "contentDate": "2026-12-31T14:29:00Z",
         "teamIds": [
             113
-        ],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
-        ],
-        "sourceScopes": [
-            "球団公式"
-        ]
-    },
-    {
-        "headline": "Houston's all-time single-season team",
-        "summaryJa": "アストロズの最新動向をMLB公式が詳報",
-        "slug": "astros-all-time-single-season-team",
-        "url": "https://www.mlb.com/news/astros-all-time-single-season-team",
-        "contentDate": "2026-12-31T14:26:00Z",
-        "teamIds": [
-            117
         ],
         "playerIds": [],
         "gamePks": [],
