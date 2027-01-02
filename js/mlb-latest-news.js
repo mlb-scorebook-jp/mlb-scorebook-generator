@@ -2,6 +2,175 @@
 (function (global) {
     global.MLB_LATEST_NEWS = Object.freeze([
     {
+        "headline": "Edgar's career filled with singular moments",
+        "summaryJa": "E.マルティネス（SEA）の最新動向をMLB公式が詳報",
+        "slug": "edgar-martinez-s-top-10-moments",
+        "url": "https://www.mlb.com/news/edgar-martinez-s-top-10-moments",
+        "contentDate": "2027-01-02T04:06:00Z",
+        "teamIds": [
+            136
+        ],
+        "playerIds": [
+            118365
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The 10 strangest trades in MLB history",
+        "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
+        "slug": "strangest-trades-in-mlb-history",
+        "url": "https://www.mlb.com/news/strangest-trades-in-mlb-history",
+        "contentDate": "2027-01-02T04:05:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "evergreen",
+            "apple-news",
+            "rankings"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "The best baseball players born on Jan. 2",
+        "summaryJa": "E.マルティネスの最新動向をMLB公式が詳報",
+        "slug": "baseball-birthdays-for-january-2",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-january-2",
+        "contentDate": "2027-01-02T04:05:00Z",
+        "teamIds": [],
+        "playerIds": [
+            118365,
+            112552,
+            123057
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "birthdays-related"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "A pitcher was traded for 60 cases of beer, and then quit",
+        "summaryJa": "MLBの最新情報の移籍・契約に関する最新情報",
+        "slug": "the-pitcher-traded-for-60-cases-of-beer",
+        "url": "https://www.mlb.com/news/the-pitcher-traded-for-60-cases-of-beer",
+        "contentDate": "2027-01-02T04:04:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "offbeat"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Coors Field or ... Jurassic Park? How we know dinosaurs roamed where the park now sits",
+        "summaryJa": "ロッキーズを巡る注目点をMLB公式が分析",
+        "slug": "coors-field-had-dinosaur-bones-underneath-it",
+        "url": "https://www.mlb.com/news/coors-field-had-dinosaur-bones-underneath-it",
+        "contentDate": "2027-01-02T04:03:00Z",
+        "teamIds": [
+            115
+        ],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "apple-news",
+            "50-stories-50-states"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "Why Andy Pettitte deserves to be a Hall of Famer",
+        "summaryJa": "A.ペティット（NYY）を巡る注目点をMLB公式が分析",
+        "slug": "andy-pettitte-baseball-hall-of-fame-case",
+        "url": "https://www.mlb.com/news/andy-pettitte-baseball-hall-of-fame-case",
+        "contentDate": "2027-01-02T04:03:00Z",
+        "teamIds": [
+            147
+        ],
+        "playerIds": [
+            120485
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "baseball-hall-of-fame"
+        ],
+        "sourceScopes": [
+            "MLB",
+            "球団公式"
+        ]
+    },
+    {
+        "headline": "Inside the factory where the most imaginative ballpark foods come to life",
+        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
+        "slug": "factory-for-creative-ballpark-foods",
+        "url": "https://www.mlb.com/news/factory-for-creative-ballpark-foods",
+        "contentDate": "2027-01-02T04:02:00Z",
+        "teamIds": [],
+        "playerIds": [],
+        "gamePks": [],
+        "taxonomy": [
+            "apple-news",
+            "offbeat",
+            "mlb-life-food"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
+        "headline": "1 fun (or weird) highlight for each 2027 first-time HOF candidate",
+        "summaryJa": "B.ポージーの最新動向をMLB公式が詳報",
+        "slug": "fun-highlights-of-2027-baseball-hall-of-fame-candidates",
+        "url": "https://www.mlb.com/news/fun-highlights-of-2027-baseball-hall-of-fame-candidates",
+        "contentDate": "2027-01-02T02:54:13.92Z",
+        "teamIds": [],
+        "playerIds": [
+            457763,
+            452657,
+            458731,
+            467055,
+            451584,
+            465657,
+            453192,
+            457803,
+            475582,
+            516770,
+            572122,
+            453562,
+            452678,
+            429722
+        ],
+        "gamePks": [],
+        "taxonomy": [
+            "offbeat",
+            "baseball-hall-of-fame",
+            "apple-news"
+        ],
+        "sourceScopes": [
+            "MLB"
+        ]
+    },
+    {
         "headline": "Houston's all-time single-season team",
         "summaryJa": "アストロズの最新動向をMLB公式が詳報",
         "slug": "astros-all-time-single-season-team",
@@ -17,22 +186,6 @@
         ],
         "sourceScopes": [
             "球団公式"
-        ]
-    },
-    {
-        "headline": "Best baseball players born on New Year's",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "baseball-birthdays-for-january-1",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-january-1",
-        "contentDate": "2027-01-01T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "birthdays-related"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
@@ -800,28 +953,6 @@
         ]
     },
     {
-        "headline": "Why Andy Pettitte deserves to be a Hall of Famer",
-        "summaryJa": "A.ペティット（NYY）を巡る注目点をMLB公式が分析",
-        "slug": "andy-pettitte-baseball-hall-of-fame-case",
-        "url": "https://www.mlb.com/news/andy-pettitte-baseball-hall-of-fame-case",
-        "contentDate": "2026-12-31T03:16:00Z",
-        "teamIds": [
-            147
-        ],
-        "playerIds": [
-            120485
-        ],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "baseball-hall-of-fame"
-        ],
-        "sourceScopes": [
-            "MLB",
-            "球団公式"
-        ]
-    },
-    {
         "headline": "The making of Tim Lincecum, the whirling dervish out of Washington",
         "summaryJa": "T.リンスカム（SF）の最新動向をMLB公式が詳報",
         "slug": "tim-lincecum-got-his-pitching-start-at-washington",
@@ -1045,22 +1176,6 @@
         ]
     },
     {
-        "headline": "Acta, Espada, others give coaching advice at MLBPAA summit",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "mlbpaa-summit-includes-coaching-playbook-panel",
-        "url": "https://www.mlb.com/news/mlbpaa-summit-includes-coaching-playbook-panel",
-        "contentDate": "2026-12-29T05:00:05.211Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "33 innings. 8 hours. 3 fires. 1 call to the cops. The epic saga of baseball's longest game",
         "summaryJa": "W.ボッグスの最新動向をMLB公式が詳報",
         "slug": "the-longest-professional-baseball-game-ever-played",
@@ -1133,22 +1248,6 @@
             "apple-news",
             "minor-league-baseball",
             "baseball-traveler"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
-        "headline": "Here are the best 3B in history, team by team",
-        "summaryJa": "MLBの最新情報の最新動向をMLB公式が詳報",
-        "slug": "best-all-time-third-baseman-for-every-mlb-team",
-        "url": "https://www.mlb.com/news/best-all-time-third-baseman-for-every-mlb-team",
-        "contentDate": "2026-12-28T15:23:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "evergreen"
         ],
         "sourceScopes": [
             "MLB"
@@ -1370,23 +1469,6 @@
         ]
     },
     {
-        "headline": "How 'The Streak' documentary led to life-saving gift from batboy to former player",
-        "summaryJa": "MLBの最新情報を巡る注目点をMLB公式が分析",
-        "slug": "salt-lake-city-trappers-player-kidney-transplant-from-batboy",
-        "url": "https://www.mlb.com/news/salt-lake-city-trappers-player-kidney-transplant-from-batboy",
-        "contentDate": "2026-12-28T05:46:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "mlb-network",
-            "apple-news"
-        ],
-        "sourceScopes": [
-            "MLB"
-        ]
-    },
-    {
         "headline": "Here’s what makes Jimmy Rollins a Hall of Famer",
         "summaryJa": "J.ロリンズの最新動向をMLB公式が詳報",
         "slug": "jimmy-rollins-hall-of-fame-case",
@@ -1402,7 +1484,6 @@
             "baseball-hall-of-fame"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
         ]
     },
@@ -1436,26 +1517,7 @@
             "apple-news"
         ],
         "sourceScopes": [
-            "MLB",
             "球団公式"
-        ]
-    },
-    {
-        "headline": "They own baseball's longest winning streak. The story doesn't end there",
-        "summaryJa": "MLBの最新情報、記録達成の最新情報",
-        "slug": "salt-lake-city-trappers-winning-streak-record",
-        "url": "https://www.mlb.com/news/featured/salt-lake-city-trappers-winning-streak-record",
-        "contentDate": "2026-12-27T05:00:00Z",
-        "teamIds": [],
-        "playerIds": [],
-        "gamePks": [],
-        "taxonomy": [
-            "apple-news",
-            "long-form",
-            "offbeat"
-        ],
-        "sourceScopes": [
-            "MLB"
         ]
     },
     {
